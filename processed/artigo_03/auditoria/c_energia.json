@@ -1,0 +1,92 @@
+{
+ "ucbt_total": 104898936,
+ "ponnot_total": 62403961,
+ "ponnot_sem_geometria": 0,
+ "ponnot_cod_id_repetido_na_distribuidora": 0,
+ "ligacao_por_area": [
+  {
+   "area": "UB",
+   "ucs": 89347910,
+   "localizadas": 89319518,
+   "ativas": 77347819,
+   "ativas_localizadas": 77321566
+  },
+  {
+   "area": "NU",
+   "ucs": 15547675,
+   "localizadas": 15546812,
+   "ativas": 13342418,
+   "ativas_localizadas": 13341716
+  },
+  {
+   "area": "0",
+   "ucs": 3351,
+   "localizadas": 3342,
+   "ativas": 641,
+   "ativas_localizadas": 634
+  }
+ ],
+ "distribuidoras": {
+  "n": 103,
+  "com_ucs_rurais": 103,
+  "taxa_rural_mediana": 1.0,
+  "taxa_rural_abaixo_de_90pct": 0,
+  "taxa_rural_abaixo_de_50pct": 0,
+  "ucs_rurais_em_distribuidoras_abaixo_de_90pct": 0
+ },
+ "semred_por_area": [
+  {
+   "area": "0",
+   "semred": 0,
+   "ucs": 504
+  },
+  {
+   "area": "0",
+   "semred": 1,
+   "ucs": 2847
+  },
+  {
+   "area": "NU",
+   "semred": 0,
+   "ucs": 11041442
+  },
+  {
+   "area": "NU",
+   "semred": 1,
+   "ucs": 4506233
+  },
+  {
+   "area": "UB",
+   "semred": 0,
+   "ucs": 76389216
+  },
+  {
+   "area": "UB",
+   "semred": 1,
+   "ucs": 12958694
+  }
+ ],
+ "municipios_com_assentamento": 2680,
+ "municipios_com_ucs_rurais_localizadas": 2680,
+ "municipios_sem_nenhuma_uc": [],
+ "consistencia_espacial_amostra_rural": {
+  "pontos_com_municipio_valido": 29303,
+  "dentro_do_municipio": 28693,
+  "a_menos_de_0_01_grau": 29113,
+  "share_dentro": 0.9792
+ },
+ "referencia_dos_arquivos": [
+  {
+   "ano": "2022",
+   "distribuidoras": 2
+  },
+  {
+   "ano": "2023",
+   "distribuidoras": 3
+  },
+  {
+   "ano": "2025",
+   "distribuidoras": 98
+  }
+ ]
+}

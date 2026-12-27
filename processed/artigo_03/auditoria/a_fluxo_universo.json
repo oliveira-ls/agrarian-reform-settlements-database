@@ -1,0 +1,61 @@
+{
+ "cobertura_modalidades_federais": {
+  "projetos": 7994,
+  "com_perimetro": 7482,
+  "cobertura": 0.936
+ },
+ "cobertura_modalidades_federais_com_pa_ponto": {
+  "projetos": 7996,
+  "com_perimetro": 7482,
+  "cobertura": 0.9357
+ },
+ "cobertura_quilombola": {
+  "RTQ": {
+   "projetos": 156,
+   "com_perimetro": 0,
+   "cobertura": 0.0
+  },
+  "RTRQ": {
+   "projetos": 175,
+   "com_perimetro": 2,
+   "cobertura": 0.0114
+  },
+  "TQ": {
+   "projetos": 30,
+   "com_perimetro": 0,
+   "cobertura": 0.0
+  },
+  "QUILOMBOLA": {
+   "projetos": 5,
+   "com_perimetro": 0,
+   "cobertura": 0.0
+  }
+ },
+ "fluxo": {
+  "lista": {
+   "projetos": 9964,
+   "saem": null
+  },
+  "com_perimetro": {
+   "projetos": 8090,
+   "saem": 1874
+  },
+  "modalidade_federal": {
+   "projetos": 7484,
+   "saem": 606
+  },
+  "obtencao_sem_reconhecimento": {
+   "projetos": 7448,
+   "saem": 36
+  },
+  "ao_menos_10_domicilios": {
+   "projetos": 7135,
+   "saem": 313
+  },
+  "universo": {
+   "projetos": 7134,
+   "saem": 1
+  }
+ },
+ "igual_a_divisao_amostra": true
+}

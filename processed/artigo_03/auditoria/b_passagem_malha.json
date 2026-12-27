@@ -1,0 +1,105 @@
+{
+ "assentamentos": 8090,
+ "sem_nenhum_endereco": 61,
+ "com_menos_de_10_domicilios": 388,
+ "com_menos_de_30_domicilios": 1758,
+ "domicilios_dentro_total": 1308358,
+ "dom_sobre_capacidade_quantis": {
+  "0.1": 0.53,
+  "0.25": 0.883,
+  "0.5": 1.155,
+  "0.75": 1.538,
+  "0.9": 2.2
+ },
+ "setores_por_assentamento_quantis": {
+  "0.1": 1.0,
+  "0.25": 1.0,
+  "0.5": 2.0,
+  "0.75": 3.0,
+  "0.9": 5.0
+ },
+ "share_dom_de_setores_puro50_quantis": {
+  "0.1": 0.0,
+  "0.25": 0.0,
+  "0.5": 0.781,
+  "0.75": 1.0,
+  "0.9": 1.0
+ },
+ "share_dom_de_setores_puro75_quantis": {
+  "0.1": 0.0,
+  "0.25": 0.0,
+  "0.5": 0.0,
+  "0.75": 0.895,
+  "0.9": 1.0
+ },
+ "assentamentos_com_maioria_de_setores_puro50": 4728,
+ "assentamentos_com_maioria_de_setores_puro75": 3318,
+ "share_enderecos_nv56_quantis": {
+  "0.1": 0.0,
+  "0.25": 0.0,
+  "0.5": 0.0,
+  "0.75": 0.0,
+  "0.9": 0.0
+ },
+ "assentamentos_com_mais_de_20pct_nv56": 5,
+ "setores_tocados": 17232,
+ "pureza_dos_setores_tocados_quantis": {
+  "0.1": 0.044,
+  "0.25": 0.179,
+  "0.5": 0.619,
+  "0.75": 1.0,
+  "0.9": 1.0
+ },
+ "por_modalidade": {
+  "PA": {
+   "n": 6919,
+   "dom_mediana": 63.0,
+   "share_puro50_mediana": 0.756
+  },
+  "PE": {
+   "n": 502,
+   "dom_mediana": 55.0,
+   "share_puro50_mediana": 0.669
+  },
+  "PAE": {
+   "n": 380,
+   "dom_mediana": 119.0,
+   "share_puro50_mediana": 0.995
+  },
+  "PDS": {
+   "n": 120,
+   "dom_mediana": 73.0,
+   "share_puro50_mediana": 0.738
+  },
+  "RESEX": {
+   "n": 68,
+   "dom_mediana": 246.0,
+   "share_puro50_mediana": 0.99
+  },
+  "PCA": {
+   "n": 42,
+   "dom_mediana": 62.0,
+   "share_puro50_mediana": 0.0
+  },
+  "RDS": {
+   "n": 14,
+   "dom_mediana": 491.5,
+   "share_puro50_mediana": 0.92
+  },
+  "PAQ": {
+   "n": 13,
+   "dom_mediana": 59.0,
+   "share_puro50_mediana": 0.971
+  },
+  "FLONA": {
+   "n": 12,
+   "dom_mediana": 81.5,
+   "share_puro50_mediana": 1.0
+  },
+  "FLOE": {
+   "n": 6,
+   "dom_mediana": 178.5,
+   "share_puro50_mediana": 0.905
+  }
+ }
+}

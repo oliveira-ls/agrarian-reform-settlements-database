@@ -1,0 +1,16 @@
+{
+ "setores_tocados": 16282,
+ "domicilios_dentro": 1306125,
+ "fora_dos_agregados": {
+  "setores": 2376,
+  "share_domicilios_dentro": 0.1714
+ },
+ "fora_da_malha": {
+  "setores": 2338,
+  "share_domicilios_dentro": 0.1712
+ },
+ "fora_da_malha_ou_dos_agregados": {
+  "setores": 2376,
+  "share_domicilios_dentro": 0.1714
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "sipra_projetos": 9964,
+ "sipra_codigos_unicos": 9964,
+ "perimetros_poligonos": 8215,
+ "perimetros_codigos_unicos": 8096,
+ "coluna_capacidade": {
+  "col5_igual_capacidade": 0.21483312731767615,
+  "col6_igual_capacidade": 0.9111248454882571,
+  "col5_igual_num_famili": 0.28627935723114956,
+  "col6_igual_num_famili": 0.24004944375772558
+ },
+ "colunas_do_relatorio": {
+  "coluna5": "capacidade no cabecalho do relatorio, chamada familias nas tabelas desta auditoria",
+  "coluna6": "familias assentadas no cabecalho do relatorio, chamada capacidade nas tabelas desta auditoria"
+ },
+ "sipra_totais": {
+  "coluna5_capacidade_do_relatorio": 1109842,
+  "coluna6_familias_do_relatorio": 1293653,
+  "area_ha": 140912141.2
+ },
+ "sipra_familias_acima_capacidade": 1513,
+ "sipra_capacidade_zero": 0,
+ "geometria": {
+  "invalidas": 1,
+  "vazias": 1,
+  "codigos_com_mais_de_um_poligono": 34,
+  "poligonos_nesses_codigos": 153,
+  "tipos": {
+   "Polygon": 7241,
+   "MultiPolygon": 973,
+   "null": 1
+  },
+  "poligonos_identicos_repetidos": 48
+ },
+ "sobreposicao": {
+  "pares_que_se_tocam": 3043,
+  "pares_com_mais_de_1_ha": 887,
+  "pares_com_mais_de_10pct_do_menor": 47,
+  "pares_com_mais_de_50pct_do_menor": 27
+ },
+ "area_geom_sobre_sipra": {
+  "n": 8090,
+  "mediana": 1.0,
+  "p05": 0.864,
+  "p95": 1.166,
+  "fora_de_0_5_a_2": 167
+ },
+ "cobertura": {
+  "sipra_com_perimetro": 8090,
+  "perimetro_sem_sipra": [
+   "BA0966000",
+   "BA0968000",
+   "BA0983000",
+   "MA0437000",
+   "MA1044000",
+   "MG0220000"
+  ],
+  "n_perimetro_sem_sipra": 6
+ },
+ "fora_vs_coberto": {
+  "capacidade_do_relatorio_coberta": 926077,
+  "capacidade_do_relatorio_fora": 183765,
+  "share_capacidade_do_relatorio_coberta": 0.8344,
+  "capacidade_mediana": {
+   "coberto": 55.0,
+   "fora": 45.0
+  },
+  "area_mediana_ha": {
+   "coberto": 1465.81705,
+   "fora": 809.1353
+  },
+  "prefixos_fora_top": {
+   "PE": 680,
+   "PA": 321,
+   "RTRQ": 173,
+   "RTQ": 156,
+   "PFP": 151,
+   "PRB": 89,
+   "PCA": 67,
+   "PAE": 47
+  }
+ }
+}

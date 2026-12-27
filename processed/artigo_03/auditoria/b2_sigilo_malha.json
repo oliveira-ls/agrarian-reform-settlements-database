@@ -1,0 +1,71 @@
+{
+ "setores_tocados": 17232,
+ "variaveis": {
+  "agua": 8,
+  "banheiro": 7,
+  "esgoto": 7,
+  "lixo": 6
+ },
+ "por_tema": {
+  "agua": {
+   "variaveis_lidas": 8,
+   "setores_com_algum_suprimido": 10946,
+   "setores_com_tudo_suprimido": 272
+  },
+  "banheiro": {
+   "variaveis_lidas": 7,
+   "setores_com_algum_suprimido": 13393,
+   "setores_com_tudo_suprimido": 272
+  },
+  "esgoto": {
+   "variaveis_lidas": 7,
+   "setores_com_algum_suprimido": 10039,
+   "setores_com_tudo_suprimido": 272
+  },
+  "lixo": {
+   "variaveis_lidas": 6,
+   "setores_com_algum_suprimido": 11125,
+   "setores_com_tudo_suprimido": 272
+  }
+ },
+ "setores_tocados_presentes_nos_agregados": 17164,
+ "V00001_suprimido": 272,
+ "variaveis_escolhidas": {
+  "agua": [
+   "V00111",
+   "V00112",
+   "V00113",
+   "V00114",
+   "V00115",
+   "V00116",
+   "V00117",
+   "V00118"
+  ],
+  "banheiro": [
+   "V00232",
+   "V00233",
+   "V00234",
+   "V00235",
+   "V00236",
+   "V00237",
+   "V00238"
+  ],
+  "esgoto": [
+   "V00309",
+   "V00310",
+   "V00311",
+   "V00312",
+   "V00313",
+   "V00314",
+   "V00315"
+  ],
+  "lixo": [
+   "V00397",
+   "V00398",
+   "V00399",
+   "V00400",
+   "V00401",
+   "V00402"
+  ]
+ }
+}

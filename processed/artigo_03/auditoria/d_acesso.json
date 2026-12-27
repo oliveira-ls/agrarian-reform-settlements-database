@@ -1,0 +1,100 @@
+{
+ "snv": {
+  "trechos": 7673,
+  "km_total": 131690.7,
+  "km_por_superficie": {
+   "PAV": 74597.3,
+   "PLA": 48871.7,
+   "N_PAV": 8221.7
+  },
+  "km_por_jurisdicao": {
+   "Distrital": 154.9,
+   "Estadual": 26867.7,
+   "Federal": 104245.0,
+   "Municipal": 423.1
+  }
+ },
+ "osm_brasil": {
+  "vias": 7001380,
+  "por_classe": {
+   "residential": 3225234,
+   "unclassified": 1372109,
+   "service": 945924,
+   "track": 496125,
+   "tertiary": 365434,
+   "secondary": 221609,
+   "primary": 139530,
+   "trunk": 70643,
+   "primary_link": 32730,
+   "secondary_link": 29929,
+   "trunk_link": 29280,
+   "motorway": 28449,
+   "motorway_link": 22959,
+   "tertiary_link": 21360,
+   "road": 65
+  },
+  "share_com_surface_por_classe": {
+   "motorway": 0.969,
+   "motorway_link": 0.68,
+   "primary": 0.795,
+   "primary_link": 0.536,
+   "residential": 0.293,
+   "road": 0.154,
+   "secondary": 0.877,
+   "secondary_link": 0.688,
+   "service": 0.262,
+   "tertiary": 0.609,
+   "tertiary_link": 0.316,
+   "track": 0.343,
+   "trunk": 0.915,
+   "trunk_link": 0.557,
+   "unclassified": 0.504
+  }
+ },
+ "osm_ate_5km_dos_perimetros": {
+  "vias": 1075833,
+  "por_classe": {
+   "residential": 492685,
+   "unclassified": 275699,
+   "service": 98989,
+   "track": 98968,
+   "tertiary": 43771,
+   "secondary": 22492,
+   "primary": 16163,
+   "trunk": 11214,
+   "trunk_link": 3899,
+   "primary_link": 3019,
+   "secondary_link": 2558,
+   "motorway": 2419,
+   "tertiary_link": 2162,
+   "motorway_link": 1786,
+   "road": 9
+  },
+  "share_com_surface": 0.343,
+  "share_com_surface_por_classe": {
+   "motorway": 0.894,
+   "motorway_link": 0.663,
+   "primary": 0.753,
+   "primary_link": 0.508,
+   "residential": 0.237,
+   "road": 0.0,
+   "secondary": 0.895,
+   "secondary_link": 0.648,
+   "service": 0.277,
+   "tertiary": 0.552,
+   "tertiary_link": 0.247,
+   "track": 0.256,
+   "trunk": 0.934,
+   "trunk_link": 0.515,
+   "unclassified": 0.447
+  }
+ },
+ "mapeamento_osm_por_assentamento": {
+  "assentamentos": 8096,
+  "sem_via_mapeada_dentro_do_perimetro": 647,
+  "sem_via_mapeada_ate_5km": 170
+ },
+ "snv_ate_5km_dos_perimetros": {
+  "trechos": 2446
+ }
+}

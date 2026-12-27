@@ -1,0 +1,23 @@
+{
+ "agua": {
+  "setores": 16892,
+  "massa_suprimida_mediana": 0.0099,
+  "p90": 0.0526,
+  "massa_ponderada_por_dom_dentro": 0.013,
+  "setores_massa_acima_10pct": 601
+ },
+ "esgoto": {
+  "setores": 16892,
+  "massa_suprimida_mediana": 0.0199,
+  "p90": 0.1818,
+  "massa_ponderada_por_dom_dentro": 0.0453,
+  "setores_massa_acima_10pct": 2856
+ },
+ "lixo": {
+  "setores": 16892,
+  "massa_suprimida_mediana": 0.0099,
+  "p90": 0.0469,
+  "massa_ponderada_por_dom_dentro": 0.0127,
+  "setores_massa_acima_10pct": 413
+ }
+}

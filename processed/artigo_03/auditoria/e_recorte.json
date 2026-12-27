@@ -1,0 +1,123 @@
+{
+ "conjunto_a3_com_domicilio": 7375,
+ "conjunto_a3_sem_domicilio": 46,
+ "domicilios": 1189785,
+ "domicilios_por_forma": {
+  "aglom_rural": 225997,
+  "agua": 56,
+  "disperso": 700695,
+  "nucleo_urb": 29444,
+  "urb_alta": 199464,
+  "urb_baixa": 34129,
+  "agrovila": 139495
+ },
+ "assentamentos_com_algum_domicilio_em_setor_urbano": 420,
+ "assentamentos_com_10pct_ou_mais_em_setor_urbano": 310,
+ "assentamentos_com_50pct_ou_mais_em_setor_urbano": 189,
+ "idem_10pct_depois_da_regra_pnsr": 240,
+ "idem_50pct_depois_da_regra_pnsr": 132,
+ "assentamentos_com_agrovila": 1151,
+ "assentamentos_so_disperso": 5303,
+ "assentamentos_com_aglom_e_disperso": 1633,
+ "distancia_cidade_ou_vila_km_quantis": {
+  "0.1": 0.68,
+  "0.25": 3.245,
+  "0.5": 7.642,
+  "0.75": 14.677,
+  "0.9": 24.297
+ },
+ "distancia_cidade_ou_vila_faixas": {
+  "toca": 446,
+  "ate1": 410,
+  "1a2": 438,
+  "2a5": 1329,
+  "5a10": 1802,
+  "mais10": 2950
+ },
+ "distancia_nucleo_urbano_km_quantis": {
+  "0.1": 4.384,
+  "0.25": 11.247,
+  "0.5": 23.604,
+  "0.75": 46.921,
+  "0.9": 83.261
+ },
+ "entorno": {
+  "vizinhos_por_assentamento_quantis": {
+   "0.1": 0.0,
+   "0.25": 0.0,
+   "0.5": 1.0,
+   "0.75": 1.0,
+   "0.9": 3.0
+  },
+  "assentamentos_com_vizinho_urbano": 401,
+  "assentamentos_sem_vizinho_rural_comum": 3943,
+  "com_parte_aglomerada_dentro": 1760,
+  "destes_com_30_dom_aglomerados_no_entorno": 115,
+  "com_parte_dispersa_dentro": 7231,
+  "destes_com_30_dom_dispersos_no_entorno": 3005
+ },
+ "entorno_5pct": {
+  "vizinhos_por_assentamento_quantis": {
+   "0.1": 0.0,
+   "0.25": 0.0,
+   "0.5": 1.0,
+   "0.75": 2.0,
+   "0.9": 3.0
+  },
+  "assentamentos_com_vizinho_urbano": 455,
+  "assentamentos_sem_vizinho_rural_comum": 3133,
+  "com_parte_aglomerada_dentro": 1760,
+  "destes_com_30_dom_aglomerados_no_entorno": 165,
+  "com_parte_dispersa_dentro": 7231,
+  "destes_com_30_dom_dispersos_no_entorno": 3836
+ },
+ "anel_2km": {
+  "com_parte_aglomerada_e_30_dom_aglomerados": 452,
+  "com_parte_dispersa_e_30_dom_dispersos": 4700
+ },
+ "anel_5km": {
+  "com_parte_aglomerada_e_30_dom_aglomerados": 875,
+  "com_parte_dispersa_e_30_dom_dispersos": 5867
+ },
+ "anel_10km": {
+  "com_parte_aglomerada_e_30_dom_aglomerados": 1256,
+  "com_parte_dispersa_e_30_dom_dispersos": 6625
+ },
+ "por_regiao": {
+  "Centro-Oeste": {
+   "n": 950,
+   "dom": 164764.0,
+   "sh_urb_mediana": 0.0,
+   "com_urb_10pct": 40,
+   "d_cidade_mediana_km": 12.07
+  },
+  "Nordeste": {
+   "n": 3366,
+   "dom": 409181.0,
+   "sh_urb_mediana": 0.0,
+   "com_urb_10pct": 115,
+   "d_cidade_mediana_km": 5.846
+  },
+  "Norte": {
+   "n": 1827,
+   "dom": 448670.0,
+   "sh_urb_mediana": 0.0,
+   "com_urb_10pct": 105,
+   "d_cidade_mediana_km": 13.176
+  },
+  "Sudeste": {
+   "n": 599,
+   "dom": 124450.0,
+   "sh_urb_mediana": 0.0,
+   "com_urb_10pct": 38,
+   "d_cidade_mediana_km": 6.386
+  },
+  "Sul": {
+   "n": 633,
+   "dom": 42720.0,
+   "sh_urb_mediana": 0.0,
+   "com_urb_10pct": 12,
+   "d_cidade_mediana_km": 6.395
+  }
+ }
+}

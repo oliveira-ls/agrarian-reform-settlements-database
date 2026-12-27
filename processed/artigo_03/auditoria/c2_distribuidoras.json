@@ -1,0 +1,16 @@
+{
+ "distribuidoras": 104,
+ "por_data_final": {
+  "31/12/2022": 3,
+  "31/12/2023": 2,
+  "31/12/2025": 99
+ },
+ "com_ucbt": 103,
+ "sem_ucbt": [
+  {
+   "dist": "5370",
+   "arquivo": "Coopera_5370_2025-12-31_V11_20260822-0914",
+   "publica_ucmt": true
+  }
+ ]
+}
