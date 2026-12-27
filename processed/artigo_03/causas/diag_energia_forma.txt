@@ -1,0 +1,4 @@
+linear: ano, log capacidade, regiao                     +0.205 pp/ano  IC [+0.029, +0.382]
+linear + log distancia                                  +0.222 pp/ano  IC [+0.046, +0.398]
+efeito fixo de ano de criacao + log capacidade + regiao +0.098 pp/ano  IC [-0.082, +0.279]
+efeito fixo de ano + UF + log capacidade + log distancia +0.058 pp/ano  IC [-0.122, +0.237]

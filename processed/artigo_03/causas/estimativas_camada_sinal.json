@@ -1,0 +1,143 @@
+{
+ "camada_de_sinal": {
+  "projetos": 5324,
+  "de": 7134
+ },
+ "estimativas": [
+  {
+   "rotulo": "H1 Brasil, água, ponto médio de intervalo estreito",
+   "n": 2999,
+   "efeito_por_ano": -0.00188,
+   "ic95": [
+    -0.00361,
+    -0.00014
+   ],
+   "media_resultado": 0.0675,
+   "placebo": -0.00012,
+   "subconjuntos": -0.00184,
+   "causa_nao_observada_0_2": -0.0035,
+   "passa_basicas": true,
+   "resiste_nao_observada": true
+  },
+  {
+   "rotulo": "H1 Norte, água, ponto médio de intervalo estreito",
+   "n": 520,
+   "efeito_por_ano": 0.00209,
+   "ic95": [
+    0.00024,
+    0.00395
+   ],
+   "media_resultado": 0.0493,
+   "placebo": -0.00023,
+   "subconjuntos": 0.00207,
+   "causa_nao_observada_0_2": 0.00066,
+   "passa_basicas": true,
+   "resiste_nao_observada": false
+  },
+  {
+   "rotulo": "H1 fora do Norte, água, ponto médio de intervalo estreito",
+   "n": 2479,
+   "efeito_por_ano": -0.00337,
+   "ic95": [
+    -0.00554,
+    -0.0012
+   ],
+   "media_resultado": 0.0713,
+   "placebo": 9e-05,
+   "subconjuntos": -0.00328,
+   "causa_nao_observada_0_2": -0.00545,
+   "passa_basicas": true,
+   "resiste_nao_observada": true
+  },
+  {
+   "rotulo": "H1 Brasil, energia, medida a 100 m",
+   "n": 5324,
+   "efeito_por_ano": 0.00205,
+   "ic95": [
+    0.0004,
+    0.00371
+   ],
+   "media_resultado": 0.1333,
+   "placebo": -0.00025,
+   "subconjuntos": 0.00197,
+   "causa_nao_observada_0_2": -0.00091,
+   "passa_basicas": true,
+   "resiste_nao_observada": false
+  },
+  {
+   "rotulo": "H1 Norte, energia, medida a 100 m",
+   "n": 788,
+   "efeito_por_ano": 0.00639,
+   "ic95": [
+    0.00293,
+    0.00986
+   ],
+   "media_resultado": 0.1677,
+   "placebo": 0.00054,
+   "subconjuntos": 0.00641,
+   "causa_nao_observada_0_2": 0.00441,
+   "passa_basicas": true,
+   "resiste_nao_observada": true
+  },
+  {
+   "rotulo": "H1 fora do Norte, energia, medida a 100 m",
+   "n": 4536,
+   "efeito_por_ano": 0.00042,
+   "ic95": [
+    -0.00148,
+    0.00231
+   ],
+   "media_resultado": 0.1273,
+   "placebo": 0.00024,
+   "subconjuntos": 0.00032,
+   "causa_nao_observada_0_2": -0.00246,
+   "passa_basicas": false,
+   "resiste_nao_observada": false
+  },
+  {
+   "rotulo": "H1 Brasil, acesso, medida a 5 km sem lacuna do mapa",
+   "n": 4470,
+   "efeito_por_ano": 0.00257,
+   "ic95": [
+    4e-05,
+    0.0051
+   ],
+   "media_resultado": 0.1417,
+   "placebo": 8e-05,
+   "subconjuntos": 0.00264,
+   "causa_nao_observada_0_2": -0.00119,
+   "passa_basicas": true,
+   "resiste_nao_observada": false
+  },
+  {
+   "rotulo": "H1 Norte, acesso, medida a 5 km sem lacuna do mapa",
+   "n": 569,
+   "efeito_por_ano": 0.00601,
+   "ic95": [
+    -0.00085,
+    0.01286
+   ],
+   "media_resultado": 0.2931,
+   "placebo": 3e-05,
+   "subconjuntos": 0.00565,
+   "causa_nao_observada_0_2": 0.00302,
+   "passa_basicas": false,
+   "resiste_nao_observada": false
+  },
+  {
+   "rotulo": "H1 fora do Norte, acesso, medida a 5 km sem lacuna do mapa",
+   "n": 3901,
+   "efeito_por_ano": 0.0015,
+   "ic95": [
+    -0.00124,
+    0.00425
+   ],
+   "media_resultado": 0.1196,
+   "placebo": -9e-05,
+   "subconjuntos": 0.00166,
+   "causa_nao_observada_0_2": -0.00167,
+   "passa_basicas": false,
+   "resiste_nao_observada": false
+  }
+ ]
+}

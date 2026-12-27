@@ -1,0 +1,64 @@
+{
+ "veredictos": {
+  "Ligar": 41,
+  "Não ligar": 3
+ },
+ "registrado": {
+  "recuperacao": [
+   0.7166,
+   [
+    0.6574,
+    0.7691
+   ]
+  ],
+  "H1": {
+   "com_ato": 0,
+   "universo": 2656,
+   "fracao_wilson": [
+    0.0,
+    [
+     0.0,
+     0.0014
+    ]
+   ],
+   "projetos_com_ato_no_universo": 153,
+   "por_classe": {
+    "vencido_ate_2017": 153
+   }
+  }
+ },
+ "desvio": {
+  "recuperacao": [
+   0.8826,
+   [
+    0.8365,
+    0.917
+   ]
+  ],
+  "passa_0_8": true,
+  "H1": {
+   "com_ato": 0,
+   "universo": 2656,
+   "fracao_wilson": [
+    0.0,
+    [
+     0.0,
+     0.0014
+    ]
+   ],
+   "projetos_com_ato_no_universo": 182,
+   "por_classe": {
+    "vencido_ate_2017": 182
+   }
+  }
+ },
+ "desvio_duvida_como_ligado": {
+  "recuperacao": [
+   0.8826,
+   [
+    0.8365,
+    0.917
+   ]
+  ]
+ }
+}

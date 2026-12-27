@@ -1,0 +1,436 @@
+{
+ "H1": {
+  "enunciado": "A entrada demorada da terra reduz a ocupação do projeto e deixa a infraestrutura não atendida",
+  "tratamento": "tempo_entrada",
+  "resultado": "infra_nao_atendida",
+  "papeis": {
+   "forma_obtencao": "gatilho",
+   "tempo_entrada": "tratamento, primeira ordem",
+   "ocupacao": "segunda ordem",
+   "infra_nao_atendida": "resultado",
+   "lacuna_mapa": "medida",
+   "regiao": "confusão",
+   "distancia_cidade": "confusão",
+   "tamanho": "confusão",
+   "ano_criacao": "confusão"
+  },
+  "arestas": [
+   {
+    "de": "forma_obtencao",
+    "para": "tempo_entrada",
+    "origem": "Norma: a desapropriação para reforma agrária segue procedimento judicial de rito sumário com contraditório especial (Lei Complementar 76/1993, art. 1º), o que as outras formas de obtenção não exigem"
+   },
+   {
+    "de": "tempo_entrada",
+    "para": "ocupacao",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "ocupacao",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "tempo_entrada",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "lacuna_mapa",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "regiao",
+    "para": "forma_obtencao",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "regiao",
+    "para": "tempo_entrada",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "regiao",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "regiao",
+    "para": "lacuna_mapa",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "ano_criacao",
+    "para": "forma_obtencao",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "ano_criacao",
+    "para": "tempo_entrada",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "ano_criacao",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "distancia_cidade",
+    "para": "ocupacao",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "distancia_cidade",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "tamanho",
+    "para": "tempo_entrada",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "tamanho",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   }
+  ],
+  "latentes": [],
+  "dificeis_de_observar": [
+   "ocupacao"
+  ],
+  "cenarios": {
+   "todas as variáveis observadas": {
+    "porta_dos_fundos": [
+     [
+      "ano_criacao",
+      "regiao",
+      "tamanho"
+     ]
+    ],
+    "porta_da_frente": null,
+    "instrumental": null,
+    "identificavel": true
+   },
+   "sem ocupacao": {
+    "porta_dos_fundos": [
+     [
+      "ano_criacao",
+      "regiao",
+      "tamanho"
+     ]
+    ],
+    "porta_da_frente": null,
+    "instrumental": null,
+    "identificavel": true
+   }
+  }
+ },
+ "H2": {
+  "enunciado": "A área mal regularizada atrasa a certificação e a titulação e mantém o registro fora do prazo legal",
+  "tratamento": "divergencia_area",
+  "resultado": "registro_fora_prazo",
+  "papeis": {
+   "divergencia_area": "tratamento, primeira ordem",
+   "certificacao": "primeira ordem",
+   "titulacao": "segunda ordem",
+   "registro_fora_prazo": "resultado",
+   "regiao": "confusão",
+   "tamanho": "confusão",
+   "ano_criacao": "confusão"
+  },
+  "arestas": [
+   {
+    "de": "divergencia_area",
+    "para": "certificacao",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "certificacao",
+    "para": "titulacao",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "titulacao",
+    "para": "registro_fora_prazo",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "regiao",
+    "para": "divergencia_area",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "regiao",
+    "para": "registro_fora_prazo",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "tamanho",
+    "para": "divergencia_area",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "tamanho",
+    "para": "registro_fora_prazo",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "ano_criacao",
+    "para": "divergencia_area",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "ano_criacao",
+    "para": "registro_fora_prazo",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   }
+  ],
+  "latentes": [],
+  "dificeis_de_observar": [
+   "certificacao",
+   "titulacao"
+  ],
+  "cenarios": {
+   "todas as variáveis observadas": {
+    "porta_dos_fundos": [
+     [
+      "ano_criacao",
+      "regiao",
+      "tamanho"
+     ]
+    ],
+    "porta_da_frente": [
+     "certificacao",
+     "titulacao"
+    ],
+    "instrumental": null,
+    "identificavel": true
+   },
+   "sem certificacao": {
+    "porta_dos_fundos": [
+     [
+      "ano_criacao",
+      "regiao",
+      "tamanho"
+     ]
+    ],
+    "porta_da_frente": [
+     "titulacao"
+    ],
+    "instrumental": null,
+    "identificavel": true
+   },
+   "sem titulacao": {
+    "porta_dos_fundos": [
+     [
+      "ano_criacao",
+      "regiao",
+      "tamanho"
+     ]
+    ],
+    "porta_da_frente": [
+     "certificacao"
+    ],
+    "instrumental": null,
+    "identificavel": true
+   },
+   "sem certificacao, titulacao": {
+    "porta_dos_fundos": [
+     [
+      "ano_criacao",
+      "regiao",
+      "tamanho"
+     ]
+    ],
+    "porta_da_frente": null,
+    "instrumental": null,
+    "identificavel": true
+   }
+  }
+ },
+ "H3": {
+  "enunciado": "O crédito de instalação concedido às famílias viabiliza a infraestrutura do projeto",
+  "tratamento": "credito_instalacao",
+  "resultado": "infra_nao_atendida",
+  "papeis": {
+   "credito_instalacao": "tratamento, primeira ordem",
+   "ocupacao": "segunda ordem",
+   "infra_nao_atendida": "resultado",
+   "regiao": "confusão",
+   "distancia_cidade": "confusão",
+   "tamanho": "confusão",
+   "ano_criacao": "confusão"
+  },
+  "arestas": [
+   {
+    "de": "credito_instalacao",
+    "para": "ocupacao",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "ocupacao",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "credito_instalacao",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "regiao",
+    "para": "credito_instalacao",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "regiao",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "ano_criacao",
+    "para": "credito_instalacao",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "ano_criacao",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "tamanho",
+    "para": "credito_instalacao",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "tamanho",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "distancia_cidade",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   }
+  ],
+  "latentes": [],
+  "dificeis_de_observar": [
+   "credito_instalacao"
+  ],
+  "cenarios": {
+   "todas as variáveis observadas": {
+    "porta_dos_fundos": [
+     [
+      "ano_criacao",
+      "regiao",
+      "tamanho"
+     ]
+    ],
+    "porta_da_frente": null,
+    "instrumental": null,
+    "identificavel": true
+   },
+   "sem credito_instalacao": {
+    "porta_dos_fundos": [
+     [
+      "ano_criacao",
+      "regiao",
+      "tamanho"
+     ]
+    ],
+    "porta_da_frente": null,
+    "instrumental": null,
+    "identificavel": true
+   }
+  }
+ },
+ "H4": {
+  "enunciado": "A infraestrutura não atendida leva ao afastamento da consolidação e mantém o registro fora do prazo legal",
+  "tratamento": "infra_nao_atendida",
+  "resultado": "registro_fora_prazo",
+  "papeis": {
+   "norma_consolidacao": "gatilho",
+   "infra_nao_atendida": "tratamento, primeira ordem",
+   "afastamento": "segunda ordem",
+   "registro_fora_prazo": "resultado",
+   "regiao": "confusão",
+   "ano_criacao": "confusão",
+   "tamanho": "confusão",
+   "superintendencia": "confusão"
+  },
+  "arestas": [
+   {
+    "de": "norma_consolidacao",
+    "para": "afastamento",
+    "origem": "Norma: a Superintendência Regional, por decisão fundamentada aprovada pela Diretoria de Desenvolvimento, poderá afastar a consolidação (IN Incra 106/2021, art. 7º, § 5º)"
+   },
+   {
+    "de": "infra_nao_atendida",
+    "para": "afastamento",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "afastamento",
+    "para": "registro_fora_prazo",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "regiao",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "regiao",
+    "para": "registro_fora_prazo",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "ano_criacao",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "ano_criacao",
+    "para": "registro_fora_prazo",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "tamanho",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "superintendencia",
+    "para": "registro_fora_prazo",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   },
+   {
+    "de": "superintendencia",
+    "para": "infra_nao_atendida",
+    "origem": "Proposta de trabalho, a fundamentar em literatura e a validar"
+   }
+  ],
+  "latentes": [
+   "afastamento"
+  ],
+  "dificeis_de_observar": [],
+  "cenarios": {
+   "todas as variáveis observadas": {
+    "porta_dos_fundos": [
+     [
+      "ano_criacao",
+      "regiao",
+      "superintendencia"
+     ]
+    ],
+    "porta_da_frente": null,
+    "instrumental": [
+     "tamanho"
+    ],
+    "identificavel": true
+   }
+  }
+ }
+}

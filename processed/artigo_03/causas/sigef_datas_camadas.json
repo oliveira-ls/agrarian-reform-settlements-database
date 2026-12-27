@@ -1,0 +1,53 @@
+{
+ "sigef_privado": {
+  "registros": 1707846,
+  "status": {
+   "CERTIFICADA": 906086,
+   "REGISTRADA": 801760
+  },
+  "data_submi": {
+   "preenchidas": 1707846,
+   "minima": "2013-11-19",
+   "maxima": "2026-10-27",
+   "nos_60_dias_ate_a_maxima": 48519
+  },
+  "data_aprov": {
+   "preenchidas": 1707846,
+   "minima": "2013-11-19",
+   "maxima": "2026-10-27",
+   "nos_60_dias_ate_a_maxima": 50271
+  }
+ },
+ "sigef_publico": {
+  "registros": 161888,
+  "status": {
+   "CERTIFICADA": 133178,
+   "REGISTRADA": 28710
+  },
+  "data_submi": {
+   "preenchidas": 161888,
+   "minima": "2013-11-19",
+   "maxima": "2026-10-27",
+   "nos_60_dias_ate_a_maxima": 1965
+  },
+  "data_aprov": {
+   "preenchidas": 161888,
+   "minima": "2013-11-19",
+   "maxima": "2026-10-27",
+   "nos_60_dias_ate_a_maxima": 1969
+  }
+ },
+ "parcela_geo_sem_titulacao": {
+  "registros": 173190,
+  "status": {
+   "TITULACAO": 154740,
+   "APROVACAO_FISCAL": 18450
+  },
+  "data_submissao": {
+   "preenchidas": 173190,
+   "minima": "2013-11-19",
+   "maxima": "2026-01-05",
+   "nos_60_dias_ate_a_maxima": 3822
+  }
+ }
+}

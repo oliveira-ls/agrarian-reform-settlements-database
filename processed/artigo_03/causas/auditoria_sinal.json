@@ -1,0 +1,95 @@
+{
+ "tempo_entrada": {
+  "sem_data_obtencao": 6,
+  "negativo": 130,
+  "exatamente_zero_dias": 579,
+  "ate_30_dias": 717,
+  "obtencao_em_1_de_janeiro": 68,
+  "acima_de_20_anos": 360,
+  "quantis_anos": [
+   0.0,
+   0.42,
+   0.893,
+   1.993,
+   20.556
+  ],
+  "mediana_por_forma": {
+   "Dação": 0.0,
+   "Confisco": 0.0,
+   "Em Obtenção - TCoop.Tec. SPU": 0.02,
+   "Cessão": 0.08,
+   "Doação": 0.13,
+   "Outros": 0.28,
+   "Escritura Pública de Doação": 0.35,
+   "Cessão Gratuita": 0.4,
+   "Compra e Venda": 0.48,
+   "Adjudicação": 0.5,
+   "Desapropriação": 0.86,
+   "Em Obtenção - T.Coop.Tec. SPU": 1.02,
+   "Incorporação": 1.42,
+   "Transferência": 3.41,
+   "Desafetação": 5.95,
+   "Discriminação": 12.76,
+   "Arrecadação": 12.9,
+   "Reversão de Domínio": 16.32
+  },
+  "mediana_por_decada_de_criacao": {
+   "1930": 0.68,
+   "1940": -0.09,
+   "1980": 0.78,
+   "1990": 0.65,
+   "2000": 0.97,
+   "2010": 2.28,
+   "2020": 16.49
+  }
+ },
+ "divergencia_area": {
+  "sem_area": 246,
+  "area_declarada_igual_calculada": 0,
+  "razao_quantis": [
+   0.859,
+   0.993,
+   1.0,
+   1.007,
+   1.162
+  ],
+  "acima_de_10pct": 954,
+  "acima_de_50pct": 151,
+  "fator_dez_ou_mais": 11
+ },
+ "resultados": {
+  "infra_nao_atendida_sem_lacuna": 0.1681,
+  "infra_nao_atendida_com_lacuna": 0.3197,
+  "acesso_nao_atendido_que_e_lacuna": 0.7337,
+  "agua_largura_quantis": [
+   0.0,
+   0.022,
+   0.139,
+   0.504,
+   1.0
+  ],
+  "agua_intervalo_0_a_1": 1056,
+  "registro_fora_entre_vencidos": 0.9209,
+  "infra_nao_atendida_por_regiao": {
+   "CO": 0.125,
+   "N": 0.344,
+   "NE": 0.118,
+   "S": 0.049,
+   "SE": 0.095
+  },
+  "agua_nao_atendida_por_regiao": {
+   "CO": 0.0,
+   "N": 0.134,
+   "NE": 0.063,
+   "S": 0.0,
+   "SE": 0.017
+  },
+  "tempo_entrada_mediano_por_regiao": {
+   "CO": 0.71,
+   "N": 1.18,
+   "NE": 0.89,
+   "S": 0.57,
+   "SE": 0.88
+  }
+ }
+}

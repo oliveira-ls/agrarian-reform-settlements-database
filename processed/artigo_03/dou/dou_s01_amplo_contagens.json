@@ -1,0 +1,2081 @@
+[
+ {
+  "zip": "S01012002.zip",
+  "volumes": 1,
+  "xml_lidos": 5157,
+  "falhas_parse": 0,
+  "mantidos": 62
+ },
+ {
+  "zip": "S01012003.zip",
+  "volumes": 1,
+  "xml_lidos": 3520,
+  "falhas_parse": 0,
+  "mantidos": 51
+ },
+ {
+  "zip": "S01012004.zip",
+  "volumes": 1,
+  "xml_lidos": 3260,
+  "falhas_parse": 0,
+  "mantidos": 17
+ },
+ {
+  "zip": "S01012005.zip",
+  "volumes": 1,
+  "xml_lidos": 2038,
+  "falhas_parse": 0,
+  "mantidos": 10
+ },
+ {
+  "zip": "S01012006.zip",
+  "volumes": 1,
+  "xml_lidos": 4755,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01012007.zip",
+  "volumes": 1,
+  "xml_lidos": 4371,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01012008.zip",
+  "volumes": 1,
+  "xml_lidos": 5111,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01012009.zip",
+  "volumes": 1,
+  "xml_lidos": 6515,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01012010.zip",
+  "volumes": 1,
+  "xml_lidos": 4952,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01012011.zip",
+  "volumes": 1,
+  "xml_lidos": 6571,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01012012.zip",
+  "volumes": 1,
+  "xml_lidos": 7611,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01012013.zip",
+  "volumes": 1,
+  "xml_lidos": 7302,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01012014.zip",
+  "volumes": 1,
+  "xml_lidos": 6136,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01012015.zip",
+  "volumes": 1,
+  "xml_lidos": 5887,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01012016.zip",
+  "volumes": 1,
+  "xml_lidos": 4793,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01012017.zip",
+  "volumes": 1,
+  "xml_lidos": 5518,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01012018.zip",
+  "volumes": 1,
+  "xml_lidos": 6388,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01012019.zip",
+  "volumes": 1,
+  "xml_lidos": 5475,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01012020.zip",
+  "volumes": 1,
+  "xml_lidos": 5818,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01012021.zip",
+  "volumes": 1,
+  "xml_lidos": 5163,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01012022.zip",
+  "volumes": 1,
+  "xml_lidos": 5867,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01012023.zip",
+  "volumes": 1,
+  "xml_lidos": 4855,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01012024_parte1de2.zip.001",
+  "volumes": 2,
+  "xml_lidos": 5936,
+  "falhas_parse": 0,
+  "mantidos": 18
+ },
+ {
+  "zip": "S01012025.zip",
+  "volumes": 1,
+  "xml_lidos": 8886,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01012026.zip",
+  "volumes": 1,
+  "xml_lidos": 6385,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01022002.zip",
+  "volumes": 1,
+  "xml_lidos": 4636,
+  "falhas_parse": 0,
+  "mantidos": 43
+ },
+ {
+  "zip": "S01022003.zip",
+  "volumes": 1,
+  "xml_lidos": 4032,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01022004.zip",
+  "volumes": 1,
+  "xml_lidos": 4290,
+  "falhas_parse": 0,
+  "mantidos": 12
+ },
+ {
+  "zip": "S01022005.zip",
+  "volumes": 1,
+  "xml_lidos": 3467,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01022006.zip",
+  "volumes": 1,
+  "xml_lidos": 4244,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01022007.zip",
+  "volumes": 1,
+  "xml_lidos": 6531,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01022008.zip",
+  "volumes": 1,
+  "xml_lidos": 5418,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01022009.zip",
+  "volumes": 1,
+  "xml_lidos": 6789,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01022010.zip",
+  "volumes": 1,
+  "xml_lidos": 5139,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01022011.zip",
+  "volumes": 1,
+  "xml_lidos": 8489,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01022012.zip",
+  "volumes": 1,
+  "xml_lidos": 9034,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01022013.zip",
+  "volumes": 1,
+  "xml_lidos": 7053,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01022014.zip",
+  "volumes": 1,
+  "xml_lidos": 8051,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01022015.zip",
+  "volumes": 1,
+  "xml_lidos": 2502,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01022016.zip",
+  "volumes": 1,
+  "xml_lidos": 7169,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01022017.zip",
+  "volumes": 1,
+  "xml_lidos": 5754,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01022018.zip",
+  "volumes": 1,
+  "xml_lidos": 6017,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01022019.zip",
+  "volumes": 1,
+  "xml_lidos": 6063,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01022020.zip",
+  "volumes": 1,
+  "xml_lidos": 5287,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01022021.zip",
+  "volumes": 1,
+  "xml_lidos": 5833,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01022022.zip",
+  "volumes": 1,
+  "xml_lidos": 6189,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01022023.zip",
+  "volumes": 1,
+  "xml_lidos": 5175,
+  "falhas_parse": 0,
+  "mantidos": 20
+ },
+ {
+  "zip": "S01022024.zip",
+  "volumes": 1,
+  "xml_lidos": 5553,
+  "falhas_parse": 0,
+  "mantidos": 21
+ },
+ {
+  "zip": "S01022025.zip",
+  "volumes": 1,
+  "xml_lidos": 6648,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01022026.zip",
+  "volumes": 1,
+  "xml_lidos": 6721,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01032002.zip",
+  "volumes": 1,
+  "xml_lidos": 5892,
+  "falhas_parse": 0,
+  "mantidos": 13
+ },
+ {
+  "zip": "S01032003.zip",
+  "volumes": 1,
+  "xml_lidos": 4014,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01032004.zip",
+  "volumes": 1,
+  "xml_lidos": 6051,
+  "falhas_parse": 0,
+  "mantidos": 12
+ },
+ {
+  "zip": "S01032005.zip",
+  "volumes": 1,
+  "xml_lidos": 5642,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01032006.zip",
+  "volumes": 1,
+  "xml_lidos": 5864,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01032007.zip",
+  "volumes": 1,
+  "xml_lidos": 5360,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01032008.zip",
+  "volumes": 1,
+  "xml_lidos": 7039,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01032009.zip",
+  "volumes": 1,
+  "xml_lidos": 8170,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01032010.zip",
+  "volumes": 1,
+  "xml_lidos": 7850,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01032011.zip",
+  "volumes": 1,
+  "xml_lidos": 9102,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01032012.zip",
+  "volumes": 1,
+  "xml_lidos": 9732,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01032013.zip",
+  "volumes": 1,
+  "xml_lidos": 9985,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01032014.zip",
+  "volumes": 1,
+  "xml_lidos": 8202,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01032016.zip",
+  "volumes": 1,
+  "xml_lidos": 8529,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01032017.zip",
+  "volumes": 1,
+  "xml_lidos": 9598,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01032018.zip",
+  "volumes": 1,
+  "xml_lidos": 13116,
+  "falhas_parse": 0,
+  "mantidos": 8
+ },
+ {
+  "zip": "S01032019.zip",
+  "volumes": 1,
+  "xml_lidos": 5300,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01032020.zip",
+  "volumes": 1,
+  "xml_lidos": 6269,
+  "falhas_parse": 0,
+  "mantidos": 11
+ },
+ {
+  "zip": "S01032021.zip",
+  "volumes": 1,
+  "xml_lidos": 7955,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01032022.zip",
+  "volumes": 1,
+  "xml_lidos": 8086,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01032023.zip",
+  "volumes": 1,
+  "xml_lidos": 7948,
+  "falhas_parse": 0,
+  "mantidos": 23
+ },
+ {
+  "zip": "S01032024.zip",
+  "volumes": 1,
+  "xml_lidos": 6604,
+  "falhas_parse": 0,
+  "mantidos": 15
+ },
+ {
+  "zip": "S01032025.zip",
+  "volumes": 1,
+  "xml_lidos": 6782,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01032026.zip",
+  "volumes": 1,
+  "xml_lidos": 9228,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01042002.zip",
+  "volumes": 1,
+  "xml_lidos": 6829,
+  "falhas_parse": 0,
+  "mantidos": 43
+ },
+ {
+  "zip": "S01042003.zip",
+  "volumes": 1,
+  "xml_lidos": 4543,
+  "falhas_parse": 0,
+  "mantidos": 29
+ },
+ {
+  "zip": "S01042004.zip",
+  "volumes": 1,
+  "xml_lidos": 4723,
+  "falhas_parse": 0,
+  "mantidos": 8
+ },
+ {
+  "zip": "S01042005.zip",
+  "volumes": 1,
+  "xml_lidos": 4844,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01042006.zip",
+  "volumes": 1,
+  "xml_lidos": 4616,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01042007.zip",
+  "volumes": 1,
+  "xml_lidos": 4733,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01042008.zip",
+  "volumes": 1,
+  "xml_lidos": 6969,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01042009.zip",
+  "volumes": 1,
+  "xml_lidos": 6312,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01042010.zip",
+  "volumes": 1,
+  "xml_lidos": 7211,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01042011.zip",
+  "volumes": 1,
+  "xml_lidos": 8659,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01042012.zip",
+  "volumes": 1,
+  "xml_lidos": 12568,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01042013.zip",
+  "volumes": 1,
+  "xml_lidos": 7374,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01042014.zip",
+  "volumes": 1,
+  "xml_lidos": 8426,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01042016.zip",
+  "volumes": 1,
+  "xml_lidos": 8367,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01042017.zip",
+  "volumes": 1,
+  "xml_lidos": 8393,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01042018.zip",
+  "volumes": 1,
+  "xml_lidos": 7197,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01042019.zip",
+  "volumes": 1,
+  "xml_lidos": 6056,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01042020.zip",
+  "volumes": 1,
+  "xml_lidos": 6131,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01042021.zip",
+  "volumes": 1,
+  "xml_lidos": 7718,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01042022.zip",
+  "volumes": 1,
+  "xml_lidos": 7132,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01042023.zip",
+  "volumes": 1,
+  "xml_lidos": 6902,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01042024.zip",
+  "volumes": 1,
+  "xml_lidos": 7867,
+  "falhas_parse": 0,
+  "mantidos": 19
+ },
+ {
+  "zip": "S01042025.zip",
+  "volumes": 1,
+  "xml_lidos": 8017,
+  "falhas_parse": 0,
+  "mantidos": 8
+ },
+ {
+  "zip": "S01042026.zip",
+  "volumes": 1,
+  "xml_lidos": 8379,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01052002.zip",
+  "volumes": 1,
+  "xml_lidos": 5458,
+  "falhas_parse": 0,
+  "mantidos": 35
+ },
+ {
+  "zip": "S01052003.zip",
+  "volumes": 1,
+  "xml_lidos": 4889,
+  "falhas_parse": 0,
+  "mantidos": 9
+ },
+ {
+  "zip": "S01052004.zip",
+  "volumes": 1,
+  "xml_lidos": 5525,
+  "falhas_parse": 0,
+  "mantidos": 9
+ },
+ {
+  "zip": "S01052005.zip",
+  "volumes": 1,
+  "xml_lidos": 5500,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01052006.zip",
+  "volumes": 1,
+  "xml_lidos": 5628,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01052007.zip",
+  "volumes": 1,
+  "xml_lidos": 5516,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01052008.zip",
+  "volumes": 1,
+  "xml_lidos": 7341,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01052009.zip",
+  "volumes": 1,
+  "xml_lidos": 6538,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01052010.zip",
+  "volumes": 1,
+  "xml_lidos": 7247,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01052011.zip",
+  "volumes": 1,
+  "xml_lidos": 10137,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01052012.zip",
+  "volumes": 1,
+  "xml_lidos": 12296,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01052013.zip",
+  "volumes": 1,
+  "xml_lidos": 7288,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01052014.zip",
+  "volumes": 1,
+  "xml_lidos": 9395,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01052016.zip",
+  "volumes": 1,
+  "xml_lidos": 9684,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01052017.zip",
+  "volumes": 1,
+  "xml_lidos": 11573,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01052018.zip",
+  "volumes": 1,
+  "xml_lidos": 7152,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01052019.zip",
+  "volumes": 1,
+  "xml_lidos": 6576,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01052020.zip",
+  "volumes": 1,
+  "xml_lidos": 6763,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01052021.zip",
+  "volumes": 1,
+  "xml_lidos": 7731,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01052022.zip",
+  "volumes": 1,
+  "xml_lidos": 8792,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01052023.zip",
+  "volumes": 1,
+  "xml_lidos": 8033,
+  "falhas_parse": 0,
+  "mantidos": 21
+ },
+ {
+  "zip": "S01052024.zip",
+  "volumes": 1,
+  "xml_lidos": 7868,
+  "falhas_parse": 0,
+  "mantidos": 25
+ },
+ {
+  "zip": "S01052025.zip",
+  "volumes": 1,
+  "xml_lidos": 7940,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01052026.zip",
+  "volumes": 1,
+  "xml_lidos": 8761,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01062002.zip",
+  "volumes": 1,
+  "xml_lidos": 4455,
+  "falhas_parse": 0,
+  "mantidos": 8
+ },
+ {
+  "zip": "S01062003.zip",
+  "volumes": 1,
+  "xml_lidos": 4350,
+  "falhas_parse": 0,
+  "mantidos": 8
+ },
+ {
+  "zip": "S01062004.zip",
+  "volumes": 1,
+  "xml_lidos": 5079,
+  "falhas_parse": 0,
+  "mantidos": 14
+ },
+ {
+  "zip": "S01062005.zip",
+  "volumes": 1,
+  "xml_lidos": 5758,
+  "falhas_parse": 0,
+  "mantidos": 8
+ },
+ {
+  "zip": "S01062006.zip",
+  "volumes": 1,
+  "xml_lidos": 5282,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01062007.zip",
+  "volumes": 1,
+  "xml_lidos": 5249,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01062008.zip",
+  "volumes": 1,
+  "xml_lidos": 7845,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01062009.zip",
+  "volumes": 1,
+  "xml_lidos": 6720,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01062010.zip",
+  "volumes": 1,
+  "xml_lidos": 7364,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01062011.zip",
+  "volumes": 1,
+  "xml_lidos": 9036,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01062012.zip",
+  "volumes": 1,
+  "xml_lidos": 11668,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01062013.zip",
+  "volumes": 1,
+  "xml_lidos": 7958,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01062014.zip",
+  "volumes": 1,
+  "xml_lidos": 7899,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01062016.zip",
+  "volumes": 1,
+  "xml_lidos": 8461,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01062017.zip",
+  "volumes": 1,
+  "xml_lidos": 16322,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01062018.zip",
+  "volumes": 1,
+  "xml_lidos": 6940,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01062019.zip",
+  "volumes": 1,
+  "xml_lidos": 6086,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01062020.zip",
+  "volumes": 1,
+  "xml_lidos": 5712,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01062021.zip",
+  "volumes": 1,
+  "xml_lidos": 7513,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01062022.zip",
+  "volumes": 1,
+  "xml_lidos": 7153,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01062023.zip",
+  "volumes": 1,
+  "xml_lidos": 7441,
+  "falhas_parse": 0,
+  "mantidos": 23
+ },
+ {
+  "zip": "S01062024.zip",
+  "volumes": 1,
+  "xml_lidos": 7434,
+  "falhas_parse": 0,
+  "mantidos": 25
+ },
+ {
+  "zip": "S01062025.zip",
+  "volumes": 1,
+  "xml_lidos": 7629,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01062026.zip",
+  "volumes": 1,
+  "xml_lidos": 9479,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01072002.zip",
+  "volumes": 1,
+  "xml_lidos": 5641,
+  "falhas_parse": 0,
+  "mantidos": 12
+ },
+ {
+  "zip": "S01072003.zip",
+  "volumes": 1,
+  "xml_lidos": 4967,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01072004.zip",
+  "volumes": 1,
+  "xml_lidos": 5239,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01072005.zip",
+  "volumes": 1,
+  "xml_lidos": 5817,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01072006.zip",
+  "volumes": 1,
+  "xml_lidos": 5568,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01072007.zip",
+  "volumes": 1,
+  "xml_lidos": 5955,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01072008.zip",
+  "volumes": 1,
+  "xml_lidos": 8086,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01072009.zip",
+  "volumes": 1,
+  "xml_lidos": 7030,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01072010.zip",
+  "volumes": 1,
+  "xml_lidos": 6880,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01072011.zip",
+  "volumes": 1,
+  "xml_lidos": 9288,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01072012.zip",
+  "volumes": 1,
+  "xml_lidos": 10366,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01072013.zip",
+  "volumes": 1,
+  "xml_lidos": 8239,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01072014.zip",
+  "volumes": 1,
+  "xml_lidos": 7559,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01072016.zip",
+  "volumes": 1,
+  "xml_lidos": 7256,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01072017.zip",
+  "volumes": 1,
+  "xml_lidos": 6085,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01072018.zip",
+  "volumes": 1,
+  "xml_lidos": 7440,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01072019.zip",
+  "volumes": 1,
+  "xml_lidos": 7801,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01072020.zip",
+  "volumes": 1,
+  "xml_lidos": 6229,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01072021.zip",
+  "volumes": 1,
+  "xml_lidos": 7158,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01072022.zip",
+  "volumes": 1,
+  "xml_lidos": 6793,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01072023.zip",
+  "volumes": 1,
+  "xml_lidos": 6881,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01072024.zip",
+  "volumes": 1,
+  "xml_lidos": 7864,
+  "falhas_parse": 0,
+  "mantidos": 41
+ },
+ {
+  "zip": "S01072025.zip",
+  "volumes": 1,
+  "xml_lidos": 9295,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01072026.zip",
+  "volumes": 1,
+  "xml_lidos": 9454,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01082002.zip",
+  "volumes": 1,
+  "xml_lidos": 5083,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01082003.zip",
+  "volumes": 1,
+  "xml_lidos": 4147,
+  "falhas_parse": 0,
+  "mantidos": 14
+ },
+ {
+  "zip": "S01082004.zip",
+  "volumes": 1,
+  "xml_lidos": 5881,
+  "falhas_parse": 0,
+  "mantidos": 11
+ },
+ {
+  "zip": "S01082005.zip",
+  "volumes": 1,
+  "xml_lidos": 5855,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01082006.zip",
+  "volumes": 1,
+  "xml_lidos": 6175,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01082007.zip",
+  "volumes": 1,
+  "xml_lidos": 5817,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01082008.zip",
+  "volumes": 1,
+  "xml_lidos": 8223,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01082009.zip",
+  "volumes": 1,
+  "xml_lidos": 7072,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01082010.zip",
+  "volumes": 1,
+  "xml_lidos": 7242,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01082011.zip",
+  "volumes": 1,
+  "xml_lidos": 8666,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01082012.zip",
+  "volumes": 1,
+  "xml_lidos": 9491,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01082013.zip",
+  "volumes": 1,
+  "xml_lidos": 8450,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01082014.zip",
+  "volumes": 1,
+  "xml_lidos": 8570,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01082015.zip",
+  "volumes": 1,
+  "xml_lidos": 5454,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01082016.zip",
+  "volumes": 1,
+  "xml_lidos": 8531,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01082017.zip",
+  "volumes": 1,
+  "xml_lidos": 9554,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01082018.zip",
+  "volumes": 1,
+  "xml_lidos": 7898,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01082019.zip",
+  "volumes": 1,
+  "xml_lidos": 8253,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01082020.zip",
+  "volumes": 1,
+  "xml_lidos": 6909,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01082021.zip",
+  "volumes": 1,
+  "xml_lidos": 7050,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01082022.zip",
+  "volumes": 1,
+  "xml_lidos": 7639,
+  "falhas_parse": 0,
+  "mantidos": 11
+ },
+ {
+  "zip": "S01082023.zip",
+  "volumes": 1,
+  "xml_lidos": 7353,
+  "falhas_parse": 0,
+  "mantidos": 14
+ },
+ {
+  "zip": "S01082024.zip",
+  "volumes": 1,
+  "xml_lidos": 7704,
+  "falhas_parse": 0,
+  "mantidos": 32
+ },
+ {
+  "zip": "S01082025.zip",
+  "volumes": 1,
+  "xml_lidos": 3591,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01082026.zip",
+  "volumes": 1,
+  "xml_lidos": 8590,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01092002.zip",
+  "volumes": 1,
+  "xml_lidos": 5315,
+  "falhas_parse": 0,
+  "mantidos": 35
+ },
+ {
+  "zip": "S01092003.zip",
+  "volumes": 1,
+  "xml_lidos": 5071,
+  "falhas_parse": 0,
+  "mantidos": 10
+ },
+ {
+  "zip": "S01092004.zip",
+  "volumes": 1,
+  "xml_lidos": 5269,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01092005.zip",
+  "volumes": 1,
+  "xml_lidos": 6105,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01092006.zip",
+  "volumes": 1,
+  "xml_lidos": 6085,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01092007.zip",
+  "volumes": 1,
+  "xml_lidos": 5308,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01092008.zip",
+  "volumes": 1,
+  "xml_lidos": 8240,
+  "falhas_parse": 0,
+  "mantidos": 61
+ },
+ {
+  "zip": "S01092009.zip",
+  "volumes": 1,
+  "xml_lidos": 6305,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01092010.zip",
+  "volumes": 1,
+  "xml_lidos": 6180,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01092011.zip",
+  "volumes": 1,
+  "xml_lidos": 7905,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01092012.zip",
+  "volumes": 1,
+  "xml_lidos": 8377,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01092013.zip",
+  "volumes": 1,
+  "xml_lidos": 8303,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01092014.zip",
+  "volumes": 1,
+  "xml_lidos": 9602,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01092015.zip",
+  "volumes": 1,
+  "xml_lidos": 7499,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01092016.zip",
+  "volumes": 1,
+  "xml_lidos": 12327,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01092017.zip",
+  "volumes": 1,
+  "xml_lidos": 5684,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01092018.zip",
+  "volumes": 1,
+  "xml_lidos": 7506,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01092019.zip",
+  "volumes": 1,
+  "xml_lidos": 7243,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01092020.zip",
+  "volumes": 1,
+  "xml_lidos": 7168,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01092021.zip",
+  "volumes": 1,
+  "xml_lidos": 8037,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01092022.zip",
+  "volumes": 1,
+  "xml_lidos": 7545,
+  "falhas_parse": 0,
+  "mantidos": 15
+ },
+ {
+  "zip": "S01092023.zip",
+  "volumes": 1,
+  "xml_lidos": 7413,
+  "falhas_parse": 0,
+  "mantidos": 16
+ },
+ {
+  "zip": "S01092024.zip",
+  "volumes": 1,
+  "xml_lidos": 7805,
+  "falhas_parse": 0,
+  "mantidos": 12
+ },
+ {
+  "zip": "S01092025.zip",
+  "volumes": 1,
+  "xml_lidos": 9249,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01092026.zip",
+  "volumes": 1,
+  "xml_lidos": 8927,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01102002.zip",
+  "volumes": 1,
+  "xml_lidos": 5763,
+  "falhas_parse": 0,
+  "mantidos": 18
+ },
+ {
+  "zip": "S01102003.zip",
+  "volumes": 1,
+  "xml_lidos": 5492,
+  "falhas_parse": 0,
+  "mantidos": 25
+ },
+ {
+  "zip": "S01102004.zip",
+  "volumes": 1,
+  "xml_lidos": 5434,
+  "falhas_parse": 0,
+  "mantidos": 14
+ },
+ {
+  "zip": "S01102005.zip",
+  "volumes": 1,
+  "xml_lidos": 5590,
+  "falhas_parse": 0,
+  "mantidos": 8
+ },
+ {
+  "zip": "S01102006.zip",
+  "volumes": 1,
+  "xml_lidos": 5322,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01102007.zip",
+  "volumes": 1,
+  "xml_lidos": 6048,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01102008.zip",
+  "volumes": 1,
+  "xml_lidos": 9316,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01102009.zip",
+  "volumes": 1,
+  "xml_lidos": 6728,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01102010.zip",
+  "volumes": 1,
+  "xml_lidos": 6666,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01102011.zip",
+  "volumes": 1,
+  "xml_lidos": 9154,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01102012.zip",
+  "volumes": 1,
+  "xml_lidos": 9708,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01102013.zip",
+  "volumes": 1,
+  "xml_lidos": 6334,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01102014.zip",
+  "volumes": 1,
+  "xml_lidos": 9801,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01102015.zip",
+  "volumes": 1,
+  "xml_lidos": 8591,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01102016.zip",
+  "volumes": 1,
+  "xml_lidos": 9702,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01102017.zip",
+  "volumes": 1,
+  "xml_lidos": 6263,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01102018.zip",
+  "volumes": 1,
+  "xml_lidos": 7816,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01102019.zip",
+  "volumes": 1,
+  "xml_lidos": 7212,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01102020.zip",
+  "volumes": 1,
+  "xml_lidos": 7176,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01102021.zip",
+  "volumes": 1,
+  "xml_lidos": 7127,
+  "falhas_parse": 0,
+  "mantidos": 11
+ },
+ {
+  "zip": "S01102022.zip",
+  "volumes": 1,
+  "xml_lidos": 6534,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01102023.zip",
+  "volumes": 1,
+  "xml_lidos": 7200,
+  "falhas_parse": 0,
+  "mantidos": 17
+ },
+ {
+  "zip": "S01102024.zip",
+  "volumes": 1,
+  "xml_lidos": 10276,
+  "falhas_parse": 0,
+  "mantidos": 41
+ },
+ {
+  "zip": "S01102025.zip",
+  "volumes": 1,
+  "xml_lidos": 9298,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01102026.zip",
+  "volumes": 1,
+  "xml_lidos": 7857,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01112002.zip",
+  "volumes": 1,
+  "xml_lidos": 5332,
+  "falhas_parse": 0,
+  "mantidos": 74
+ },
+ {
+  "zip": "S01112003.zip",
+  "volumes": 1,
+  "xml_lidos": 5612,
+  "falhas_parse": 0,
+  "mantidos": 28
+ },
+ {
+  "zip": "S01112004.zip",
+  "volumes": 1,
+  "xml_lidos": 4848,
+  "falhas_parse": 0,
+  "mantidos": 9
+ },
+ {
+  "zip": "S01112005.zip",
+  "volumes": 1,
+  "xml_lidos": 5235,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01112006.zip",
+  "volumes": 1,
+  "xml_lidos": 6142,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01112007.zip",
+  "volumes": 1,
+  "xml_lidos": 6053,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01112008.zip",
+  "volumes": 1,
+  "xml_lidos": 8422,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01112009.zip",
+  "volumes": 1,
+  "xml_lidos": 6587,
+  "falhas_parse": 0,
+  "mantidos": 8
+ },
+ {
+  "zip": "S01112010.zip",
+  "volumes": 1,
+  "xml_lidos": 6557,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01112011.zip",
+  "volumes": 1,
+  "xml_lidos": 7324,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01112012.zip",
+  "volumes": 1,
+  "xml_lidos": 10033,
+  "falhas_parse": 0,
+  "mantidos": 3
+ },
+ {
+  "zip": "S01112013.zip",
+  "volumes": 1,
+  "xml_lidos": 7712,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01112014.zip",
+  "volumes": 1,
+  "xml_lidos": 9798,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01112015.zip",
+  "volumes": 1,
+  "xml_lidos": 8167,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01112016.zip",
+  "volumes": 1,
+  "xml_lidos": 6369,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01112017.zip",
+  "volumes": 1,
+  "xml_lidos": 2715,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01112018.zip",
+  "volumes": 1,
+  "xml_lidos": 8498,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01112019.zip",
+  "volumes": 1,
+  "xml_lidos": 6843,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01112020.zip",
+  "volumes": 1,
+  "xml_lidos": 7885,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01112021.zip",
+  "volumes": 1,
+  "xml_lidos": 7085,
+  "falhas_parse": 0,
+  "mantidos": 6
+ },
+ {
+  "zip": "S01112022.zip",
+  "volumes": 1,
+  "xml_lidos": 6137,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01112023.zip",
+  "volumes": 1,
+  "xml_lidos": 7378,
+  "falhas_parse": 0,
+  "mantidos": 36
+ },
+ {
+  "zip": "S01112024.zip",
+  "volumes": 1,
+  "xml_lidos": 7878,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01112025.zip",
+  "volumes": 1,
+  "xml_lidos": 8411,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01112026_Atualizado185747.zip",
+  "volumes": 1,
+  "xml_lidos": 682,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01122002.zip",
+  "volumes": 1,
+  "xml_lidos": 5230,
+  "falhas_parse": 0,
+  "mantidos": 61
+ },
+ {
+  "zip": "S01122003.zip",
+  "volumes": 1,
+  "xml_lidos": 6991,
+  "falhas_parse": 0,
+  "mantidos": 87
+ },
+ {
+  "zip": "S01122004.zip",
+  "volumes": 1,
+  "xml_lidos": 6422,
+  "falhas_parse": 0,
+  "mantidos": 15
+ },
+ {
+  "zip": "S01122005.zip",
+  "volumes": 1,
+  "xml_lidos": 7949,
+  "falhas_parse": 0,
+  "mantidos": 19
+ },
+ {
+  "zip": "S01122006.zip",
+  "volumes": 1,
+  "xml_lidos": 7135,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01122007.zip",
+  "volumes": 1,
+  "xml_lidos": 6652,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01122008.zip",
+  "volumes": 1,
+  "xml_lidos": 10834,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01122009.zip",
+  "volumes": 1,
+  "xml_lidos": 7765,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01122010.zip",
+  "volumes": 1,
+  "xml_lidos": 9628,
+  "falhas_parse": 0,
+  "mantidos": 8
+ },
+ {
+  "zip": "S01122011.zip",
+  "volumes": 1,
+  "xml_lidos": 8469,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01122012.zip",
+  "volumes": 1,
+  "xml_lidos": 8470,
+  "falhas_parse": 0,
+  "mantidos": 1
+ },
+ {
+  "zip": "S01122013.zip",
+  "volumes": 1,
+  "xml_lidos": 9419,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01122014.zip",
+  "volumes": 1,
+  "xml_lidos": 10382,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01122015.zip",
+  "volumes": 1,
+  "xml_lidos": 8065,
+  "falhas_parse": 0,
+  "mantidos": 5
+ },
+ {
+  "zip": "S01122016.zip",
+  "volumes": 1,
+  "xml_lidos": 7219,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01122017.zip",
+  "volumes": 1,
+  "xml_lidos": 9988,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01122018.zip",
+  "volumes": 1,
+  "xml_lidos": 10671,
+  "falhas_parse": 0,
+  "mantidos": 4
+ },
+ {
+  "zip": "S01122019.zip",
+  "volumes": 1,
+  "xml_lidos": 9064,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01122020.zip",
+  "volumes": 1,
+  "xml_lidos": 10239,
+  "falhas_parse": 0,
+  "mantidos": 16
+ },
+ {
+  "zip": "S01122021.zip",
+  "volumes": 1,
+  "xml_lidos": 10586,
+  "falhas_parse": 0,
+  "mantidos": 15
+ },
+ {
+  "zip": "S01122022.zip",
+  "volumes": 1,
+  "xml_lidos": 10035,
+  "falhas_parse": 0,
+  "mantidos": 27
+ },
+ {
+  "zip": "S01122023.zip",
+  "volumes": 1,
+  "xml_lidos": 9555,
+  "falhas_parse": 0,
+  "mantidos": 95
+ },
+ {
+  "zip": "S01122024_Parte_01.zip",
+  "volumes": 1,
+  "xml_lidos": 11224,
+  "falhas_parse": 0,
+  "mantidos": 7
+ },
+ {
+  "zip": "S01122024_Parte_02.zip",
+  "volumes": 1,
+  "xml_lidos": 1527,
+  "falhas_parse": 0,
+  "mantidos": 8
+ },
+ {
+  "zip": "S01122025_Parte1.zip",
+  "volumes": 1,
+  "xml_lidos": 11884,
+  "falhas_parse": 0,
+  "mantidos": 2
+ },
+ {
+  "zip": "S01122025_Parte2.zip",
+  "volumes": 1,
+  "xml_lidos": 0,
+  "falhas_parse": 0,
+  "mantidos": 0
+ },
+ {
+  "zip": "S01122025_Parte3.zip",
+  "volumes": 1,
+  "xml_lidos": 0,
+  "falhas_parse": 0,
+  "mantidos": 0
+ }
+]

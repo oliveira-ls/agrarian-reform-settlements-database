@@ -1,0 +1,19 @@
+digraph H1 {
+  rankdir=LR;
+  forma_obtencao -> tempo_entrada;
+  tempo_entrada -> ocupacao;
+  ocupacao -> infra_nao_atendida;
+  tempo_entrada -> infra_nao_atendida;
+  lacuna_mapa -> infra_nao_atendida;
+  regiao -> forma_obtencao;
+  regiao -> tempo_entrada;
+  regiao -> infra_nao_atendida;
+  regiao -> lacuna_mapa;
+  ano_criacao -> forma_obtencao;
+  ano_criacao -> tempo_entrada;
+  ano_criacao -> infra_nao_atendida;
+  distancia_cidade -> ocupacao;
+  distancia_cidade -> infra_nao_atendida;
+  tamanho -> tempo_entrada;
+  tamanho -> infra_nao_atendida;
+}

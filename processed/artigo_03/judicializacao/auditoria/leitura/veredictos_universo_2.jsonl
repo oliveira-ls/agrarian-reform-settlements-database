@@ -1,0 +1,188 @@
+{"id": "000096566", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000097721", "universo": "nao", "motivo_fora": "tributario", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "natureza e compensação da contribuição ao INCRA"}
+{"id": "000099832", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "pagamento de precatório da indenização e prazo dos TDA"}
+{"id": "000100296", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000100960", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": "cobertura vegetal no valor da indenização"}
+{"id": "000102333", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000102604", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000102844", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "acordo homologado na desapropriação e liberação de TDA"}
+{"id": "000104553", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": "reserva legal no cálculo de produtividade da vistoria, não da indenização"}
+{"id": "000104831", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000104945", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000105110", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000105165", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000105260", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000105278", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000105884", "universo": "nao", "motivo_fora": "utilidade_publica", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "desapropriação para obra viária"}
+{"id": "000107200", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000107578", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000109539", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "cautelar para suspender procedimento expropriatório e provar produtividade"}
+{"id": "000109755", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000109756", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000116872", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000118419", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000118474", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000120019", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "honorários e despesas em desapropriação encerrada por acordo"}
+{"id": "000120262", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000120333", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "beneficiarios": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "assentado no sentido de firmado, não beneficiário"}
+{"id": "000120505", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000124057", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "vedação de vistoria por invasão, conflito agrário não reconhecido"}
+{"id": "000128458", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000129527", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000129561", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000129569", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000129730", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "intimação do Ministério Público na desapropriação"}
+{"id": "000129801", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000129936", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "intimação do Ministério Público na desapropriação"}
+{"id": "000133747", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000134472", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000134640", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "despesas de reflorestamento tratadas como benfeitoria, não matéria ambiental"}
+{"id": "000134855", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000136404", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000136936", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "intimação pessoal do Ministério Público na desapropriação"}
+{"id": "000138815", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000141391", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "conflito", "obs": "área de interesse ecológico contestada no decreto, também cobertura vegetal na indenização"}
+{"id": "000141398", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000142612", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000144579", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000145004", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "desapropriação estadual para colônias agrícolas, finalidade análoga à reforma agrária"}
+{"id": "000146766", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000147343", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "produtividade do imóvel e prova pericial"}
+{"id": "000147667", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "embargos de divergência sobre laudo de avaliação"}
+{"id": "000150143", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000150684", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000150700", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000150900", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "isenção de custas em ações ligadas à desapropriação agrária, não exação"}
+{"id": "000151190", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000151886", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000153502", "universo": "sim", "motivo_fora": null, "topicos": {"infraestrutura": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "competência em cobrança por moradias de assentamento com verba do INCRA"}
+{"id": "000155296", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": ["posse"], "ambiental_contexto": null, "obs": "permanência de famílias ocupantes até o trânsito da desapropriação"}
+{"id": "000155561", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "correção monetária e juros sobre TDA"}
+{"id": "000156257", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000156285", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000158602", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000159430", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000161227", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000161261", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000162422", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000164435", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "nulidade do ato expropriatório por área inferior ao limite legal"}
+{"id": "000165856", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000168670", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000171659", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000173025", "universo": "duvida", "motivo_fora": null, "topicos": {"obtencao": "certo", "beneficiarios": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "levantamento de indenização por credor, espécie de desapropriação não identificada no texto"}
+{"id": "000174107", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000179698", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000180198", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "precatório complementar e juros na desapropriação agrária"}
+{"id": "000185552", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000186351", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000186568", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000190167", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000190559", "universo": "nao", "motivo_fora": "utilidade_publica", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "desistência de desapropriação estadual por utilidade pública"}
+{"id": "000190931", "universo": "duvida", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": "cobertura vegetal na indenização, sem menção à finalidade de reforma agrária"}
+{"id": "000190971", "universo": "duvida", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "juros da desapropriação, finalidade expropriatória não indicada no texto"}
+{"id": "000194199", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000194992", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": ["ambiental"], "ambiental_contexto": "avaliacao", "obs": "indenização da mata nativa não atribuída como ambiental"}
+{"id": "000196277", "universo": "duvida", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "indenização e juros, finalidade expropriatória não indicada no texto"}
+{"id": "000197156", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000198589", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000199618", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000200465", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000200466", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000201828", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000204555", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000207471", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000211172", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000211379", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "beneficiarios": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "ordem preferencial refere-se a precatórios, não a beneficiários"}
+{"id": "000211389", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000214780", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": "cobertura vegetal e preservação permanente na reavaliação"}
+{"id": "000217095", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000218940", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "correção monetária de TDA"}
+{"id": "000220565", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "depósito e dúvida superveniente sobre domínio"}
+{"id": "000225158", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "avaliação de área com loteamento urbano aprovado"}
+{"id": "000237581", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000242531", "universo": "nao", "motivo_fora": "outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "TDA recusado à penhora em execução fiscal"}
+{"id": "000257383", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "caducidade do decreto expropriatório"}
+{"id": "000270419", "universo": "nao", "motivo_fora": "utilidade_publica", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "desapropriação estadual por interesse social expressamente distinta de reforma agrária"}
+{"id": "000272296", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "liberação de indenização paga em TDA"}
+{"id": "000273625", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "correção monetária de TDA"}
+{"id": "000283466", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000285260", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "correção monetária de TDA"}
+{"id": "000285291", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "correção monetária de TDA"}
+{"id": "000289706", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000306755", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "indenização por rebanho perdido durante esbulho e juros sobre área apossada"}
+{"id": "000308168", "universo": "nao", "motivo_fora": "utilidade_publica", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "expropriação pelo DL 3.365, reforma agrária citada só por contraste"}
+{"id": "000319258", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000328443", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "pequena e média propriedade insuscetível após partilha"}
+{"id": "000334474", "universo": "duvida", "motivo_fora": null, "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "indenização contra estado por descumprir ordem judicial, vínculo agrário só no índice"}
+{"id": "000341851", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000346761", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "município desapropria para reassentar população rural atingida por represa"}
+{"id": "000351132", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "correção monetária de TDA"}
+{"id": "000355125", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "resgate de TDA, mandado de segurança não conhecido"}
+{"id": "000358131", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "impostos não podem desfalcar a indenização"}
+{"id": "000358656", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "deságio de TDA na indenização"}
+{"id": "000358984", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "deságio de TDA na indenização"}
+{"id": "000370731", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "caducidade do decreto expropriatório"}
+{"id": "000371588", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "interdito proibitório usado como cautelar contra a expropriação, sem conflito possessório"}
+{"id": "000373909", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "competência municipal para desapropriar empresa rural para assentamento"}
+{"id": "000377974", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "correção monetária de TDA"}
+{"id": "000388425", "universo": "duvida", "motivo_fora": null, "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "decadência contra portaria ministerial de conteúdo não identificado"}
+{"id": "000388471", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "valor de TDA sem inflação de janeiro de 1989"}
+{"id": "000388513", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "valor de TDA sem inflação de janeiro de 1989"}
+{"id": "000388561", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "valor de TDA sem inflação de janeiro de 1989"}
+{"id": "000388711", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "valor de TDA sem inflação de janeiro de 1989"}
+{"id": "000388718", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "valor de TDA sem inflação de janeiro de 1989"}
+{"id": "000388760", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "valor de TDA sem inflação de janeiro de 1989"}
+{"id": "000388761", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "correção monetária de TDA"}
+{"id": "000388897", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "valor de TDA sem inflação de janeiro de 1989"}
+{"id": "000391760", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000392511", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "habilitação de cessionário do crédito indenizatório"}
+{"id": "000392648", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "esbulho coletivo impede vistoria, independente do momento"}
+{"id": "000392887", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "multa para expedição de TDA complementar"}
+{"id": "000396137", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "prazo de resgate de TDA complementar"}
+{"id": "000397069", "universo": "sim", "motivo_fora": null, "topicos": {}, "faltantes": ["infraestrutura"], "ambiental_contexto": null, "obs": "eletrificação rural de família assentada, sem tópico atribuído"}
+{"id": "000403155", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "astreintes para escrituração de TDA"}
+{"id": "000409229", "universo": "sim", "motivo_fora": null, "topicos": {"beneficiarios": "certo", "infraestrutura": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "retirada de família de lote, moradia como direito social, não obra"}
+{"id": "000413072", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000415474", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "invasão suspende o procedimento expropriatório"}
+{"id": "000415602", "universo": "sim", "motivo_fora": null, "topicos": {"posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "possessória contra o INCRA sobre imóvel destinado à reforma agrária"}
+{"id": "000424203", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "embargos à execução da indenização"}
+{"id": "000424419", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "prazo de resgate de TDA complementar"}
+{"id": "000426770", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "invasão impede vistoria"}
+{"id": "000429412", "universo": "sim", "motivo_fora": null, "topicos": {}, "faltantes": ["ambiental"], "ambiental_contexto": "conflito", "obs": "assentamento inviável por degradação de mata atlântica e preservação permanente"}
+{"id": "000429539", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "rescisória de sentença homologatória do preço"}
+{"id": "000429870", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "legitimidade do INCRA para reivindicar área discriminada de assentamento"}
+{"id": "000430198", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "TDA complementar e juros"}
+{"id": "000432044", "universo": "sim", "motivo_fora": null, "topicos": {"posse": "certo"}, "faltantes": ["beneficiarios"], "ambiental_contexto": null, "obs": "manutenção de posse de lote de assentamento contra o INCRA"}
+{"id": "000436048", "universo": "sim", "motivo_fora": null, "topicos": {}, "faltantes": ["beneficiarios"], "ambiental_contexto": null, "obs": "vedação a quem já recebeu lote, art. 20 da Lei 8.629"}
+{"id": "000437619", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": "reserva legal no cálculo de produtividade, não da indenização"}
+{"id": "000438166", "universo": "nao", "motivo_fora": "ambiental_outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "desapropriação indireta por parque nacional, assentamento antigo só como histórico"}
+{"id": "000441777", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000442429", "universo": "sim", "motivo_fora": null, "topicos": {}, "faltantes": ["obtencao", "posse"], "ambiental_contexto": null, "obs": "reivindicatória do INCRA em área discriminada para assentamento, benfeitorias"}
+{"id": "000449311", "universo": "nao", "motivo_fora": "outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "anistia política de militar"}
+{"id": "000449936", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": "rescisória por indenização excessiva, nova perícia"}
+{"id": "000450059", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "multa por atraso na emissão de TDA"}
+{"id": "000450972", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000453208", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000459748", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "TDA complementares e juros moratórios na execução"}
+{"id": "000460350", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000460905", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "imóvel inadequado para assentamento, produtividade e indenização"}
+{"id": "000461162", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000464936", "universo": "sim", "motivo_fora": null, "topicos": {"posse": "certo"}, "faltantes": ["beneficiarios"], "ambiental_contexto": null, "obs": "posseira reconhecida como apta a beneficiária, não atribuído"}
+{"id": "000466198", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": ["ambiental"], "ambiental_contexto": "avaliacao", "obs": "passivo ambiental deduzido da indenização discutido no julgado"}
+{"id": "000466199", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000467801", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "anulação convertida em desapropriação indireta, juros compensatórios"}
+{"id": "000471120", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "simulação no desmembramento, invasão só mencionada de passagem"}
+{"id": "000472412", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": "passivo ambiental retido da indenização como obrigação propter rem"}
+{"id": "000472507", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000479887", "universo": "duvida", "motivo_fora": null, "topicos": {"obtencao": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "resolução de alienação de terra pública, destinação agrária não explícita"}
+{"id": "000481316", "universo": "nao", "motivo_fora": "nome_de_orgao", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "prescrição em processo disciplinar de servidor, fraude em lote só como fato"}
+{"id": "000481336", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000482786", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000482896", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000484185", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "médias propriedades contíguas com registros distintos"}
+{"id": "000484187", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000484503", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "correção monetária sobre TDA"}
+{"id": "000485668", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000486368", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "imóvel urbano insuscetível de desapropriação agrária"}
+{"id": "000487161", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "invasão suspende o processo expropriatório"}
+{"id": "000489839", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "invasão anula vistoria"}

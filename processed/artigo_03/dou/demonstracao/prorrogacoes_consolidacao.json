@@ -1,0 +1,242 @@
+{
+ "atos_lidos": 2260,
+ "atos": 45,
+ "de_2005_em_diante": 28,
+ "por_ano": {
+  "2002": 7,
+  "2003": 5,
+  "2004": 5,
+  "2005": 3,
+  "2006": 3,
+  "2008": 20,
+  "2009": 1,
+  "2021": 1
+ },
+ "lista": [
+  {
+   "linha_extracao": 8,
+   "pub_date": "07/01/2002",
+   "identifica": "A"
+  },
+  {
+   "linha_extracao": 33,
+   "pub_date": "11/01/2002",
+   "identifica": "A"
+  },
+  {
+   "linha_extracao": 34,
+   "pub_date": "11/01/2002",
+   "identifica": "R"
+  },
+  {
+   "linha_extracao": 69,
+   "pub_date": "29/01/2002",
+   "identifica": "R"
+  },
+  {
+   "linha_extracao": 74,
+   "pub_date": "27/02/2003",
+   "identifica": "RESOLUÇÃO Nº 1, DO DE 18 DE FEVERER0 DE 2003"
+  },
+  {
+   "linha_extracao": 135,
+   "pub_date": "13/09/2002",
+   "identifica": "RESOLUÇÃO Nº 2, DE 5 DE AGOSTO DE 2002"
+  },
+  {
+   "linha_extracao": 136,
+   "pub_date": "13/09/2002",
+   "identifica": "RESOLUÇÃO Nº 3, DE 6 DE AGOSTO DE 2002"
+  },
+  {
+   "linha_extracao": 337,
+   "pub_date": "11/10/2002",
+   "identifica": "RESOLUÇÃO Nº 4, DE 27 DE SETEMRO DE 2002"
+  },
+  {
+   "linha_extracao": 652,
+   "pub_date": "30/06/2004",
+   "identifica": "RESOLUÇÃO Nº 1, DE 13 DE FEVEREIRO DE 2004"
+  },
+  {
+   "linha_extracao": 738,
+   "pub_date": "24/12/2003",
+   "identifica": "RESOLUÇÃO Nº 10, DE 31 DE OUTUBRO DE 2003"
+  },
+  {
+   "linha_extracao": 739,
+   "pub_date": "24/12/2003",
+   "identifica": "RESOLUÇÃO Nº 11, DE 31 DE OUTUBRO DE 2003"
+  },
+  {
+   "linha_extracao": 740,
+   "pub_date": "24/12/2003",
+   "identifica": "RESOLUÇÃO Nº 12, DE 31 DE OUTUBRO DE 2003"
+  },
+  {
+   "linha_extracao": 741,
+   "pub_date": "24/12/2003",
+   "identifica": "RESOLUÇÃO Nº 13, DE 31 DE OUTUBRO DE 2003"
+  },
+  {
+   "linha_extracao": 756,
+   "pub_date": "28/04/2004",
+   "identifica": "RESOLUÇÃO Nº 1, DE 13 DE FEVEREIRO DE 2004"
+  },
+  {
+   "linha_extracao": 803,
+   "pub_date": "27/08/2004",
+   "identifica": "RESOLUÇÃO Nº 4, DE 10 DE AGOSTO DE 2004"
+  },
+  {
+   "linha_extracao": 848,
+   "pub_date": "08/12/2004",
+   "identifica": "RESOLUÇÃO Nº 7, DE 25 DE NOVEMBRO DE 2004"
+  },
+  {
+   "linha_extracao": 849,
+   "pub_date": "08/12/2004",
+   "identifica": "RESOLUÇÃO Nº 8, DE 25 DE NOVEMBRO DE 2004"
+  },
+  {
+   "linha_extracao": 863,
+   "pub_date": "03/08/2005",
+   "identifica": "RESOLUÇÃO Nº 4, DE 7 DE JUNHO DE 2005"
+  },
+  {
+   "linha_extracao": 867,
+   "pub_date": "25/08/2005",
+   "identifica": "RESOLUÇÃO Nº 6, DE 4 DE AGOSTO DE 2005"
+  },
+  {
+   "linha_extracao": 905,
+   "pub_date": "09/12/2005",
+   "identifica": "RESOLUÇÃO Nº 12, DE 23 DE NOVEMBRO DE 2005"
+  },
+  {
+   "linha_extracao": 915,
+   "pub_date": "10/08/2006",
+   "identifica": "RESOLUÇÃO Nº 6, DE 18 DE JULHO DE 2006"
+  },
+  {
+   "linha_extracao": 916,
+   "pub_date": "10/08/2006",
+   "identifica": "RESOLUÇÃO Nº 7, DE 18 DE JULHO DE 2006"
+  },
+  {
+   "linha_extracao": 924,
+   "pub_date": "22/11/2006",
+   "identifica": "RESOLUÇÃO Nº 28, DE 25 DE OUTUBRO DE 2006"
+  },
+  {
+   "linha_extracao": 985,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 5, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 986,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 6, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 992,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 12, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 998,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 18, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1000,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 20, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1003,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 23, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1004,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 24, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1005,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 25, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1006,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 26, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1009,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 29, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1011,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 31, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1015,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 35, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1016,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 36, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1018,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 38, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1019,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 39, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1026,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 46, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1027,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 47, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1032,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 52, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1039,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 59, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1041,
+   "pub_date": "04/09/2008",
+   "identifica": "RESOLUÇÃO Nº 61, DE 25 DE JULHO DE 2008"
+  },
+  {
+   "linha_extracao": 1089,
+   "pub_date": "27/11/2009",
+   "identifica": "RESOLUÇÃO Nº 8, DE 25 DE NOVEMBRO DE 2009"
+  },
+  {
+   "linha_extracao": 1500,
+   "pub_date": "07/05/2021",
+   "identifica": ""
+  }
+ ]
+}

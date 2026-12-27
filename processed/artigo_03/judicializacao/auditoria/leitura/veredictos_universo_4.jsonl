@@ -1,0 +1,188 @@
+{"id": "000654598", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000655343", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000656024", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000656992", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000658076", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000661927", "universo": "nao", "motivo_fora": "outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "execução fiscal de crédito rural, honorários na Lei 11.775"}
+{"id": "000666052", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000666180", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000666209", "universo": "nao", "motivo_fora": "outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "execução fiscal de crédito rural, honorários na Lei 11.775"}
+{"id": "000668316", "universo": "nao", "motivo_fora": "utilidade_publica", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "posseiro atingido por barragem de hidrelétrica, acordo com concessionária"}
+{"id": "000669466", "universo": "nao", "motivo_fora": "indigena", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000669467", "universo": "nao", "motivo_fora": "indigena", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000669811", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000727555", "universo": "sim", "motivo_fora": null, "topicos": {"beneficiarios": "certo", "titulacao": "certo", "consolidacao": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "titulação individual de assentado, sem emancipação do projeto"}
+{"id": "000728120", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "errado"}, "faltantes": ["posse"], "ambiental_contexto": null, "obs": "intervenção do INCRA em possessória, desapropriação só como contexto"}
+{"id": "000728138", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "benfeitorias de arrendatário na desapropriação do INCRA"}
+{"id": "000731119", "universo": "duvida", "motivo_fora": null, "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "rescisão de contrato de serviços com INCRA envolvendo projetos de assentados"}
+{"id": "000731778", "universo": "duvida", "motivo_fora": null, "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "bloqueio de indenização para obras ambientais, finalidade da desapropriação não indicada"}
+{"id": "000732532", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000733153", "universo": "sim", "motivo_fora": null, "topicos": {"ambiental": "certo"}, "faltantes": ["beneficiarios"], "ambiental_contexto": "conflito", "obs": "assentada em floresta nacional pede indenização por negativa de desmatamento"}
+{"id": "000737094", "universo": "sim", "motivo_fora": null, "topicos": {"posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000740338", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000754439", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000756680", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000757259", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000758621", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000758695", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000758721", "universo": "sim", "motivo_fora": null, "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "ressarcimento de convênio de execução do programa de reforma agrária"}
+{"id": "000763275", "universo": "nao", "motivo_fora": "outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "previdenciário, tempo rural de servidor"}
+{"id": "000764739", "universo": "nao", "motivo_fora": "ambiental_outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "ação civil pública por desmatamento em terra pública"}
+{"id": "000768064", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000772480", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "errado"}, "faltantes": ["posse"], "ambiental_contexto": null, "obs": "reivindicatória de área em assentamento, discriminação citada de passagem"}
+{"id": "000778030", "universo": "nao", "motivo_fora": "outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "previdenciário, contagem recíproca de tempo rural"}
+{"id": "000779013", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000779191", "universo": "sim", "motivo_fora": null, "topicos": {}, "faltantes": ["posse"], "ambiental_contexto": null, "obs": "reivindicatória do INCRA em imóvel da União para reforma agrária"}
+{"id": "000782367", "universo": "nao", "motivo_fora": "outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "servidores, quintos e prescrição"}
+{"id": "000789431", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000790910", "universo": "sim", "motivo_fora": null, "topicos": {"posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000801537", "universo": "nao", "motivo_fora": "outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "servidor, averbação de tempo de aluno aprendiz"}
+{"id": "000804250", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000807271", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000811515", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000815084", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000816481", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000818154", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000819152", "universo": "nao", "motivo_fora": "outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "previdenciário de servidor, termo usado no sentido de ficou decidido"}
+{"id": "000819412", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000823612", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000826674", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000827450", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "000828081", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo", "beneficiarios": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000829386", "universo": "nao", "motivo_fora": "outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "aposentadoria de servidor, tempo rural"}
+{"id": "000829832", "universo": "nao", "motivo_fora": "nome_de_orgao", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "gratificação de servidores inativos do INCRA"}
+{"id": "000832757", "universo": "nao", "motivo_fora": "outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "improbidade municipal, doação de lotes por lei municipal"}
+{"id": "000833496", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000852626", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000855350", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000859668", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": "reserva legal na suscetibilidade à desapropriação, agravo prejudicado"}
+{"id": "000861977", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000863509", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000873274", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000876725", "universo": "nao", "motivo_fora": "ambiental_outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "competência em ação civil pública ambiental"}
+{"id": "000877828", "universo": "nao", "motivo_fora": "quilombola", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000880446", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000880848", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000881191", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000884010", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000885399", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000886701", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000886948", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000895647", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000896063", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": "astreinte em cumprimento de sentença sobre cobertura florística"}
+{"id": "000900203", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000900553", "universo": "duvida", "motivo_fora": null, "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "ementa só processual, assunto material não identificável"}
+{"id": "000904994", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "finalidade inferida pela aplicação da Lei 8.629 aos juros"}
+{"id": "000905286", "universo": "duvida", "motivo_fora": null, "topicos": {"obtencao": "errado", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "conflito", "obs": "reassentamento rural por termo de compromisso, provável obra, finalidade não explícita"}
+{"id": "000910044", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000914617", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000917810", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000917811", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "000919258", "universo": "nao", "motivo_fora": "utilidade_publica", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "lote em assentamento atingido por reservatório de usina, ação contra empreendedor"}
+{"id": "100121", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "beneficiarios": "errado", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": "assentado no sentido de ficou decidido"}
+{"id": "1001331", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "10085", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "100863", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "100866", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "101081", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1011405", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "101581", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1015848", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1016390", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "decreto estadual de desapropriação agrária, competência da União"}
+{"id": "1016722", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1016835", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1017216", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "102020", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1020563", "universo": "nao", "motivo_fora": "outro", "topicos": {}, "faltantes": [], "ambiental_contexto": null, "obs": "desapropriação indireta, reforma agrária só citada como contraste"}
+{"id": "102260", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "102426", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "1025009", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "102540", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1025804", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1027235", "universo": "sim", "motivo_fora": null, "topicos": {"posse": "certo", "beneficiarios": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "aquisição de lote de ex-assentado"}
+{"id": "1027834", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "102864", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1031654", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1035463", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1035848", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1035967", "universo": "duvida", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "finalidade da desapropriação não indicada na ementa"}
+{"id": "1039741", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "1039910", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1039965", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1040019", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1040047", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1041139", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "10430", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1044553", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1044572", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1044680", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "1045302", "universo": "sim", "motivo_fora": null, "topicos": {"posse": "certo"}, "faltantes": ["beneficiarios", "titulacao"], "ambiental_contexto": null, "obs": "transferência vedada de lote de assentamento"}
+{"id": "1045329", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1045344", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1045469", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1045899", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "posseiros como fator de redução da indenização"}
+{"id": "1045994", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1046329", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1046542", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1047050", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1047374", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1047491", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1047799", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1047856", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1048283", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1049048", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1049156", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1049178", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1050698", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "1051044", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "beneficiarios": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "assentado no sentido de ficou decidido"}
+{"id": "1051134", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1051203", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1051281", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "10513", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1051355", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1051468", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1052822", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1053147", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1053606", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "1053653", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1053807", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1053827", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "1055325", "universo": "sim", "motivo_fora": null, "topicos": {"posse": "certo"}, "faltantes": ["beneficiarios"], "ambiental_contexto": null, "obs": "requisitos do beneficiário discutidos na manutenção de posse"}
+{"id": "1055773", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "1055813", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "imissão na posse e permanência de famílias assentadas"}
+{"id": "1056089", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1056610", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "beneficiarios": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "assentado no sentido de ficou decidido"}
+{"id": "1056773", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1056899", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1057521", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1058413", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1058518", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1058934", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "posseiros como fator de depreciação alegado"}
+{"id": "1060132", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1061378", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "beneficiarios": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "assentado no sentido de ficou decidido"}
+{"id": "1063162", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo", "beneficiarios": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1064525", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1065859", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "beneficiarios": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "domínio em faixa de fronteira, assentados só de passagem"}
+{"id": "1070545", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1071491", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "107378", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1073780", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo", "beneficiarios": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "posseiros na avaliação, assentado no sentido de ficou decidido"}
+{"id": "1075306", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "1075943", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "beneficiarios": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "assentado no sentido de ficou decidido"}
+{"id": "107616", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": ""}
+{"id": "1077036", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1078422", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "beneficiarios": "errado", "ambiental": "certo"}, "faltantes": [], "ambiental_contexto": "avaliacao", "obs": "assentado no sentido de ficou decidido"}
+{"id": "1078897", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "107927", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1080253", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1080657", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": "ocupação irregular como fator da justa indenização"}
+{"id": "1081086", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "posse": "certo", "beneficiarios": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "posseiros na avaliação, assentado no sentido de ficou decidido"}
+{"id": "1082215", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1082885", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1083680", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1085763", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1087385", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo", "beneficiarios": "errado"}, "faltantes": [], "ambiental_contexto": null, "obs": "assentado no sentido de ficou decidido"}
+{"id": "1090821", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1091009", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "1092862", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}
+{"id": "109451", "universo": "sim", "motivo_fora": null, "topicos": {"obtencao": "certo"}, "faltantes": [], "ambiental_contexto": null, "obs": ""}

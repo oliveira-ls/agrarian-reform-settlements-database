@@ -1,0 +1,395 @@
+{
+ "espelhos_lidos": 298432,
+ "universo": 1363,
+ "por_topico": [
+  [
+   "obtencao",
+   1132
+  ],
+  [
+   "beneficiarios",
+   199
+  ],
+  [
+   "posse",
+   167
+  ],
+  [
+   "titulacao",
+   79
+  ],
+  [
+   "infraestrutura",
+   49
+  ],
+  [
+   "consolidacao",
+   34
+  ],
+  [
+   "ambiental",
+   31
+  ],
+  [
+   "credito",
+   19
+  ]
+ ],
+ "sem_topico": 115,
+ "por_ano": [
+  [
+   "1990",
+   5
+  ],
+  [
+   "1991",
+   18
+  ],
+  [
+   "1992",
+   21
+  ],
+  [
+   "1993",
+   5
+  ],
+  [
+   "1994",
+   10
+  ],
+  [
+   "1995",
+   2
+  ],
+  [
+   "1996",
+   3
+  ],
+  [
+   "1997",
+   5
+  ],
+  [
+   "1998",
+   5
+  ],
+  [
+   "1999",
+   7
+  ],
+  [
+   "2000",
+   2
+  ],
+  [
+   "2001",
+   5
+  ],
+  [
+   "2002",
+   14
+  ],
+  [
+   "2003",
+   24
+  ],
+  [
+   "2004",
+   32
+  ],
+  [
+   "2005",
+   54
+  ],
+  [
+   "2006",
+   140
+  ],
+  [
+   "2007",
+   167
+  ],
+  [
+   "2008",
+   146
+  ],
+  [
+   "2009",
+   92
+  ],
+  [
+   "2010",
+   92
+  ],
+  [
+   "2011",
+   55
+  ],
+  [
+   "2012",
+   39
+  ],
+  [
+   "2013",
+   69
+  ],
+  [
+   "2014",
+   52
+  ],
+  [
+   "2015",
+   49
+  ],
+  [
+   "2016",
+   36
+  ],
+  [
+   "2017",
+   37
+  ],
+  [
+   "2018",
+   53
+  ],
+  [
+   "2019",
+   24
+  ],
+  [
+   "2020",
+   13
+  ],
+  [
+   "2021",
+   17
+  ],
+  [
+   "2022",
+   20
+  ],
+  [
+   "2023",
+   9
+  ],
+  [
+   "2024",
+   15
+  ],
+  [
+   "2025",
+   18
+  ],
+  [
+   "2026",
+   8
+  ]
+ ],
+ "resultado_por_topico": {
+  "obtencao": {
+   "outro": 182,
+   "nao_conhecido": 82,
+   "desprovido": 568,
+   "provido_total_ou_parcial": 300
+  },
+  "posse": {
+   "desprovido": 83,
+   "provido_total_ou_parcial": 56,
+   "outro": 19,
+   "nao_conhecido": 9
+  },
+  "beneficiarios": {
+   "outro": 36,
+   "desprovido": 92,
+   "provido_total_ou_parcial": 59,
+   "nao_conhecido": 12
+  },
+  "titulacao": {
+   "outro": 16,
+   "provido_total_ou_parcial": 25,
+   "desprovido": 32,
+   "nao_conhecido": 6
+  },
+  "credito": {
+   "desprovido": 11,
+   "provido_total_ou_parcial": 4,
+   "outro": 3,
+   "nao_conhecido": 1
+  },
+  "infraestrutura": {
+   "desprovido": 29,
+   "outro": 8,
+   "provido_total_ou_parcial": 11,
+   "nao_conhecido": 1
+  },
+  "consolidacao": {
+   "desprovido": 22,
+   "provido_total_ou_parcial": 5,
+   "outro": 3,
+   "nao_conhecido": 4
+  },
+  "ambiental": {
+   "nao_conhecido": 2,
+   "desprovido": 15,
+   "provido_total_ou_parcial": 11,
+   "outro": 3
+  }
+ },
+ "coocorrencias": [
+  [
+   [
+    "obtencao",
+    "posse"
+   ],
+   126
+  ],
+  [
+   [
+    "beneficiarios",
+    "obtencao"
+   ],
+   88
+  ],
+  [
+   [
+    "obtencao",
+    "titulacao"
+   ],
+   35
+  ],
+  [
+   [
+    "consolidacao",
+    "obtencao"
+   ],
+   17
+  ],
+  [
+   [
+    "infraestrutura",
+    "obtencao"
+   ],
+   15
+  ],
+  [
+   [
+    "ambiental",
+    "obtencao"
+   ],
+   15
+  ],
+  [
+   [
+    "beneficiarios",
+    "obtencao",
+    "titulacao"
+   ],
+   14
+  ],
+  [
+   [
+    "beneficiarios",
+    "credito"
+   ],
+   10
+  ],
+  [
+   [
+    "obtencao",
+    "posse",
+    "titulacao"
+   ],
+   7
+  ],
+  [
+   [
+    "beneficiarios",
+    "infraestrutura",
+    "obtencao"
+   ],
+   5
+  ],
+  [
+   [
+    "infraestrutura",
+    "obtencao",
+    "posse"
+   ],
+   5
+  ],
+  [
+   [
+    "beneficiarios",
+    "obtencao",
+    "posse"
+   ],
+   5
+  ],
+  [
+   [
+    "infraestrutura",
+    "posse"
+   ],
+   4
+  ],
+  [
+   [
+    "ambiental",
+    "infraestrutura",
+    "obtencao"
+   ],
+   4
+  ],
+  [
+   [
+    "ambiental",
+    "beneficiarios",
+    "obtencao"
+   ],
+   4
+  ]
+ ],
+ "classes": [
+  [
+   "REsp",
+   536
+  ],
+  [
+   "AgRg no REsp",
+   162
+  ],
+  [
+   "REsp\n",
+   148
+  ],
+  [
+   "AgInt no REsp",
+   57
+  ],
+  [
+   "EDcl no REsp",
+   47
+  ],
+  [
+   "AgRg no Ag",
+   46
+  ],
+  [
+   "AgRg no AREsp",
+   41
+  ],
+  [
+   "MS\n",
+   38
+  ],
+  [
+   "AgRg no REsp\n",
+   31
+  ],
+  [
+   "AgInt no AREsp",
+   30
+  ]
+ ]
+}

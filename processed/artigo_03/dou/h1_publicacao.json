@@ -1,0 +1,178 @@
+{
+ "referencia": {
+  "atos": 1633,
+  "sim": 247,
+  "lidos_por_pessoas": 218,
+  "humano_mudou_agente": 2,
+  "duvidas": 2,
+  "por_efeito": {
+   "Anulação": {
+    "atos": 36,
+    "primeiro_ano": 2002,
+    "ultimo_ano": 2025,
+    "de_2005_em_diante": 8
+   },
+   "Consolidação": {
+    "atos": 200,
+    "primeiro_ano": 2002,
+    "ultimo_ano": 2004,
+    "de_2005_em_diante": 0
+   },
+   "Revogação": {
+    "atos": 11,
+    "primeiro_ano": 2008,
+    "ultimo_ano": 2018,
+    "de_2005_em_diante": 11
+   }
+  },
+  "modelo_sim_sem_resposta_humana": 203
+ },
+ "portao2": {
+  "sim_na_referencia": 247,
+  "mantidos": 221,
+  "mantidos_e_ligados": 177,
+  "recuperacao_ato": [
+   0.8947,
+   [
+    0.8502,
+    0.9271
+   ]
+  ],
+  "recuperacao_ato_e_ligacao": [
+   0.7166,
+   [
+    0.6574,
+    0.7691
+   ]
+  ],
+  "mantidos_fora_da_referencia": 0,
+  "passa": false
+ },
+ "portao2_sensibilidade_duvida_nao": {
+  "sim_na_referencia": 245,
+  "mantidos": 221,
+  "mantidos_e_ligados": 177,
+  "recuperacao_ato": [
+   0.902,
+   [
+    0.8584,
+    0.9333
+   ]
+  ],
+  "recuperacao_ato_e_ligacao": [
+   0.7224,
+   [
+    0.6633,
+    0.7748
+   ]
+  ],
+  "mantidos_fora_da_referencia": 0
+ },
+ "H1": {
+  "universo": 2656,
+  "com_ato": 0,
+  "fracao": 0.0,
+  "ic95_wilson": [
+   0.0,
+   0.0014
+  ],
+  "fracao_corrigida": 0.0,
+  "ic95_corrigido": [
+   0.0,
+   0.0021
+  ],
+  "sustentada": true,
+  "com_ato_por_regime": {
+   "antes_de_03_11_2021": 0,
+   "a_partir_de_03_11_2021": 0
+  },
+  "com_ato_depois_desfeito": 0,
+  "so_ato_que_desfaz": 0
+ },
+ "quadro_lei_fase07_ato": {
+  "vencido_ate_2017": {
+   "fase07_True": {
+    "com_ato": 72,
+    "sem_ato": 438
+   },
+   "fase07_False": {
+    "com_ato": 81,
+    "sem_ato": 3438
+   }
+  },
+  "vencido_depois_2017": {
+   "fase07_True": {
+    "com_ato": 0,
+    "sem_ato": 19
+   },
+   "fase07_False": {
+    "com_ato": 0,
+    "sem_ato": 2637
+   }
+  }
+ },
+ "atos_ligados_ao_universo": {
+  "projetos_com_ato_de_consolidacao": 153,
+  "por_classe": {
+   "vencido_ate_2017": 153
+  },
+  "projetos_ligados_fora_do_universo": 5
+ },
+ "fases_por_classe": {
+  "antes_do_prazo": {
+   "projetos": 449,
+   "por_fase": {
+    "03": 401,
+    "04": 14,
+    "05": 26,
+    "06": 8
+   }
+  },
+  "vencido_ate_2017": {
+   "projetos": 4029,
+   "por_fase": {
+    "03": 594,
+    "04": 395,
+    "05": 1441,
+    "06": 1089,
+    "07": 510
+   }
+  },
+  "vencido_depois_2017": {
+   "projetos": 2656,
+   "por_fase": {
+    "03": 1645,
+    "04": 420,
+    "05": 424,
+    "06": 147,
+    "07": 19,
+    "10": 1
+   }
+  }
+ },
+ "ligacoes": {
+  "atos_ligados": 179,
+  "atos_ligados_sem_suspeitas": 177,
+  "projetos_ligados": 173,
+  "projetos_so_com_ato_que_desfaz": 12,
+  "projetos_das_ligacoes_suspeitas": 3,
+  "mantidos_sem_ligacao": 44,
+  "mantidos_sem_ligacao_por_motivo": {
+   "nome_sem_par": 34,
+   "nome_sem_municipio": 8,
+   "ligacao_suspeita": 2
+  },
+  "mencoes_sem_par": 46,
+  "sem_par_com_nome_unico_em_outro_municipio": 20
+ },
+ "teto_h1": {
+  "mencoes_de_consolidacao_sem_ligacao": 49,
+  "atos_de_consolidacao_perdidos": 4,
+  "projetos_no_maximo": 53,
+  "fracao_maxima": 0.02,
+  "anos": [
+   2002,
+   2003
+  ]
+ }
+}

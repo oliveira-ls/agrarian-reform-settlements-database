@@ -1,0 +1,49 @@
+{
+ "populacao": 615,
+ "primeira_amostra": {
+  "lidos": 60,
+  "falsos_negativos": 0,
+  "limite_95": 28,
+  "fracao_limite": 0.0455
+ },
+ "duas_amostras": {
+  "lidos": 120,
+  "falsos_negativos": 0,
+  "limite_95_pior_divisao": 13,
+  "fracao_limite": 0.0211,
+  "limite_95_como_aleatoria_simples": 13
+ },
+ "estratos": {
+  "INCRA 2005-2012": {
+   "populacao": 119,
+   "lidos": 23,
+   "falsos_negativos": 0
+  },
+  "INCRA 2013-2020": {
+   "populacao": 30,
+   "lidos": 6,
+   "falsos_negativos": 0
+  },
+  "INCRA 2021-2026": {
+   "populacao": 42,
+   "lidos": 9,
+   "falsos_negativos": 0
+  },
+  "outro orgao 2005-2012": {
+   "populacao": 177,
+   "lidos": 35,
+   "falsos_negativos": 0
+  },
+  "outro orgao 2013-2020": {
+   "populacao": 149,
+   "lidos": 28,
+   "falsos_negativos": 0
+  },
+  "outro orgao 2021-2026": {
+   "populacao": 98,
+   "lidos": 19,
+   "falsos_negativos": 0
+  }
+ },
+ "nivel": 0.05
+}

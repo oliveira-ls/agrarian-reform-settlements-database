@@ -1,0 +1,13 @@
+digraph H4 {
+  rankdir=LR;
+  norma_consolidacao -> afastamento;
+  infra_nao_atendida -> afastamento;
+  afastamento -> registro_fora_prazo;
+  regiao -> infra_nao_atendida;
+  regiao -> registro_fora_prazo;
+  ano_criacao -> infra_nao_atendida;
+  ano_criacao -> registro_fora_prazo;
+  tamanho -> infra_nao_atendida;
+  superintendencia -> registro_fora_prazo;
+  superintendencia -> infra_nao_atendida;
+}

@@ -1,0 +1,71 @@
+{
+ "censo": {
+  "setores_tocados": 17232,
+  "sem_linha_no_domicilio1": 68,
+  "sem_linha_no_domicilio2": 68,
+  "total_ocupados_V00001": {
+   "X": 272,
+   "vazio": 68,
+   "zero": 0
+  },
+  "agua_celulas_X_por_variavel": {
+   "V00111": 2185,
+   "V00112": 1987,
+   "V00113": 2580,
+   "V00114": 2386,
+   "V00115": 1438,
+   "V00116": 1966,
+   "V00117": 2625,
+   "V00118": 3622
+  },
+  "agua_vazias_por_variavel": {
+   "V00111": 68,
+   "V00112": 68,
+   "V00113": 68,
+   "V00114": 68,
+   "V00115": 68,
+   "V00116": 68,
+   "V00117": 68,
+   "V00118": 68
+  },
+  "soma_agua_contra_total": {
+   "setores_sem_X_nem_vazio": 6218,
+   "soma_igual_ao_total": 6218,
+   "soma_menor": 0,
+   "soma_maior": 0,
+   "maior_diferenca_absoluta": 0
+  },
+  "razao_ocupados_censo_sobre_domicilios_cnefe": {
+   "n": 16892,
+   "p10": 0.496,
+   "mediana": 0.722,
+   "p90": 0.9,
+   "acima_de_1": 175
+  }
+ },
+ "cnefe": {
+  "perimetros_limpos": 8096,
+  "enderecos_total": 111102875,
+  "sem_coordenada": 0,
+  "especie_fora_do_dicionario": 0,
+  "dentro_dos_perimetros_por_especie": {
+   "domicilio_particular": 1308599,
+   "domicilio_coletivo": 888,
+   "estab_agropecuario": 364255,
+   "estab_ensino": 9572,
+   "estab_saude": 2539,
+   "estab_outras_finalidades": 125959,
+   "edificacao_em_construcao": 56879,
+   "estab_religioso": 21613
+  },
+  "domicilios_particulares_dentro_por_nivel_de_coordenada": {
+   "1": 1298938,
+   "2": 5676,
+   "3": 2221,
+   "4": 766,
+   "5": 573,
+   "6": 425
+  },
+  "nota": "pontos sobre a area comum de perimetros sobrepostos contam uma vez por projeto (regra P5)"
+ }
+}

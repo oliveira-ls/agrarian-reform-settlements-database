@@ -1,0 +1,91 @@
+{
+ "linhas_espelho": 8211,
+ "linhas_oficial": 8215,
+ "oficial_sem_geometria": 1,
+ "identicas_atributos_e_geometria": 8203,
+ "so_espelho": 8,
+ "so_oficial": 11,
+ "projetos_divergentes": [
+  {
+   "cd_sipra": "BA0231000",
+   "tipo": "so_oficial"
+  },
+  {
+   "cd_sipra": "DF0033000",
+   "tipo": "difere",
+   "colunas": [],
+   "geometria_difere": true,
+   "hausdorff_graus": 0.01328396049159821
+  },
+  {
+   "cd_sipra": "DF0130000",
+   "tipo": "difere",
+   "colunas": [],
+   "geometria_difere": true,
+   "hausdorff_graus": 0.003563770428226668
+  },
+  {
+   "cd_sipra": "DF0182000",
+   "tipo": "difere",
+   "colunas": [],
+   "geometria_difere": true,
+   "hausdorff_graus": 0.004844502789386792
+  },
+  {
+   "cd_sipra": "MA0042000",
+   "tipo": "difere",
+   "colunas": [
+    "area_calc_"
+   ],
+   "geometria_difere": true,
+   "hausdorff_graus": 0.019894186406992857
+  },
+  {
+   "cd_sipra": "MA0402000",
+   "tipo": "difere",
+   "colunas": [
+    "area_calc_"
+   ],
+   "geometria_difere": true,
+   "hausdorff_graus": 0.022434068864619995
+  },
+  {
+   "cd_sipra": "MT0293000",
+   "tipo": "difere",
+   "colunas": [
+    "area_calc_"
+   ],
+   "geometria_difere": true,
+   "hausdorff_graus": 0.010185023408992699
+  },
+  {
+   "cd_sipra": "MT0811000",
+   "tipo": "so_espelho"
+  },
+  {
+   "cd_sipra": "RO0086000",
+   "tipo": "so_oficial"
+  },
+  {
+   "cd_sipra": "RO0094000",
+   "tipo": "so_oficial"
+  },
+  {
+   "cd_sipra": "RO0152000",
+   "tipo": "difere",
+   "colunas": [
+    "area_calc_"
+   ],
+   "geometria_difere": true,
+   "hausdorff_graus": 0.0037312391240860963
+  },
+  {
+   "cd_sipra": "RO0171000",
+   "tipo": "so_oficial"
+  }
+ ],
+ "data_criacao_maxima": {
+  "espelho": "2021-09-29",
+  "oficial": "2021-09-29"
+ }
+}

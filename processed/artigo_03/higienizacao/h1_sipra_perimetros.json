@@ -1,0 +1,166 @@
+{
+ "sipra": {
+  "linhas": 9964,
+  "codigos_unicos": 9964,
+  "codigos_repetidos": 0,
+  "data_criacao": {
+   "vazia": 0,
+   "nao_interpretavel": 0,
+   "depois_da_relacao": 0,
+   "antes_de_1900": 0,
+   "minimo": "1930-10-07",
+   "maximo": "2026-02-25"
+  },
+  "data_obtencao": {
+   "vazia": 447,
+   "nao_interpretavel": 0,
+   "depois_da_relacao": 0,
+   "antes_de_1900": 0,
+   "minimo": "1900-01-01",
+   "maximo": "2025-11-14"
+  },
+  "obtencao_depois_da_criacao": 213,
+  "obtencao_mais_de_5_anos_depois_da_criacao": 22,
+  "fase": {
+   "vazia_ou_invalida": 0,
+   "valores": {
+    "3": 4109,
+    "4": 1406,
+    "5": 2512,
+    "6": 1350,
+    "7": 583,
+    "10": 4
+   },
+   "fora_do_dicionario": 587
+  },
+  "capacidade": {
+   "vazia": 0,
+   "zero": 0
+  },
+  "familias": {
+   "vazia": 0,
+   "zero": 219,
+   "acima_da_capacidade": 1513
+  },
+  "area_ha": {
+   "vazia": 0,
+   "zero": 7
+  },
+  "municipio_vazio": 0,
+  "tipo_ato": {
+   "valores": {
+    "1": 7220,
+    "3": 1191,
+    "2": 453,
+    "31": 388,
+    "25": 151,
+    "18": 139,
+    "7": 108,
+    "24": 90,
+    "19": 84,
+    "14": 21,
+    "17": 20,
+    "22": 19,
+    "23": 16,
+    "15": 16,
+    "6": 10,
+    "9": 8,
+    "4": 7,
+    "10": 6,
+    "29": 6,
+    "21": 5,
+    "12": 4,
+    "28": 1,
+    "11": 1
+   },
+   "dicionario_usa_siglas": [
+    "DEC",
+    "POR",
+    "RES",
+    "RET",
+    "OUT"
+   ]
+  },
+  "forma_obtencao_valores": {
+   "Desapropriação": 5717,
+   "Reconhecimento": 1685,
+   "Arrecadação": 750,
+   "Compra e Venda": 564,
+   "": 395,
+   "Em Obtenção - T.Coop.Tec. SPU": 314,
+   "Doação": 148,
+   "Transferência": 136,
+   "Discriminação": 62,
+   "Confisco": 40,
+   "Reversão de Domínio": 38,
+   "Adjudicação": 37,
+   "Desafetação": 19,
+   "Cessão": 14,
+   "Outros": 12,
+   "Incorporação": 9,
+   "Dação": 8,
+   "Cessão Gratuita": 8,
+   "Escritura Pública de Doação": 8
+  },
+  "superintendencia_vazia": 0
+ },
+ "perimetros": {
+  "crs": "{\"$schema\": \"https://proj.org/schemas/v0.7/projjson.schema.json\", \"type\": \"GeographicCRS\", \"name\": \"SIRGAS 2000\", \"datum\": {\"type\": \"GeodeticReferenceFrame\", \"name\": \"Sistema de Referencia Geocentrico para las AmericaS 2000\", \"ellipsoid\": {\"name\": \"GRS 1980\", \"semi_major_axis\": 6378137, \"inverse_flattening\": 298.257222101}}, \"coordinate_system\": {\"subtype\": \"ellipsoidal\", \"axis\": [{\"name\": \"Geodetic latitude\", \"abbreviation\": \"Lat\", \"direction\": \"north\", \"unit\": \"degree\"}, {\"name\": \"Geodetic longitude\", \"abbreviation\": \"Lon\", \"direction\": \"east\", \"unit\": \"degree\"}]}, \"scope\": \"Horizontal component of 3D system.\", \"area\": \"Latin America - Central America and South America - onshore and offshore. Brazil - onshore and offshore.\", \"bbox\": {\"south_latitude\": -59.87, \"west_longitude\": -122.19, \"north_latitude\": 32.72, \"east_longitude\": -25.28}, \"id\": {\"authority\": \"EPSG\", \"code\": 4674}}",
+  "poligonos": 8215,
+  "codigos_unicos": 8096,
+  "codigo_fora_do_padrao": 0,
+  "invalidas": 1,
+  "vazias": 1,
+  "tipos": {
+   "Polygon": 7241,
+   "MultiPolygon": 973,
+   "null": 1
+  },
+  "poligonos_identicos_repetidos": 48,
+  "codigos_com_mais_de_um_poligono_distinto": 27,
+  "make_valid_variacao_relativa_area": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   NaN,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   0.0,
+   -0.0
+  ],
+  "sobreposicao_entre_projetos": {
+   "pares_que_se_tocam": 3032,
+   "pares_acima_de_1_ha": 879,
+   "pares_acima_de_10pct_do_menor": 47,
+   "pares_acima_de_50pct_do_menor": 27,
+   "projetos_em_pares_acima_de_10pct": 78,
+   "projetos_em_pares_acima_de_50pct": 41
+  },
+  "perimetro_sem_projeto_no_sipra": [
+   "BA0966000",
+   "BA0968000",
+   "BA0983000",
+   "MA0437000",
+   "MA1044000",
+   "MG0220000"
+  ],
+  "projetos_sipra_sem_perimetro": 1874,
+  "razao_area_perimetro_sipra": {
+   "n": 8090,
+   "mediana": 1.0,
+   "fora_de_0_5_a_2": 158,
+   "fora_de_0_8_a_1_25": 554
+  }
+ }
+}

@@ -1,0 +1,13 @@
+digraph H3 {
+  rankdir=LR;
+  credito_instalacao -> ocupacao;
+  ocupacao -> infra_nao_atendida;
+  credito_instalacao -> infra_nao_atendida;
+  regiao -> credito_instalacao;
+  regiao -> infra_nao_atendida;
+  ano_criacao -> credito_instalacao;
+  ano_criacao -> infra_nao_atendida;
+  tamanho -> credito_instalacao;
+  tamanho -> infra_nao_atendida;
+  distancia_cidade -> infra_nao_atendida;
+}

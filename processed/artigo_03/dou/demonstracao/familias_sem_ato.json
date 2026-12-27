@@ -1,0 +1,17 @@
+{
+ "referencia_classe": "2026-11-03",
+ "universo": 7134,
+ "familias_universo": 791414,
+ "vencidos": 6685,
+ "familias_vencidos": 762547,
+ "registrado": {
+  "com_ato": 153,
+  "vencidos_sem_ato": 6532,
+  "familias_sem_ato": 745807
+ },
+ "desvio": {
+  "com_ato": 182,
+  "vencidos_sem_ato": 6503,
+  "familias_sem_ato": 739593
+ }
+}

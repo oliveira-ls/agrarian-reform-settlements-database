@@ -1,0 +1,146 @@
+digraph cab { graph [fontname="Times New Roman", fontsize=18, labeljust=l, labelloc=t];
+  label="Hipóteses causais sobre por que os projetos de assentamento não cumprem o que a norma prevê no prazo legal\lAs condições do lugar entram como fatores de confusão. A judicialização entra só agregada, por não se ligar aos projetos.\lVariáveis e setas são proposta de trabalho. Só as setas pretas, marcadas como documentadas, têm fonte normativa conferida.\l"; n [style=invis, width=0.01, height=0.01, label=""]; }
+
+digraph G {
+  rankdir=LR; newrank=true; nodesep=0.25; ranksep=0.45;
+  graph [fontname="Times New Roman", fontsize=16, labeljust=l];
+  node [shape=box, style="rounded,filled", fontname="Times New Roman", fontsize=11, color="#404040"];
+  edge [color="#404040"];
+  subgraph cluster_H1 { label="Hipótese 1 (H1). A entrada demorada da terra reduz a ocupação do projeto e deixa a infraestrutura não atendida."; fontsize=14; color="#808080"; style=rounded;
+    H1_forma_obtencao [label="forma de obtenção
+da terra", fillcolor="#F6C28B"];
+    H1_tempo_entrada [label="tempo entre obter a
+terra e criar o projeto", fillcolor="#9CC3E6", penwidth=2.5];
+    H1_ocupacao [label="ocupação
+do projeto", fillcolor="#A9D18E"];
+    H1_infra_nao_atendida [label="infraestrutura
+não atendida", fillcolor="#C9B3E0"];
+    H1_lacuna_mapa [label="lacuna do
+mapa aberto", fillcolor="#FFE699"];
+    H1_regiao [label="região", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H1_distancia_cidade [label="distância
+à cidade", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H1_tamanho [label="tamanho do
+projeto", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H1_ano_criacao [label="ano de
+criação", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H1_forma_obtencao -> H1_tempo_entrada [penwidth=2, color="#000000", label=" documentada", fontname="Times New Roman", fontsize=10];
+    H1_tempo_entrada -> H1_ocupacao [style=dashed, color="#808080"];
+    H1_ocupacao -> H1_infra_nao_atendida [style=dashed, color="#808080"];
+    H1_tempo_entrada -> H1_infra_nao_atendida [style=dashed, color="#808080"];
+    H1_lacuna_mapa -> H1_infra_nao_atendida [style=dashed, color="#808080"];
+    H1_regiao -> H1_forma_obtencao [style=dashed, color="#808080"];
+    H1_regiao -> H1_tempo_entrada [style=dashed, color="#808080"];
+    H1_regiao -> H1_infra_nao_atendida [style=dashed, color="#808080"];
+    H1_regiao -> H1_lacuna_mapa [style=dashed, color="#808080"];
+    H1_ano_criacao -> H1_forma_obtencao [style=dashed, color="#808080"];
+    H1_ano_criacao -> H1_tempo_entrada [style=dashed, color="#808080"];
+    H1_ano_criacao -> H1_infra_nao_atendida [style=dashed, color="#808080"];
+    H1_distancia_cidade -> H1_ocupacao [style=dashed, color="#808080"];
+    H1_distancia_cidade -> H1_infra_nao_atendida [style=dashed, color="#808080"];
+    H1_tamanho -> H1_tempo_entrada [style=dashed, color="#808080"];
+    H1_tamanho -> H1_infra_nao_atendida [style=dashed, color="#808080"];
+  }
+}
+
+digraph G {
+  rankdir=LR; newrank=true; nodesep=0.25; ranksep=0.45;
+  graph [fontname="Times New Roman", fontsize=16, labeljust=l];
+  node [shape=box, style="rounded,filled", fontname="Times New Roman", fontsize=11, color="#404040"];
+  edge [color="#404040"];
+  subgraph cluster_H2 { label="Hipótese 2 (H2). A área mal regularizada atrasa a certificação e a titulação e mantém o registro fora do prazo legal."; fontsize=14; color="#808080"; style=rounded;
+    H2_divergencia_area [label="divergência entre área
+declarada e medida", fillcolor="#9CC3E6", penwidth=2.5];
+    H2_certificacao [label="certificação do
+perímetro e lotes", fillcolor="#9CC3E6"];
+    H2_titulacao [label="titulação
+iniciada", fillcolor="#A9D18E"];
+    H2_registro_fora_prazo [label="registro fora
+do prazo legal", fillcolor="#C9B3E0"];
+    H2_regiao [label="região", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H2_tamanho [label="tamanho do
+projeto", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H2_ano_criacao [label="ano de
+criação", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H2_divergencia_area -> H2_certificacao [style=dashed, color="#808080"];
+    H2_certificacao -> H2_titulacao [style=dashed, color="#808080"];
+    H2_titulacao -> H2_registro_fora_prazo [style=dashed, color="#808080"];
+    H2_regiao -> H2_divergencia_area [style=dashed, color="#808080"];
+    H2_regiao -> H2_registro_fora_prazo [style=dashed, color="#808080"];
+    H2_tamanho -> H2_divergencia_area [style=dashed, color="#808080"];
+    H2_tamanho -> H2_registro_fora_prazo [style=dashed, color="#808080"];
+    H2_ano_criacao -> H2_divergencia_area [style=dashed, color="#808080"];
+    H2_ano_criacao -> H2_registro_fora_prazo [style=dashed, color="#808080"];
+  }
+}
+
+digraph G {
+  rankdir=LR; newrank=true; nodesep=0.25; ranksep=0.45;
+  graph [fontname="Times New Roman", fontsize=16, labeljust=l];
+  node [shape=box, style="rounded,filled", fontname="Times New Roman", fontsize=11, color="#404040"];
+  edge [color="#404040"];
+  subgraph cluster_H3 { label="Hipótese 3 (H3). O crédito de instalação concedido às famílias viabiliza a infraestrutura do projeto."; fontsize=14; color="#808080"; style=rounded;
+    H3_credito_instalacao [label="crédito de
+instalação", fillcolor="#9CC3E6", penwidth=2.5];
+    H3_ocupacao [label="ocupação
+do projeto", fillcolor="#A9D18E"];
+    H3_infra_nao_atendida [label="infraestrutura
+não atendida", fillcolor="#C9B3E0"];
+    H3_regiao [label="região", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H3_distancia_cidade [label="distância
+à cidade", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H3_tamanho [label="tamanho do
+projeto", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H3_ano_criacao [label="ano de
+criação", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H3_credito_instalacao -> H3_ocupacao [style=dashed, color="#808080"];
+    H3_ocupacao -> H3_infra_nao_atendida [style=dashed, color="#808080"];
+    H3_credito_instalacao -> H3_infra_nao_atendida [style=dashed, color="#808080"];
+    H3_regiao -> H3_credito_instalacao [style=dashed, color="#808080"];
+    H3_regiao -> H3_infra_nao_atendida [style=dashed, color="#808080"];
+    H3_ano_criacao -> H3_credito_instalacao [style=dashed, color="#808080"];
+    H3_ano_criacao -> H3_infra_nao_atendida [style=dashed, color="#808080"];
+    H3_tamanho -> H3_credito_instalacao [style=dashed, color="#808080"];
+    H3_tamanho -> H3_infra_nao_atendida [style=dashed, color="#808080"];
+    H3_distancia_cidade -> H3_infra_nao_atendida [style=dashed, color="#808080"];
+  }
+}
+
+digraph G {
+  rankdir=LR; newrank=true; nodesep=0.25; ranksep=0.45;
+  graph [fontname="Times New Roman", fontsize=16, labeljust=l];
+  node [shape=box, style="rounded,filled", fontname="Times New Roman", fontsize=11, color="#404040"];
+  edge [color="#404040"];
+  subgraph cluster_H4 { label="Hipótese 4 (H4). A infraestrutura não atendida leva ao afastamento da consolidação e mantém o registro fora do prazo legal."; fontsize=14; color="#808080"; style=rounded;
+    H4_norma_consolidacao [label="norma de
+consolidação", fillcolor="#F6C28B"];
+    H4_infra_nao_atendida [label="infraestrutura
+não atendida", fillcolor="#9CC3E6", penwidth=2.5];
+    H4_afastamento [label="afastamento da
+consolidação", fillcolor="#A9D18E", style="rounded,filled,dashed"];
+    H4_registro_fora_prazo [label="registro fora
+do prazo legal", fillcolor="#C9B3E0"];
+    H4_regiao [label="região", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H4_ano_criacao [label="ano de
+criação", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H4_tamanho [label="tamanho do
+projeto", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H4_superintendencia [label="superintendência
+regional", fillcolor="#E7E6E6", style="rounded,filled,dashed"];
+    H4_norma_consolidacao -> H4_afastamento [penwidth=2, color="#000000", label=" documentada", fontname="Times New Roman", fontsize=10];
+    H4_infra_nao_atendida -> H4_afastamento [style=dashed, color="#808080"];
+    H4_afastamento -> H4_registro_fora_prazo [style=dashed, color="#808080"];
+    H4_regiao -> H4_infra_nao_atendida [style=dashed, color="#808080"];
+    H4_regiao -> H4_registro_fora_prazo [style=dashed, color="#808080"];
+    H4_ano_criacao -> H4_infra_nao_atendida [style=dashed, color="#808080"];
+    H4_ano_criacao -> H4_registro_fora_prazo [style=dashed, color="#808080"];
+    H4_tamanho -> H4_infra_nao_atendida [style=dashed, color="#808080"];
+    H4_superintendencia -> H4_registro_fora_prazo [style=dashed, color="#808080"];
+    H4_superintendencia -> H4_infra_nao_atendida [style=dashed, color="#808080"];
+  }
+}
+
+digraph legenda { graph [fontname="Times New Roman", fontsize=14, labeljust=l];
+  node [fontname="Times New Roman"];
+  subgraph cluster_legenda { label="Como ler"; color="#808080"; style=rounded;
+    legenda [shape=plaintext, fontsize=12, label=<<TABLE BORDER="0" CELLSPACING="6" CELLPADDING="2"><TR><TD BORDER="1" BGCOLOR="#F6C28B" STYLE="rounded" WIDTH="40" HEIGHT="20"> </TD><TD ALIGN="LEFT">Gatilho: instrumento que dispara o processo, como uma norma</TD></TR><TR><TD BORDER="1" BGCOLOR="#9CC3E6" STYLE="rounded" WIDTH="40" HEIGHT="20"> </TD><TD ALIGN="LEFT">Mecanismo de primeira ordem: capacidade ou arranjo do Estado que o instrumento aciona</TD></TR><TR><TD BORDER="1" BGCOLOR="#A9D18E" STYLE="rounded" WIDTH="40" HEIGHT="20"> </TD><TD ALIGN="LEFT">Mecanismo de segunda ordem: comportamento de cidadãos ou de órgãos que muda</TD></TR><TR><TD BORDER="1" BGCOLOR="#C9B3E0" STYLE="rounded" WIDTH="40" HEIGHT="20"> </TD><TD ALIGN="LEFT">Resultado: o que a hipótese quer explicar</TD></TR><TR><TD BORDER="1" BGCOLOR="#FFE699" STYLE="rounded" WIDTH="40" HEIGHT="20"> </TD><TD ALIGN="LEFT">Medida: fator que muda o registro do resultado, e não o resultado em si</TD></TR><TR><TD BORDER="1" BGCOLOR="#E7E6E6" STYLE="dashed,rounded" WIDTH="40" HEIGHT="20"> </TD><TD ALIGN="LEFT">Fator de confusão: causa comum ao tratamento e ao resultado, que distorce a comparação se ignorada</TD></TR><TR><TD BORDER="3" BGCOLOR="#FFFFFF" STYLE="rounded" WIDTH="40" HEIGHT="20"> </TD><TD ALIGN="LEFT">Borda grossa: tratamento, a variável cujo efeito a hipótese testa</TD></TR><TR><TD BORDER="1" BGCOLOR="#FFFFFF" STYLE="dashed,rounded" WIDTH="40" HEIGHT="20"> </TD><TD ALIGN="LEFT">Borda tracejada: fator de confusão, ou resultado que não se observa diretamente</TD></TR><TR><TD><B>━━━▶</B></TD><TD ALIGN="LEFT">Seta preta contínua, marcada como documentada: relação com caso documentado em fonte conferida</TD></TR><TR><TD><FONT COLOR="#808080">- - - ▶</FONT></TD><TD ALIGN="LEFT">Seta cinza tracejada: relação proposta, ainda a fundamentar em literatura</TD></TR></TABLE>>]; } }

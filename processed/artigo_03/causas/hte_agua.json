@@ -1,0 +1,314 @@
+{
+ "n": 2999,
+ "plano_sha256": "bd512bae70c069970aa01761ab41e02f8c59e67a8b002cbde462792cf711c675",
+ "media_resultado": 0.0675,
+ "efeitos": {
+  "geral": {
+   "efeito": -0.001766,
+   "ic95": [
+    -0.005723,
+    0.002192
+   ],
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 5,
+   "passa_testes": true
+  },
+  "norte": {
+   "efeito": 0.000786,
+   "ic95": [
+    -0.003255,
+    0.004826
+   ],
+   "n": 520,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 2,
+   "passa_testes": false
+  },
+  "fora_do_norte": {
+   "efeito": -0.002301,
+   "ic95": [
+    -0.00624,
+    0.001639
+   ],
+   "n": 2479,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 5,
+   "passa_testes": true
+  },
+  "regiao=CO": {
+   "efeito": 0.000271,
+   "ic95": [
+    -0.003975,
+    0.004516
+   ],
+   "n": 520,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 1,
+   "subamostras_mesmo_sinal": 2,
+   "passa_testes": false
+  },
+  "regiao=N": {
+   "efeito": 0.000786,
+   "ic95": [
+    -0.003255,
+    0.004826
+   ],
+   "n": 520,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 2,
+   "passa_testes": false
+  },
+  "regiao=NE": {
+   "efeito": -0.004651,
+   "ic95": [
+    -0.008357,
+    -0.000944
+   ],
+   "n": 1191,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 5,
+   "passa_testes": true
+  },
+  "regiao=S": {
+   "efeito": -0.000484,
+   "ic95": [
+    -0.004366,
+    0.003398
+   ],
+   "n": 454,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 5,
+   "passa_testes": true
+  },
+  "regiao=SE": {
+   "efeito": -0.000272,
+   "ic95": [
+    -0.004606,
+    0.004063
+   ],
+   "n": 314,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 4,
+   "passa_testes": true
+  },
+  "capacidade=t1": {
+   "efeito": -0.001937,
+   "ic95": [
+    -0.006042,
+    0.002168
+   ],
+   "n": 1000,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 5,
+   "passa_testes": true
+  },
+  "capacidade=t2": {
+   "efeito": -0.001449,
+   "ic95": [
+    -0.006262,
+    0.003365
+   ],
+   "n": 1019,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 5,
+   "passa_testes": true
+  },
+  "capacidade=t3": {
+   "efeito": -0.00192,
+   "ic95": [
+    -0.004496,
+    0.000656
+   ],
+   "n": 980,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 5,
+   "passa_testes": true
+  },
+  "ano_criacao=t1": {
+   "efeito": -0.001965,
+   "ic95": [
+    -0.005143,
+    0.001213
+   ],
+   "n": 1154,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 5,
+   "passa_testes": true
+  },
+  "ano_criacao=t2": {
+   "efeito": -0.001886,
+   "ic95": [
+    -0.005597,
+    0.001825
+   ],
+   "n": 935,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 5,
+   "passa_testes": true
+  },
+  "ano_criacao=t3": {
+   "efeito": -0.001389,
+   "ic95": [
+    -0.006355,
+    0.003576
+   ],
+   "n": 910,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 5,
+   "passa_testes": true
+  },
+  "distancia=t1": {
+   "efeito": -0.002798,
+   "ic95": [
+    -0.005749,
+    0.000153
+   ],
+   "n": 1000,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 5,
+   "passa_testes": true
+  },
+  "distancia=t2": {
+   "efeito": -0.001987,
+   "ic95": [
+    -0.006585,
+    0.002611
+   ],
+   "n": 999,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 5,
+   "passa_testes": true
+  },
+  "distancia=t3": {
+   "efeito": -0.000512,
+   "ic95": [
+    -0.004651,
+    0.003628
+   ],
+   "n": 1000,
+   "placebo_contem_zero": true,
+   "sementes_mesmo_sinal": 3,
+   "subamostras_mesmo_sinal": 4,
+   "passa_testes": true
+  }
+ },
+ "sem_distancia": {
+  "geral": {
+   "efeito": -0.001788,
+   "ic95": [
+    -0.006446,
+    0.00287
+   ]
+  },
+  "norte": {
+   "efeito": 0.001117,
+   "ic95": [
+    -0.004067,
+    0.0063
+   ],
+   "n": 520
+  },
+  "fora_do_norte": {
+   "efeito": -0.002397,
+   "ic95": [
+    -0.006937,
+    0.002143
+   ],
+   "n": 2479
+  },
+  "n": 2999
+ },
+ "linear_por_estrato": {
+  "norte": {
+   "linear": {
+    "efeito": 0.002092,
+    "ic95": [
+     -0.001798,
+     0.005983
+    ],
+    "n": 520
+   },
+   "linear_com_distancia": {
+    "efeito": 0.002109,
+    "ic95": [
+     -0.001794,
+     0.006011
+    ],
+    "n": 520
+   },
+   "efeito_fixo_ano": {
+    "efeito": 0.002055,
+    "ic95": [
+     -0.002352,
+     0.006463
+    ],
+    "n": 520
+   },
+   "efeito_fixo_ano_e_uf": {
+    "efeito": 0.001253,
+    "ic95": [
+     -0.001311,
+     0.003817
+    ],
+    "n": 520
+   }
+  },
+  "fora_do_norte": {
+   "linear": {
+    "efeito": -0.003369,
+    "ic95": [
+     -0.004752,
+     -0.001987
+    ],
+    "n": 2479
+   },
+   "linear_com_distancia": {
+    "efeito": -0.00345,
+    "ic95": [
+     -0.004841,
+     -0.00206
+    ],
+    "n": 2479
+   },
+   "efeito_fixo_ano": {
+    "efeito": -0.003777,
+    "ic95": [
+     -0.005255,
+     -0.0023
+    ],
+    "n": 2479
+   },
+   "efeito_fixo_ano_e_uf": {
+    "efeito": -0.000834,
+    "ic95": [
+     -0.002291,
+     0.000623
+    ],
+    "n": 2479
+   }
+  }
+ },
+ "condicoes": {
+  "intervalos_separados": false,
+  "norte_passa_testes": false,
+  "fora_passa_testes": true,
+  "sinal_mantido_sem_distancia": true,
+  "sinal_mantido_nas_quatro_formas": true
+ },
+ "achado_mantido": false
+}

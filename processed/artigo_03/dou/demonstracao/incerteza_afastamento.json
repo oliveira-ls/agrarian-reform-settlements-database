@@ -1,0 +1,279 @@
+{
+ "referencia_classe": "2026-11-03",
+ "reversoes_publicadas": {
+  "2002_2004": {
+   "atos": 16,
+   "projetos_ligados": 14
+  },
+  "2005_2017_05": {
+   "atos": 7,
+   "projetos_ligados": 7
+  },
+  "2017_06_2021_11": {
+   "atos": 2,
+   "projetos_ligados": 2
+  },
+  "depois_2021_11": {
+   "atos": 0,
+   "projetos_ligados": 0
+  }
+ },
+ "reversoes_leitura_ampla": {
+  "2002_2004": {
+   "atos": 28,
+   "atos_lista": []
+  },
+  "2005_2017_05": {
+   "atos": 14,
+   "atos_lista": [
+    {
+     "data": "17/02/2005",
+     "efeito": "Anulação",
+     "projetos": "PA São Felipe, Goiás/GO"
+    },
+    {
+     "data": "08/09/2005",
+     "efeito": "Anulação",
+     "projetos": "PA Varjão, Goiás/GO"
+    },
+    {
+     "data": "03/11/2005",
+     "efeito": "Anulação",
+     "projetos": "PAD Anauá, Rorainópolis/RR e Caracaraí/RR"
+    },
+    {
+     "data": "12/09/2008",
+     "efeito": "Revogação",
+     "projetos": "PA Bom Jesus dos Fernandes, Amapá; PA São Benedito do Aporema, Amapá; PA Carnot, Amapá; PA Maracá, Amapá"
+    },
+    {
+     "data": "05/12/2008",
+     "efeito": "Revogação",
+     "projetos": "PA Angical, Bahia/BA"
+    },
+    {
+     "data": "05/12/2008",
+     "efeito": "Revogação",
+     "projetos": "PA Caatinga Nossa Senhora, Nossa Senhora da Conceição/BA"
+    },
+    {
+     "data": "27/11/2009",
+     "efeito": "Anulação",
+     "projetos": "PA Angical I, Angical/BA e Cotegipe/BA"
+    },
+    {
+     "data": "27/11/2009",
+     "efeito": "Revogação",
+     "projetos": "PA Flor do Mundaú, Branquinha/AL; PA Zumbi dos Palmares, Branquinha/AL; PA Eldorado dos Carajás, Branquinha/AL; PA Serra Preta, União dos Palmares/AL; PA Riachão, Traipú/AL"
+    },
+    {
+     "data": "27/11/2009",
+     "efeito": "Revogação",
+     "projetos": "PA Maciape, Porto Calvo/AL; PA Santo Antônio da Boa Vista, Branquinha/AL; PA Paraná, Girau do Ponciano/AL; PA Boa Vista, Jacuípe/AL; PA Cavaco, União dos Palmares/AL; PA Pindoba II, União dos Palmares/AL; PA Japão II, Girau do Ponciano/AL; PA Santa Fé, Chã Preta/AL"
+    },
+    {
+     "data": "25/05/2011",
+     "efeito": "Anulação",
+     "projetos": "PA Marimbondo, Ibaiti/PR e Japira/PR"
+    },
+    {
+     "data": "20/03/2012",
+     "efeito": "Revogação",
+     "projetos": "PA Samurai, município não especificado no texto"
+    },
+    {
+     "data": "20/03/2012",
+     "efeito": "Revogação",
+     "projetos": "PA Café Abelha, município não especificado no texto"
+    },
+    {
+     "data": "29/10/2015",
+     "efeito": "Revogação",
+     "projetos": "PA Ituqui, Santarém/PA"
+    },
+    {
+     "data": "29/10/2015",
+     "efeito": "Revogação",
+     "projetos": "PA Areia, Trairão/PA"
+    }
+   ]
+  },
+  "2017_06_2021_11": {
+   "atos": 3,
+   "atos_lista": [
+    {
+     "data": "11/07/2017",
+     "efeito": "Revogação",
+     "projetos": "PAD Anauá, Roraima/RR"
+    },
+    {
+     "data": "18/12/2018",
+     "efeito": "Revogação",
+     "projetos": "PA Palmeiras, Itupiranga/PA"
+    },
+    {
+     "data": "11/12/2020",
+     "efeito": "Anulação",
+     "projetos": "PA Novo Horizonte, Alenquer/PA"
+    }
+   ]
+  },
+  "depois_2021_11": {
+   "atos": 2,
+   "atos_lista": [
+    {
+     "data": "22/12/2022",
+     "efeito": "Anulação",
+     "projetos": "PA Mimoso, Arinos/MG"
+    },
+    {
+     "data": "29/07/2025",
+     "efeito": "Anulação",
+     "projetos": "PA Geladinho/Murumuru, Marabá/PA"
+    }
+   ]
+  }
+ },
+ "fase_sem_ato": {
+  "ate_2017_06_01": {
+   "projetos": 3847,
+   "por_fase": {
+    "3": 576,
+    "4": 393,
+    "5": 1426,
+    "6": 1028,
+    "7": 424
+   },
+   "fase07": 424,
+   "fracao_fase07": 0.1102,
+   "ic95": [
+    0.1007,
+    0.1205
+   ]
+  },
+  "ate_2021_11_03": {
+   "projetos": 1552,
+   "por_fase": {
+    "3": 757,
+    "4": 342,
+    "5": 325,
+    "6": 110,
+    "7": 17,
+    "10": 1
+   },
+   "fase07": 17,
+   "fracao_fase07": 0.011,
+   "ic95": [
+    0.0069,
+    0.0175
+   ]
+  },
+  "ate_ref": {
+   "projetos": 1104,
+   "por_fase": {
+    "3": 888,
+    "4": 78,
+    "5": 99,
+    "6": 37,
+    "7": 2
+   },
+   "fase07": 2,
+   "fracao_fase07": 0.0018,
+   "ic95": [
+    0.0005,
+    0.0066
+   ]
+  }
+ },
+ "lista_federal": {
+  "projetos": 7892,
+  "no_universo": 7132,
+  "classes": {
+   "ate_2017_06_01": {
+    "projetos": 4230,
+    "sem_ato": 4042,
+    "familias_sem_ato": 476926
+   },
+   "ate_2021_11_03": {
+    "projetos": 1697,
+    "sem_ato": 1697,
+    "familias_sem_ato": 189235
+   },
+   "ate_ref": {
+    "projetos": 1248,
+    "sem_ato": 1248,
+    "familias_sem_ato": 127958
+   }
+  }
+ },
+ "defasagem": {
+  "mais_1_anos": {
+   "ate_2017_06_01": {
+    "projetos": 3681,
+    "sem_ato": 3506,
+    "familias_sem_ato": 414396
+   },
+   "ate_2021_11_03": {
+    "projetos": 1367,
+    "sem_ato": 1360,
+    "familias_sem_ato": 106314
+   },
+   "ate_ref": {
+    "projetos": 1528,
+    "sem_ato": 1528,
+    "familias_sem_ato": 211428
+   }
+  },
+  "mais_2_anos": {
+   "ate_2017_06_01": {
+    "projetos": 3414,
+    "sem_ato": 3240,
+    "familias_sem_ato": 392813
+   },
+   "ate_2021_11_03": {
+    "projetos": 1160,
+    "sem_ato": 1152,
+    "familias_sem_ato": 88020
+   },
+   "ate_ref": {
+    "projetos": 1845,
+    "sem_ato": 1845,
+    "familias_sem_ato": 233372
+   }
+  },
+  "mais_3_anos": {
+   "ate_2017_06_01": {
+    "projetos": 2909,
+    "sem_ato": 2738,
+    "familias_sem_ato": 349307
+   },
+   "ate_2021_11_03": {
+    "projetos": 1445,
+    "sem_ato": 1434,
+    "familias_sem_ato": 113397
+   },
+   "ate_ref": {
+    "projetos": 1791,
+    "sem_ato": 1791,
+    "familias_sem_ato": 216815
+   }
+  }
+ },
+ "universo": {
+  "ate_2017_06_01": {
+   "projetos": 4029,
+   "sem_ato": 3847,
+   "familias_sem_ato": 439207
+  },
+  "ate_2021_11_03": {
+   "projetos": 1552,
+   "sem_ato": 1552,
+   "familias_sem_ato": 180116
+  },
+  "ate_ref": {
+   "projetos": 1104,
+   "sem_ato": 1104,
+   "familias_sem_ato": 120270
+  }
+ }
+}

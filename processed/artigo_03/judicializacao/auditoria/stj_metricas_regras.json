@@ -1,0 +1,96 @@
+{
+ "regra_1": {
+  "universo": {
+   "verdadeiros": 1122,
+   "atribuidos": 1346,
+   "reais": 1122
+  },
+  "obtencao": {
+   "verdadeiros": 1062,
+   "atribuidos": 1082,
+   "reais": 1077
+  },
+  "posse": {
+   "verdadeiros": 79,
+   "atribuidos": 156,
+   "reais": 106
+  },
+  "beneficiarios": {
+   "verdadeiros": 12,
+   "atribuidos": 129,
+   "reais": 30
+  },
+  "titulacao": {
+   "verdadeiros": 6,
+   "atribuidos": 71,
+   "reais": 9
+  },
+  "credito": {
+   "verdadeiros": 0,
+   "atribuidos": 1,
+   "reais": 0
+  },
+  "infraestrutura": {
+   "verdadeiros": 2,
+   "atribuidos": 33,
+   "reais": 3
+  },
+  "consolidacao": {
+   "verdadeiros": 0,
+   "atribuidos": 25,
+   "reais": 0
+  },
+  "ambiental": {
+   "verdadeiros": 24,
+   "atribuidos": 27,
+   "reais": 127
+  }
+ },
+ "regra_2": {
+  "universo": {
+   "verdadeiros": 1057,
+   "atribuidos": 1117,
+   "reais": 1122
+  },
+  "obtencao": {
+   "verdadeiros": 1012,
+   "atribuidos": 1021,
+   "reais": 1077
+  },
+  "posse": {
+   "verdadeiros": 91,
+   "atribuidos": 103,
+   "reais": 106
+  },
+  "beneficiarios": {
+   "verdadeiros": 15,
+   "atribuidos": 51,
+   "reais": 30
+  },
+  "titulacao": {
+   "verdadeiros": 6,
+   "atribuidos": 14,
+   "reais": 9
+  },
+  "credito": {
+   "verdadeiros": 0,
+   "atribuidos": 0,
+   "reais": 0
+  },
+  "infraestrutura": {
+   "verdadeiros": 1,
+   "atribuidos": 4,
+   "reais": 3
+  },
+  "consolidacao": {
+   "verdadeiros": 0,
+   "atribuidos": 2,
+   "reais": 0
+  },
+  "ambiental": {
+   "verdadeiros": 113,
+   "atribuidos": 120,
+   "reais": 127
+  }
+ }
+}

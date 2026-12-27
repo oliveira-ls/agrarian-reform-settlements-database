@@ -1,0 +1,121 @@
+{
+ "respostas": 368,
+ "atos": 218,
+ "em_branco": {
+  "Leitor 1": 0,
+  "Leitor 2": 0,
+  "Leitor 3": 0,
+  "Leitor 4": 0
+ },
+ "por_leitor": {
+  "Leitor 1": {
+   "Não": 73,
+   "Sim": 18,
+   "Dúvida": 1
+  },
+  "Leitor 2": {
+   "Não": 74,
+   "Sim": 18
+  },
+  "Leitor 3": {
+   "Não": 72,
+   "Sim": 19,
+   "Dúvida": 1
+  },
+  "Leitor 4": {
+   "Não": 64,
+   "Sim": 28
+  }
+ },
+ "comuns": 50,
+ "por_leitor_comuns": {
+  "Leitor 1": {
+   "Não": 37,
+   "Sim": 13
+  },
+  "Leitor 2": {
+   "Não": 37,
+   "Sim": 13
+  },
+  "Leitor 3": {
+   "Não": 37,
+   "Sim": 13
+  },
+  "Leitor 4": {
+   "Não": 37,
+   "Sim": 13
+  }
+ },
+ "par_a_par": {
+  "Leitor 1-Leitor 2": {
+   "concordancia": 1.0,
+   "kappa_cohen": 1.0
+  },
+  "Leitor 1-Leitor 3": {
+   "concordancia": 1.0,
+   "kappa_cohen": 1.0
+  },
+  "Leitor 1-Leitor 4": {
+   "concordancia": 1.0,
+   "kappa_cohen": 1.0
+  },
+  "Leitor 2-Leitor 3": {
+   "concordancia": 1.0,
+   "kappa_cohen": 1.0
+  },
+  "Leitor 2-Leitor 4": {
+   "concordancia": 1.0,
+   "kappa_cohen": 1.0
+  },
+  "Leitor 3-Leitor 4": {
+   "concordancia": 1.0,
+   "kappa_cohen": 1.0
+  }
+ },
+ "varios_avaliadores": {
+  "concordancia_observada": 1.0,
+  "kappa_fleiss": 1.0,
+  "ac1_gwet": 1.0,
+  "atos_unanimes": 50
+ },
+ "para_o_coordenador": {
+  "atos": 4,
+  "por_motivo": {
+   "todos Sim, mas divergem no efeito ou na forma": 2,
+   "resposta Dúvida": 2
+  }
+ },
+ "agente_auditoria_provisorio": {
+  "atos_auditoria_sem_piloto": 97,
+  "com_resposta_humana_final": 94,
+  "pendentes_coordenador": 3,
+  "acordo_simples": 1.0,
+  "precisao_ponderada": 1.0,
+  "revocacao_ponderada": 1.0,
+  "sim_agente_nao_humano": [],
+  "sim_humano_nao_agente": []
+ },
+ "sem_ancora": {
+  "atos": 118,
+  "acordo_com_agente": 0.975,
+  "humano": {
+   "Não": 98,
+   "Sim": 19,
+   "Dúvida": 1
+  },
+  "agente_x_humano": {
+   "Dúvida": {
+    "Não": 0,
+    "Sim": 1
+   },
+   "Não": {
+    "Não": 96,
+    "Sim": 1
+   },
+   "Sim": {
+    "Não": 0,
+    "Sim": 19
+   }
+  }
+ }
+}

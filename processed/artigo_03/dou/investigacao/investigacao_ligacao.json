@@ -1,0 +1,26 @@
+{
+ "atos_investigados": 44,
+ "mencoes": 44,
+ "atos_com_proposta": 25,
+ "recuperacao_registrada": [
+  0.7166,
+  [
+   0.6574,
+   0.7691
+  ]
+ ],
+ "recuperacao_com_propostas": [
+  0.8178,
+  [
+   0.7649,
+   0.861
+  ]
+ ],
+ "motivos": {
+  "nenhum candidato casa por nome e por município ou data": 14,
+  "candidato único que casa por nome e data de criação": 13,
+  "candidato único que casa por nome e município e data de criação": 7,
+  "candidato único que casa por nome e município": 5,
+  "2 ou mais candidatos casam por nome e outra via, sem desempate": 5
+ }
+}

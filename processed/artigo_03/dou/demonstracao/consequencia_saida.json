@@ -1,0 +1,34 @@
+{
+ "conferencia_universo": {
+  "agua_pre": 354,
+  "agua_k148": 455,
+  "energia": 500,
+  "acesso": 1904
+ },
+ "vencido_ate_2017": {
+  "projetos_sem_ato": 3847,
+  "familias_sem_ato": 439207,
+  "agua_pre_registrada": 108,
+  "agua_k148": 128,
+  "energia": 101,
+  "acesso_com_lacuna": 923,
+  "acesso_sem_lacuna": 295,
+  "algum_item_min": 475,
+  "algum_item_min_familias": 80096,
+  "algum_item_max": 1053,
+  "algum_item_max_familias": 132680
+ },
+ "vencido_depois_2017": {
+  "projetos_sem_ato": 2656,
+  "familias_sem_ato": 300386,
+  "agua_pre_registrada": 226,
+  "agua_k148": 287,
+  "energia": 322,
+  "acesso_com_lacuna": 827,
+  "acesso_sem_lacuna": 179,
+  "algum_item_min": 547,
+  "algum_item_min_familias": 129323,
+  "algum_item_max": 974,
+  "algum_item_max_familias": 167429
+ }
+}

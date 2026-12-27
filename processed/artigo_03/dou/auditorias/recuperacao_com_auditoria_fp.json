@@ -1,0 +1,110 @@
+{
+ "quatro_atos": {
+  "FP09": {
+   "mantido": false,
+   "ligado_registrado": false,
+   "ligado_desvio": false
+  },
+  "FP19": {
+   "mantido": false,
+   "ligado_registrado": false,
+   "ligado_desvio": false
+  },
+  "FP33": {
+   "mantido": true,
+   "ligado_registrado": false,
+   "ligado_desvio": true
+  },
+  "FP37": {
+   "mantido": false,
+   "ligado_registrado": false,
+   "ligado_desvio": false
+  }
+ },
+ "estrita": {
+  "falsos_positivos_amostra": 4,
+  "fdr": 0.1,
+  "fdr_ic95": [
+   0.027925415294219307,
+   0.23663739987609986
+  ],
+  "referencia": 243,
+  "recuperacao_registrada": [
+   0.7284,
+   [
+    0.6692,
+    0.7804
+   ]
+  ],
+  "recuperacao_desvio": [
+   0.893,
+   [
+    0.8478,
+    0.9259
+   ]
+  ]
+ },
+ "intermediaria": {
+  "falsos_positivos_amostra": 2,
+  "fdr": 0.05,
+  "fdr_ic95": [
+   0.006113646599350838,
+   0.16919686395941763
+  ],
+  "referencia": 245,
+  "recuperacao_registrada": [
+   0.7224,
+   [
+    0.6633,
+    0.7748
+   ]
+  ],
+  "recuperacao_desvio": [
+   0.8898,
+   [
+    0.8444,
+    0.9231
+   ]
+  ]
+ },
+ "leniente": {
+  "falsos_positivos_amostra": 0,
+  "fdr": 0.0,
+  "fdr_ic95": [
+   0.0,
+   0.08809730287880237
+  ],
+  "referencia": 247,
+  "recuperacao_registrada": [
+   0.7166,
+   [
+    0.6574,
+    0.7691
+   ]
+  ],
+  "recuperacao_desvio": [
+   0.8826,
+   [
+    0.8365,
+    0.917
+   ]
+  ]
+ },
+ "original": {
+  "referencia": 247,
+  "recuperacao_registrada": [
+   0.7166,
+   [
+    0.6574,
+    0.7691
+   ]
+  ],
+  "recuperacao_desvio": [
+   0.8826,
+   [
+    0.8365,
+    0.917
+   ]
+  ]
+ }
+}

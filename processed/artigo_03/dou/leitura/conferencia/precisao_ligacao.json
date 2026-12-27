@@ -1,0 +1,91 @@
+{
+ "acaso": {
+  "duas_partes_media_por_uf": 0.0261,
+  "duas_partes_maximo": [
+   "RR",
+   0.0865
+  ],
+  "data_exata_media_por_uf": 0.0119,
+  "pares_por_uf": 20000
+ },
+ "data_duas_partes": {
+  "codigo": [
+   56,
+   57
+  ],
+  "nome_municipio": [
+   84,
+   89
+  ],
+  "precisao_corrigida": 0.9596,
+  "precisao_sem_correcao": 0.9607,
+  "ic95_bootstrap_sem_correcao": [
+   0.8989,
+   1.0
+  ],
+  "ic95_bootstrap_corrigida": [
+   0.8962,
+   1.0
+  ]
+ },
+ "data_exata": {
+  "codigo": [
+   52,
+   57
+  ],
+  "nome_municipio": [
+   75,
+   89
+  ],
+  "precisao_corrigida": 0.9227,
+  "precisao_sem_correcao": 0.9237,
+  "ic95_bootstrap_sem_correcao": [
+   0.8151,
+   1.0
+  ],
+  "ic95_bootstrap_corrigida": [
+   0.8128,
+   1.0
+  ]
+ },
+ "atos_com_codigo_citado": 56,
+ "atos_ligados": 179,
+ "concordancia_por_atributo": {
+  "codigo": {
+   "area": [
+    33,
+    56
+   ],
+   "capacidade": [
+    31,
+    56
+   ],
+   "criacao": [
+    52,
+    57
+   ],
+   "criacao_perto": [
+    56,
+    57
+   ]
+  },
+  "nome_municipio": {
+   "area": [
+    53,
+    96
+   ],
+   "capacidade": [
+    46,
+    107
+   ],
+   "criacao": [
+    75,
+    89
+   ],
+   "criacao_perto": [
+    84,
+    89
+   ]
+  }
+ }
+}

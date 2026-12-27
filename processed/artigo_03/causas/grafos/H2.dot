@@ -1,0 +1,12 @@
+digraph H2 {
+  rankdir=LR;
+  divergencia_area -> certificacao;
+  certificacao -> titulacao;
+  titulacao -> registro_fora_prazo;
+  regiao -> divergencia_area;
+  regiao -> registro_fora_prazo;
+  tamanho -> divergencia_area;
+  tamanho -> registro_fora_prazo;
+  ano_criacao -> divergencia_area;
+  ano_criacao -> registro_fora_prazo;
+}

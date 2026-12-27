@@ -1,0 +1,50 @@
+{
+ "referencia_classe": "2026-11-03",
+ "vencidos": 6685,
+ "registrado": {
+  "ate_2017_06_01": {
+   "projetos": 4029,
+   "familias": 462161,
+   "com_ato": 153,
+   "sem_ato": 3876,
+   "familias_sem_ato": 445421
+  },
+  "ate_2021_11_03": {
+   "projetos": 1552,
+   "familias": 180116,
+   "com_ato": 0,
+   "sem_ato": 1552,
+   "familias_sem_ato": 180116
+  },
+  "ate_ref": {
+   "projetos": 1104,
+   "familias": 120270,
+   "com_ato": 0,
+   "sem_ato": 1104,
+   "familias_sem_ato": 120270
+  }
+ },
+ "desvio": {
+  "ate_2017_06_01": {
+   "projetos": 4029,
+   "familias": 462161,
+   "com_ato": 182,
+   "sem_ato": 3847,
+   "familias_sem_ato": 439207
+  },
+  "ate_2021_11_03": {
+   "projetos": 1552,
+   "familias": 180116,
+   "com_ato": 0,
+   "sem_ato": 1552,
+   "familias_sem_ato": 180116
+  },
+  "ate_ref": {
+   "projetos": 1104,
+   "familias": 120270,
+   "com_ato": 0,
+   "sem_ato": 1104,
+   "familias_sem_ato": 120270
+  }
+ }
+}

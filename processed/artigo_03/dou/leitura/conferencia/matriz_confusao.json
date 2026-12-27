@@ -1,0 +1,64 @@
+{
+ "todos": {
+  "atos": 213,
+  "matriz_modelo_x_humano": {
+   "Não": {
+    "Dúvida": 0,
+    "Não": 166,
+    "Sim": 0
+   },
+   "Sim": {
+    "Dúvida": 2,
+    "Não": 1,
+    "Sim": 44
+   }
+  },
+  "acordo": 210
+ },
+ "comum": {
+  "atos": 48,
+  "matriz_modelo_x_humano": {
+   "Não": {
+    "Não": 35,
+    "Sim": 0
+   },
+   "Sim": {
+    "Não": 0,
+    "Sim": 13
+   }
+  },
+  "acordo": 48
+ },
+ "unico_ancorado": {
+  "atos": 44,
+  "matriz_modelo_x_humano": {
+   "Não": {
+    "Dúvida": 0,
+    "Não": 32,
+    "Sim": 0
+   },
+   "Sim": {
+    "Dúvida": 1,
+    "Não": 0,
+    "Sim": 11
+   }
+  },
+  "acordo": 43
+ },
+ "unico_sem_ancora": {
+  "atos": 121,
+  "matriz_modelo_x_humano": {
+   "Não": {
+    "Dúvida": 0,
+    "Não": 99,
+    "Sim": 0
+   },
+   "Sim": {
+    "Dúvida": 1,
+    "Não": 1,
+    "Sim": 20
+   }
+  },
+  "acordo": 119
+ }
+}

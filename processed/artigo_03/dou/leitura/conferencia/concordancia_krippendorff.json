@@ -1,0 +1,202 @@
+{
+ "leitores": {
+  "resposta_principal": {
+   "alfa": 1.0,
+   "unidades": 50,
+   "unidades_com_desacordo": 0,
+   "ic95": [
+    1.0,
+    1.0
+   ],
+   "limite_superior_95_taxa_desacordo": 0.058
+  },
+  "efeito": {
+   "alfa": 0.72,
+   "unidades": 13,
+   "unidades_com_desacordo": 2,
+   "ic95": [
+    0.643,
+    1.0
+   ]
+  },
+  "forma": {
+   "alfa": 1.0,
+   "unidades": 13,
+   "unidades_com_desacordo": 0,
+   "ic95": [
+    1.0,
+    1.0
+   ],
+   "limite_superior_95_taxa_desacordo": 0.206
+  }
+ },
+ "leitores_e_agente": {
+  "resposta_principal": {
+   "alfa": 0.971,
+   "unidades": 217,
+   "unidades_com_desacordo": 3,
+   "ic95": [
+    0.933,
+    1.0
+   ]
+  },
+  "efeito": {
+   "alfa": 0.794,
+   "unidades": 44,
+   "unidades_com_desacordo": 3,
+   "ic95": [
+    0.651,
+    1.0
+   ]
+  },
+  "forma": {
+   "alfa": 0.326,
+   "unidades": 44,
+   "unidades_com_desacordo": 2,
+   "ic95": [
+    -0.015,
+    1.0
+   ]
+  }
+ },
+ "maquina_vs_humano": {
+  "atos_piloto_fora": [
+   "D030",
+   "D061",
+   "D078",
+   "D079",
+   "D081",
+   "D157",
+   "D174",
+   "D208",
+   "D331",
+   "D350"
+  ],
+  "resposta_principal": {
+   "comuns_humano_humano": {
+    "alfa_medio": 1.0,
+    "acordo_medio": 1.0,
+    "unidades": 48
+   },
+   "comuns_agente_humano": {
+    "alfa_medio": 1.0,
+    "acordo_medio": 1.0,
+    "por_leitor": {
+     "Leitor 1": {
+      "alfa": 1.0,
+      "acordo": 1.0,
+      "unidades": 48
+     },
+     "Leitor 2": {
+      "alfa": 1.0,
+      "acordo": 1.0,
+      "unidades": 48
+     },
+     "Leitor 3": {
+      "alfa": 1.0,
+      "acordo": 1.0,
+      "unidades": 48
+     },
+     "Leitor 4": {
+      "alfa": 1.0,
+      "acordo": 1.0,
+      "unidades": 48
+     }
+    }
+   },
+   "leitor_unico_agente": {
+    "alfa": 0.944,
+    "acordo": 0.982,
+    "unidades": 165,
+    "ic95": [
+     0.874,
+     1.0
+    ]
+   }
+  },
+  "efeito": {
+   "comuns_humano_humano": {
+    "alfa_medio": 0.729,
+    "acordo_medio": 0.923,
+    "unidades": 13
+   },
+   "comuns_agente_humano": {
+    "alfa_medio": 0.864,
+    "acordo_medio": 0.962,
+    "por_leitor": {
+     "Leitor 1": {
+      "alfa": 0.457,
+      "acordo": 0.846,
+      "unidades": 13
+     },
+     "Leitor 2": {
+      "alfa": 1.0,
+      "acordo": 1.0,
+      "unidades": 13
+     },
+     "Leitor 3": {
+      "alfa": 1.0,
+      "acordo": 1.0,
+      "unidades": 13
+     },
+     "Leitor 4": {
+      "alfa": 1.0,
+      "acordo": 1.0,
+      "unidades": 13
+     }
+    }
+   },
+   "leitor_unico_agente": {
+    "alfa": 0.824,
+    "acordo": 0.968,
+    "unidades": 31,
+    "ic95": [
+     0.483,
+     1.0
+    ]
+   }
+  },
+  "forma": {
+   "comuns_humano_humano": {
+    "alfa_medio": 1.0,
+    "acordo_medio": 1.0,
+    "unidades": 13
+   },
+   "comuns_agente_humano": {
+    "alfa_medio": 1.0,
+    "acordo_medio": 1.0,
+    "por_leitor": {
+     "Leitor 1": {
+      "alfa": 1.0,
+      "acordo": 1.0,
+      "unidades": 13
+     },
+     "Leitor 2": {
+      "alfa": 1.0,
+      "acordo": 1.0,
+      "unidades": 13
+     },
+     "Leitor 3": {
+      "alfa": 1.0,
+      "acordo": 1.0,
+      "unidades": 13
+     },
+     "Leitor 4": {
+      "alfa": 1.0,
+      "acordo": 1.0,
+      "unidades": 13
+     }
+    }
+   },
+   "leitor_unico_agente": {
+    "alfa": 0.318,
+    "acordo": 0.935,
+    "unidades": 31,
+    "ic95": [
+     -0.034,
+     1.0
+    ]
+   }
+  }
+ }
+}

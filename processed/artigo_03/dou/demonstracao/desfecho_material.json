@@ -1,0 +1,370 @@
+{
+ "projetos": 4029,
+ "com_ato_desvio": 182,
+ "com_ato_registrado": 153,
+ "bruto": {
+  "ato_desvio|falta_principal": {
+   "com_ato": [
+    20,
+    182
+   ],
+   "sem_ato": [
+    475,
+    3847
+   ],
+   "diferenca": -0.0136,
+   "newcombe95": [
+    -0.0527,
+    0.0411
+   ]
+  },
+  "ato_desvio|falta_lacuna": {
+   "com_ato": [
+    38,
+    182
+   ],
+   "sem_ato": [
+    1053,
+    3847
+   ],
+   "diferenca": -0.0649,
+   "newcombe95": [
+    -0.1196,
+    0.0013
+   ]
+  },
+  "ato_desvio|falta_vacancia": {
+   "com_ato": [
+    21,
+    182
+   ],
+   "sem_ato": [
+    494,
+    3847
+   ],
+   "diferenca": -0.013,
+   "newcombe95": [
+    -0.0532,
+    0.0425
+   ]
+  },
+  "ato_desvio|agua_reg_na_f": {
+   "com_ato": [
+    4,
+    182
+   ],
+   "sem_ato": [
+    108,
+    3847
+   ],
+   "diferenca": -0.0061,
+   "newcombe95": [
+    -0.0207,
+    0.0274
+   ]
+  },
+  "ato_desvio|energia_na_f": {
+   "com_ato": [
+    2,
+    182
+   ],
+   "sem_ato": [
+    101,
+    3847
+   ],
+   "diferenca": -0.0153,
+   "newcombe95": [
+    -0.025,
+    0.0133
+   ]
+  },
+  "ato_desvio|acesso_na_f": {
+   "com_ato": [
+    14,
+    182
+   ],
+   "sem_ato": [
+    295,
+    3847
+   ],
+   "diferenca": 0.0002,
+   "newcombe95": [
+    -0.0316,
+    0.0489
+   ]
+  },
+  "ato_registrado|falta_principal": {
+   "com_ato": [
+    17,
+    153
+   ],
+   "sem_ato": [
+    478,
+    3876
+   ],
+   "diferenca": -0.0122,
+   "newcombe95": [
+    -0.0542,
+    0.0482
+   ]
+  },
+  "ato_registrado|falta_lacuna": {
+   "com_ato": [
+    31,
+    153
+   ],
+   "sem_ato": [
+    1060,
+    3876
+   ],
+   "diferenca": -0.0709,
+   "newcombe95": [
+    -0.1287,
+    0.0011
+   ]
+  },
+  "ato_registrado|falta_vacancia": {
+   "com_ato": [
+    18,
+    153
+   ],
+   "sem_ato": [
+    497,
+    3876
+   ],
+   "diferenca": -0.0106,
+   "newcombe95": [
+    -0.0539,
+    0.0509
+   ]
+  },
+  "ato_registrado|agua_reg_na_f": {
+   "com_ato": [
+    3,
+    153
+   ],
+   "sem_ato": [
+    109,
+    3876
+   ],
+   "diferenca": -0.0085,
+   "newcombe95": [
+    -0.0226,
+    0.0282
+   ]
+  },
+  "ato_registrado|energia_na_f": {
+   "com_ato": [
+    2,
+    153
+   ],
+   "sem_ato": [
+    101,
+    3876
+   ],
+   "diferenca": -0.013,
+   "newcombe95": [
+    -0.0239,
+    0.0207
+   ]
+  },
+  "ato_registrado|acesso_na_f": {
+   "com_ato": [
+    12,
+    153
+   ],
+   "sem_ato": [
+    297,
+    3876
+   ],
+   "diferenca": 0.0018,
+   "newcombe95": [
+    -0.0323,
+    0.056
+   ]
+  }
+ },
+ "ajustado": [
+  {
+   "rotulo": "ato (desvio) e falta de ao menos um item",
+   "n": 4029,
+   "tratamento": "ato_desvio",
+   "resultado": "falta_principal",
+   "ajuste": [
+    "ano_criacao",
+    "log_tamanho",
+    "reg_N",
+    "reg_NE",
+    "reg_S",
+    "reg_SE"
+   ],
+   "efeito": -0.0316,
+   "ic95": [
+    -0.0801,
+    0.017
+   ],
+   "media_resultado": 0.1229,
+   "refutacoes": {
+    "placebo": 0.0017,
+    "causa_comum_aleatoria": -0.0315,
+    "subconjuntos": -0.0309
+   },
+   "sobrevive": false
+  },
+  {
+   "rotulo": "ato (regra registrada) e falta de ao menos um item",
+   "n": 4029,
+   "tratamento": "ato_registrado",
+   "resultado": "falta_principal",
+   "ajuste": [
+    "ano_criacao",
+    "log_tamanho",
+    "reg_N",
+    "reg_NE",
+    "reg_S",
+    "reg_SE"
+   ],
+   "efeito": -0.0227,
+   "ic95": [
+    -0.0753,
+    0.0299
+   ],
+   "media_resultado": 0.1229,
+   "refutacoes": {
+    "placebo": 0.0037,
+    "causa_comum_aleatoria": -0.0227,
+    "subconjuntos": -0.0219
+   },
+   "sobrevive": false
+  },
+  {
+   "rotulo": "ato (desvio), com a distância à cidade",
+   "n": 4029,
+   "tratamento": "ato_desvio",
+   "resultado": "falta_principal",
+   "ajuste": "7 variáveis",
+   "efeito": -0.0273,
+   "ic95": [
+    -0.0759,
+    0.0213
+   ],
+   "media_resultado": 0.1229,
+   "refutacoes": {
+    "placebo": -0.004,
+    "causa_comum_aleatoria": -0.0273,
+    "subconjuntos": -0.0273
+   },
+   "sobrevive": false
+  },
+  {
+   "rotulo": "ato (desvio), lacuna do mapa como não atendido",
+   "n": 4029,
+   "tratamento": "ato_desvio",
+   "resultado": "falta_lacuna",
+   "ajuste": [
+    "ano_criacao",
+    "log_tamanho",
+    "reg_N",
+    "reg_NE",
+    "reg_S",
+    "reg_SE"
+   ],
+   "efeito": -0.0958,
+   "ic95": [
+    -0.1613,
+    -0.0303
+   ],
+   "media_resultado": 0.2708,
+   "refutacoes": {
+    "placebo": -0.0045,
+    "causa_comum_aleatoria": -0.0957,
+    "subconjuntos": -0.0975
+   },
+   "sobrevive": true
+  },
+  {
+   "rotulo": "ato (desvio), só agua",
+   "n": 4029,
+   "tratamento": "ato_desvio",
+   "resultado": "agua_reg_na_f",
+   "ajuste": [
+    "ano_criacao",
+    "log_tamanho",
+    "reg_N",
+    "reg_NE",
+    "reg_S",
+    "reg_SE"
+   ],
+   "efeito": -0.0049,
+   "ic95": [
+    -0.0295,
+    0.0196
+   ],
+   "media_resultado": 0.0278,
+   "refutacoes": {
+    "placebo": -0.0018,
+    "causa_comum_aleatoria": -0.0049,
+    "subconjuntos": -0.005
+   },
+   "sobrevive": false
+  },
+  {
+   "rotulo": "ato (desvio), só energia",
+   "n": 4029,
+   "tratamento": "ato_desvio",
+   "resultado": "energia_na_f",
+   "ajuste": [
+    "ano_criacao",
+    "log_tamanho",
+    "reg_N",
+    "reg_NE",
+    "reg_S",
+    "reg_SE"
+   ],
+   "efeito": -0.0246,
+   "ic95": [
+    -0.0482,
+    -0.001
+   ],
+   "media_resultado": 0.0256,
+   "refutacoes": {
+    "placebo": -0.0011,
+    "causa_comum_aleatoria": -0.0246,
+    "subconjuntos": -0.0255
+   },
+   "sobrevive": true
+  },
+  {
+   "rotulo": "ato (desvio), só acesso",
+   "n": 4029,
+   "tratamento": "ato_desvio",
+   "resultado": "acesso_na_f",
+   "ajuste": [
+    "ano_criacao",
+    "log_tamanho",
+    "reg_N",
+    "reg_NE",
+    "reg_S",
+    "reg_SE"
+   ],
+   "efeito": -0.0128,
+   "ic95": [
+    -0.052,
+    0.0263
+   ],
+   "media_resultado": 0.0767,
+   "refutacoes": {
+    "placebo": 0.0002,
+    "causa_comum_aleatoria": -0.0128,
+    "subconjuntos": -0.0125
+   },
+   "sobrevive": false
+  }
+ ],
+ "independencia_permutacao": {
+  "diferenca_observada": -0.0136,
+  "p_valor": 0.7775,
+  "sorteios": 10000,
+  "estratos": "década de criação e região"
+ }
+}

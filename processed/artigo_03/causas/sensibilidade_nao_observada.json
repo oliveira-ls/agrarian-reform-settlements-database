@@ -1,0 +1,110 @@
+[
+ {
+  "rotulo": "H1, lacuna do mapa como não atendido",
+  "efeito": 0.00217,
+  "grade": [
+   {
+    "forca_relativa": 0.01,
+    "efeito": 0.00214
+   },
+   {
+    "forca_relativa": 0.02,
+    "efeito": 0.00213
+   },
+   {
+    "forca_relativa": 0.05,
+    "efeito": 0.00196
+   },
+   {
+    "forca_relativa": 0.1,
+    "efeito": 0.00102
+   },
+   {
+    "forca_relativa": 0.2,
+    "efeito": -0.00135
+   }
+  ],
+  "forca_que_anula": 0.2
+ },
+ {
+  "rotulo": "H1, só água",
+  "efeito": -0.00482,
+  "grade": [
+   {
+    "forca_relativa": 0.01,
+    "efeito": -0.00483
+   },
+   {
+    "forca_relativa": 0.02,
+    "efeito": -0.00484
+   },
+   {
+    "forca_relativa": 0.05,
+    "efeito": -0.00496
+   },
+   {
+    "forca_relativa": 0.1,
+    "efeito": -0.00518
+   },
+   {
+    "forca_relativa": 0.2,
+    "efeito": -0.00625
+   }
+  ],
+  "forca_que_anula": null
+ },
+ {
+  "rotulo": "H1, só acesso",
+  "efeito": 0.00201,
+  "grade": [
+   {
+    "forca_relativa": 0.01,
+    "efeito": 0.00201
+   },
+   {
+    "forca_relativa": 0.02,
+    "efeito": 0.00201
+   },
+   {
+    "forca_relativa": 0.05,
+    "efeito": 0.00171
+   },
+   {
+    "forca_relativa": 0.1,
+    "efeito": 0.00112
+   },
+   {
+    "forca_relativa": 0.2,
+    "efeito": -0.00126
+   }
+  ],
+  "forca_que_anula": 0.2
+ },
+ {
+  "rotulo": "H2, projetos vencidos",
+  "efeito": 0.03475,
+  "grade": [
+   {
+    "forca_relativa": 0.01,
+    "efeito": 0.03445
+   },
+   {
+    "forca_relativa": 0.02,
+    "efeito": 0.03443
+   },
+   {
+    "forca_relativa": 0.05,
+    "efeito": 0.03384
+   },
+   {
+    "forca_relativa": 0.1,
+    "efeito": 0.02644
+   },
+   {
+    "forca_relativa": 0.2,
+    "efeito": 0.00032
+   }
+  ],
+  "forca_que_anula": null
+ }
+]
