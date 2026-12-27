@@ -1,0 +1,171 @@
+{
+ "projetos_puros_validados": 732,
+ "misturas": 14640,
+ "fracao_do_projeto_no_setor_misturado": {
+  "0.1": 0.356,
+  "0.5": 0.697,
+  "0.9": 0.931
+ },
+ "por_k": {
+  "0.72": {
+   "cobertura": 0.9655,
+   "cobertura_por_projeto_p10": 0.9,
+   "largura_mediana": 0.1159,
+   "por_estrato_da_fracao": {
+    "0.0-0.3": {
+     "misturas": 952,
+     "cobertura": 0.9223,
+     "largura_mediana": 0.1479
+    },
+    "0.3-0.5": {
+     "misturas": 2395,
+     "cobertura": 0.9678,
+     "largura_mediana": 0.1447
+    },
+    "0.5-0.7": {
+     "misturas": 4043,
+     "cobertura": 0.9676,
+     "largura_mediana": 0.1219
+    },
+    "0.7-0.9": {
+     "misturas": 5039,
+     "cobertura": 0.9702,
+     "largura_mediana": 0.1357
+    },
+    "0.9-1.0": {
+     "misturas": 2211,
+     "cobertura": 0.967,
+     "largura_mediana": 0.049
+    }
+   }
+  },
+  "1.0": {
+   "cobertura": 0.9783,
+   "cobertura_por_projeto_p10": 1.0,
+   "largura_mediana": 0.1261,
+   "por_estrato_da_fracao": {
+    "0.0-0.3": {
+     "misturas": 952,
+     "cobertura": 0.937,
+     "largura_mediana": 0.1716
+    },
+    "0.3-0.5": {
+     "misturas": 2395,
+     "cobertura": 0.9816,
+     "largura_mediana": 0.157
+    },
+    "0.5-0.7": {
+     "misturas": 4043,
+     "cobertura": 0.9822,
+     "largura_mediana": 0.135
+    },
+    "0.7-0.9": {
+     "misturas": 5039,
+     "cobertura": 0.9821,
+     "largura_mediana": 0.1448
+    },
+    "0.9-1.0": {
+     "misturas": 2211,
+     "cobertura": 0.9765,
+     "largura_mediana": 0.0529
+    }
+   }
+  },
+  "1.48": {
+   "cobertura": 0.9883,
+   "cobertura_por_projeto_p10": 1.0,
+   "largura_mediana": 0.1409,
+   "por_estrato_da_fracao": {
+    "0.0-0.3": {
+     "misturas": 952,
+     "cobertura": 0.9653,
+     "largura_mediana": 0.2202
+    },
+    "0.3-0.5": {
+     "misturas": 2395,
+     "cobertura": 0.9925,
+     "largura_mediana": 0.1886
+    },
+    "0.5-0.7": {
+     "misturas": 4043,
+     "cobertura": 0.9933,
+     "largura_mediana": 0.1562
+    },
+    "0.7-0.9": {
+     "misturas": 5039,
+     "cobertura": 0.9897,
+     "largura_mediana": 0.1638
+    },
+    "0.9-1.0": {
+     "misturas": 2211,
+     "cobertura": 0.981,
+     "largura_mediana": 0.0589
+    }
+   }
+  },
+  "2.58": {
+   "cobertura": 0.9928,
+   "cobertura_por_projeto_p10": 1.0,
+   "largura_mediana": 0.1881,
+   "por_estrato_da_fracao": {
+    "0.0-0.3": {
+     "misturas": 952,
+     "cobertura": 0.9832,
+     "largura_mediana": 0.3681
+    },
+    "0.3-0.5": {
+     "misturas": 2395,
+     "cobertura": 0.9967,
+     "largura_mediana": 0.2427
+    },
+    "0.5-0.7": {
+     "misturas": 4043,
+     "cobertura": 0.997,
+     "largura_mediana": 0.2102
+    },
+    "0.7-0.9": {
+     "misturas": 5039,
+     "cobertura": 0.9931,
+     "largura_mediana": 0.2181
+    },
+    "0.9-1.0": {
+     "misturas": 2211,
+     "cobertura": 0.9846,
+     "largura_mediana": 0.0716
+    }
+   }
+  },
+  "inf": {
+   "cobertura": 0.9989,
+   "cobertura_por_projeto_p10": 1.0,
+   "largura_mediana": 1.0,
+   "por_estrato_da_fracao": {
+    "0.0-0.3": {
+     "misturas": 952,
+     "cobertura": 1.0,
+     "largura_mediana": 1.0
+    },
+    "0.3-0.5": {
+     "misturas": 2395,
+     "cobertura": 0.9996,
+     "largura_mediana": 1.0
+    },
+    "0.5-0.7": {
+     "misturas": 4043,
+     "cobertura": 0.999,
+     "largura_mediana": 1.0
+    },
+    "0.7-0.9": {
+     "misturas": 5039,
+     "cobertura": 0.9998,
+     "largura_mediana": 0.6667
+    },
+    "0.9-1.0": {
+     "misturas": 2211,
+     "cobertura": 0.9955,
+     "largura_mediana": 0.0847
+    }
+   }
+  }
+ }
+}

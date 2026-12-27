@@ -1,0 +1,63 @@
+{
+ "energia_por_margem": {
+  "0.1": {
+   "atendido": 5781,
+   "nao_determinado": 853,
+   "nao_atendido": 500,
+   "projetos": 7134
+  },
+  "0.2038": {
+   "atendido": 5068,
+   "nao_determinado": 1566,
+   "nao_atendido": 500,
+   "projetos": 7134
+  },
+  "0.5697": {
+   "atendido": 0,
+   "nao_determinado": 6634,
+   "nao_atendido": 500,
+   "projetos": 7134
+  }
+ },
+ "validade": {
+  "Southern Pará (Marabá)": {
+   "energia_lo": 0.1882266621514844,
+   "energia": 0.2407250630244196,
+   "energia_hi": 0.28718440757045566,
+   "agua_lo_k1.48": 0.007038050824277555,
+   "agua_hi_k1.48": 0.0829427635697069,
+   "n": 494,
+   "publicado_sem_energia": 0.1493,
+   "publicado_agua": [
+    0.03,
+    0.056
+   ]
+  },
+  "Northern Minas Gerais": {
+   "energia_lo": 0.1199189932012151,
+   "energia": 0.21351077679733832,
+   "energia_hi": 0.25531607117025895,
+   "agua_lo_k1.48": 0.030767043648469716,
+   "agua_hi_k1.48": 0.292299878784913,
+   "n": 65,
+   "publicado_sem_energia": 0.172,
+   "publicado_agua": [
+    0.042,
+    0.206
+   ]
+  },
+  "Western Minas Gerais": {
+   "energia_lo": 0.19976165648741245,
+   "energia": 0.2825860271115746,
+   "energia_hi": 0.30925070758230294,
+   "agua_lo_k1.48": 0.014997529021957248,
+   "agua_hi_k1.48": 0.22517317121433694,
+   "n": 109,
+   "publicado_sem_energia": 0.015,
+   "publicado_agua": [
+    0.048,
+    0.353
+   ]
+  }
+ }
+}

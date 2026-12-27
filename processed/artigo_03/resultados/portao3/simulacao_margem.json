@@ -1,0 +1,357 @@
+{
+ "parametros": {
+  "projetos": 7134,
+  "replicas": 200,
+  "semente": 20261114,
+  "erro": 0.1,
+  "meia_largura_max": 0.15
+ },
+ "uniforme": [
+  {
+   "corte": 0.3,
+   "margem": 0.0,
+   "falso_atendido_media": 39.26,
+   "falso_atendido_max": 60,
+   "fracao_atendido": 0.2253
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.025,
+   "falso_atendido_media": 16.57,
+   "falso_atendido_max": 27,
+   "fracao_atendido": 0.2003
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.05,
+   "falso_atendido_media": 4.96,
+   "falso_atendido_max": 13,
+   "fracao_atendido": 0.1754
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.075,
+   "falso_atendido_media": 0.52,
+   "falso_atendido_max": 3,
+   "fracao_atendido": 0.1504
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.1,
+   "falso_atendido_media": 0.0,
+   "falso_atendido_max": 0,
+   "fracao_atendido": 0.1259
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.125,
+   "falso_atendido_media": 0.0,
+   "falso_atendido_max": 0,
+   "fracao_atendido": 0.1024
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.0,
+   "falso_atendido_media": 39.19,
+   "falso_atendido_max": 53,
+   "fracao_atendido": 0.4251
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.025,
+   "falso_atendido_media": 16.96,
+   "falso_atendido_max": 31,
+   "fracao_atendido": 0.4002
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.05,
+   "falso_atendido_media": 5.11,
+   "falso_atendido_max": 12,
+   "fracao_atendido": 0.3752
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.075,
+   "falso_atendido_media": 0.6,
+   "falso_atendido_max": 3,
+   "fracao_atendido": 0.3503
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.1,
+   "falso_atendido_media": 0.0,
+   "falso_atendido_max": 0,
+   "fracao_atendido": 0.3252
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.125,
+   "falso_atendido_media": 0.0,
+   "falso_atendido_max": 0,
+   "fracao_atendido": 0.2999
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.0,
+   "falso_atendido_media": 40.45,
+   "falso_atendido_max": 58,
+   "fracao_atendido": 0.6248
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.025,
+   "falso_atendido_media": 16.91,
+   "falso_atendido_max": 26,
+   "fracao_atendido": 0.5997
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.05,
+   "falso_atendido_media": 5.25,
+   "falso_atendido_max": 12,
+   "fracao_atendido": 0.5749
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.075,
+   "falso_atendido_media": 0.58,
+   "falso_atendido_max": 4,
+   "fracao_atendido": 0.5501
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.1,
+   "falso_atendido_media": 0.0,
+   "falso_atendido_max": 0,
+   "fracao_atendido": 0.5251
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.125,
+   "falso_atendido_media": 0.0,
+   "falso_atendido_max": 0,
+   "fracao_atendido": 0.5
+  }
+ ],
+ "beta_0.5_2": [
+  {
+   "corte": 0.3,
+   "margem": 0.0,
+   "falso_atendido_media": 34.99,
+   "falso_atendido_max": 53,
+   "fracao_atendido": 0.6457
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.025,
+   "falso_atendido_media": 15.41,
+   "falso_atendido_max": 29,
+   "fracao_atendido": 0.6113
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.05,
+   "falso_atendido_media": 4.69,
+   "falso_atendido_max": 13,
+   "fracao_atendido": 0.5723
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.075,
+   "falso_atendido_media": 0.56,
+   "falso_atendido_max": 4,
+   "fracao_atendido": 0.5262
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.1,
+   "falso_atendido_media": 0.0,
+   "falso_atendido_max": 0,
+   "fracao_atendido": 0.4735
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.125,
+   "falso_atendido_media": 0.0,
+   "falso_atendido_max": 0,
+   "fracao_atendido": 0.415
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.0,
+   "falso_atendido_media": 19.39,
+   "falso_atendido_max": 34,
+   "fracao_atendido": 0.8345
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.025,
+   "falso_atendido_media": 8.65,
+   "falso_atendido_max": 18,
+   "fracao_atendido": 0.8171
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.05,
+   "falso_atendido_media": 2.81,
+   "falso_atendido_max": 10,
+   "fracao_atendido": 0.7981
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.075,
+   "falso_atendido_media": 0.34,
+   "falso_atendido_max": 2,
+   "fracao_atendido": 0.7777
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.1,
+   "falso_atendido_media": 0.0,
+   "falso_atendido_max": 0,
+   "fracao_atendido": 0.7555
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.125,
+   "falso_atendido_media": 0.0,
+   "falso_atendido_max": 0,
+   "fracao_atendido": 0.7316
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.0,
+   "falso_atendido_media": 9.96,
+   "falso_atendido_max": 18,
+   "fracao_atendido": 0.9359
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.025,
+   "falso_atendido_media": 4.29,
+   "falso_atendido_max": 9,
+   "fracao_atendido": 0.9265
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.05,
+   "falso_atendido_media": 1.4,
+   "falso_atendido_max": 5,
+   "fracao_atendido": 0.9163
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.075,
+   "falso_atendido_media": 0.17,
+   "falso_atendido_max": 2,
+   "fracao_atendido": 0.905
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.1,
+   "falso_atendido_media": 0.0,
+   "falso_atendido_max": 0,
+   "fracao_atendido": 0.8929
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.125,
+   "falso_atendido_media": 0.0,
+   "falso_atendido_max": 0,
+   "fracao_atendido": 0.88
+  }
+ ],
+ "adversario": [
+  {
+   "corte": 0.3,
+   "margem": 0.0,
+   "falso_atendido": 10000
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.025,
+   "falso_atendido": 7500
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.05,
+   "falso_atendido": 5000
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.075,
+   "falso_atendido": 2500
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.1,
+   "falso_atendido": 0
+  },
+  {
+   "corte": 0.3,
+   "margem": 0.125,
+   "falso_atendido": 0
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.0,
+   "falso_atendido": 10000
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.025,
+   "falso_atendido": 7500
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.05,
+   "falso_atendido": 5000
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.075,
+   "falso_atendido": 2500
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.1,
+   "falso_atendido": 0
+  },
+  {
+   "corte": 0.5,
+   "margem": 0.125,
+   "falso_atendido": 0
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.0,
+   "falso_atendido": 10000
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.025,
+   "falso_atendido": 7500
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.05,
+   "falso_atendido": 5000
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.075,
+   "falso_atendido": 2500
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.1,
+   "falso_atendido": 0
+  },
+  {
+   "corte": 0.7,
+   "margem": 0.125,
+   "falso_atendido": 0
+  }
+ ]
+}

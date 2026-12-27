@@ -1,0 +1,1380 @@
+{
+ "resumo": {
+  "concentrada": {
+   "replicas": 10,
+   "verdade_sempre_no_intervalo": true,
+   "erros_seguros_total": 0,
+   "indecididos_completo": 0.38160102170364546,
+   "h1_base": 0.007068413864949512,
+   "h1_melhor_juizo": 0.0,
+   "h1_metodologico": 0.004065678905500492,
+   "h2_base": 0.3411780549209348,
+   "h2_valor_verdade": 0.25461641090606574,
+   "h2_met_verdade": 0.3151220781616465,
+   "margem_h2_verdade": 0.16497713676027892,
+   "margem_h2_sorteios": 0.1895877422734416,
+   "vistorias_valor": 281.0,
+   "pior_caso_vistorias": 14.5,
+   "h3": 0.0
+  },
+  "espalhada": {
+   "replicas": 10,
+   "verdade_sempre_no_intervalo": true,
+   "erros_seguros_total": 0,
+   "indecididos_completo": 0.7225071021350036,
+   "h1_base": 0.016305532451888607,
+   "h1_melhor_juizo": 0.0,
+   "h1_metodologico": 0.016305532451888607,
+   "h2_base": 0.7026938404027909,
+   "h2_valor_verdade": 0.6357252772806276,
+   "h2_met_verdade": 0.6970176319171004,
+   "margem_h2_verdade": 0.06992804206887993,
+   "margem_h2_sorteios": 0.07452502473385071,
+   "vistorias_valor": 325.5,
+   "pior_caso_vistorias": 3.0,
+   "h3": 0.0
+  }
+ },
+ "replicas": [
+  {
+   "cenario": "concentrada",
+   "semente": 1000,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3853,
+     0.3098,
+     0.3048
+    ],
+    "ahp_gaussiano": [
+     0.302,
+     0.3501,
+     0.3479
+    ]
+   },
+   "indecididos_completo": 0.3973934971785279,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 2225,
+    "qualquer_uma": 373,
+    "conjunta": 57
+   },
+   "h1_base": 0.007793901348011343,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    1,
+    0
+   ],
+   "h1_metodologico": 0.0067029525797793026,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.3406458995048235,
+   "h2_verdade": {
+    "margem_h2": 0.16082383873794917,
+    "h2_valor": 0.26849781752368784,
+    "h2_metodologica": 0.32072034679948347,
+    "vistorias_valor": 288,
+    "vistorias_metodologica": 54,
+    "formularios_valor": 4392.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.19658194566170026,
+    "h2_valor": 0.25975548434668927,
+    "h2_metodologica": 0.3288833093402174,
+    "vistorias_valor": 290.2
+   },
+   "h2_pior_caso": {
+    "vistorias": 5,
+    "formularios": 109.0,
+    "parou_sem_ganho": true,
+    "h2": 0.3406458995048235
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "concentrada",
+   "semente": 1001,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3843,
+     0.3061,
+     0.3096
+    ],
+    "ahp_gaussiano": [
+     0.302,
+     0.3487,
+     0.3493
+    ]
+   },
+   "indecididos_completo": 0.38585607940446653,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 2288,
+    "qualquer_uma": 298,
+    "conjunta": 45
+   },
+   "h1_base": 0.0020876826722338203,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.0,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.34171021033704607,
+   "h2_verdade": {
+    "margem_h2": 0.14873553364766395,
+    "h2_valor": 0.2573187414500684,
+    "h2_metodologica": 0.3086413756253947,
+    "vistorias_valor": 297,
+    "vistorias_metodologica": 38,
+    "formularios_valor": 4392.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.17488212601800257,
+    "h2_valor": 0.25748629652505634,
+    "h2_metodologica": 0.3114026402023682,
+    "vistorias_valor": 291.6
+   },
+   "h2_pior_caso": {
+    "vistorias": 15,
+    "formularios": 633.0,
+    "parou_sem_ganho": true,
+    "h2": 0.3301840967600913
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "concentrada",
+   "semente": 1002,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3847,
+     0.3086,
+     0.3067
+    ],
+    "ahp_gaussiano": [
+     0.3019,
+     0.3497,
+     0.3484
+    ]
+   },
+   "indecididos_completo": 0.3776978417266187,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 2252,
+    "qualquer_uma": 354,
+    "conjunta": 72
+   },
+   "h1_base": 0.009349322028977092,
+   "h1_melhor_juizo": 0.0024875621890547263,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.002932551319648094,
+   "h1_um_por_vez": [
+    0.0024875621890547263,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.30952380952380953,
+   "h2_verdade": {
+    "margem_h2": 0.1721170395869191,
+    "h2_valor": 0.24415089776917961,
+    "h2_metodologica": 0.30952380952380953,
+    "vistorias_valor": 282,
+    "vistorias_metodologica": 47,
+    "formularios_valor": 4389.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.18734939759036146,
+    "h2_valor": 0.23962020081273358,
+    "h2_metodologica": 0.3084485407066052,
+    "vistorias_valor": 284.2
+   },
+   "h2_pior_caso": {
+    "vistorias": 8,
+    "formularios": 155.0,
+    "parou_sem_ganho": true,
+    "h2": 0.30832476875642345
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "concentrada",
+   "semente": 1003,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3872,
+     0.3078,
+     0.3049
+    ],
+    "ahp_gaussiano": [
+     0.3029,
+     0.3508,
+     0.3463
+    ]
+   },
+   "indecididos_completo": 0.3492963458043586,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 2204,
+    "qualquer_uma": 341,
+    "conjunta": 64
+   },
+   "h1_base": 0.008826528135165315,
+   "h1_melhor_juizo": 0.004116080238156741,
+   "h1_corte": [
+    2,
+    0
+   ],
+   "h1_metodologico": 0.007158287635336376,
+   "h1_um_por_vez": [
+    0.004116080238156741,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.29636114665409563,
+   "h2_verdade": {
+    "margem_h2": 0.2292768959435626,
+    "h2_valor": 0.22664618086040386,
+    "h2_metodologica": 0.2900980986373942,
+    "vistorias_valor": 270,
+    "vistorias_metodologica": 18,
+    "formularios_valor": 4393.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.24118165784832452,
+    "h2_valor": 0.23776487072364735,
+    "h2_metodologica": 0.292185781309628,
+    "vistorias_valor": 279.6
+   },
+   "h2_pior_caso": {
+    "vistorias": 41,
+    "formularios": 2487.0,
+    "parou_sem_ganho": true,
+    "h2": 0.29636114665409563
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "concentrada",
+   "semente": 1004,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.385,
+     0.3043,
+     0.3107
+    ],
+    "ahp_gaussiano": [
+     0.301,
+     0.3492,
+     0.3497
+    ]
+   },
+   "indecididos_completo": 0.38883948421520675,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 2357,
+    "qualquer_uma": 372,
+    "conjunta": 55
+   },
+   "h1_base": 0.00590874179583857,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.0,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.3455416296211318,
+   "h2_verdade": {
+    "margem_h2": 0.15713101160862356,
+    "h2_valor": 0.2577269562649001,
+    "h2_metodologica": 0.32440374993928206,
+    "vistorias_valor": 287,
+    "vistorias_metodologica": 42,
+    "formularios_valor": 4390.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.1851575456053068,
+    "h2_valor": 0.25445802773055337,
+    "h2_metodologica": 0.3264190454247643,
+    "vistorias_valor": 287.8
+   },
+   "h2_pior_caso": {
+    "vistorias": 15,
+    "formularios": 392.0,
+    "parou_sem_ganho": true,
+    "h2": 0.3407290973943534
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "concentrada",
+   "semente": 1005,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3868,
+     0.3057,
+     0.3076
+    ],
+    "ahp_gaussiano": [
+     0.3054,
+     0.3468,
+     0.3478
+    ]
+   },
+   "indecididos_completo": 0.37350682593856654,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 2231,
+    "qualquer_uma": 349,
+    "conjunta": 69
+   },
+   "h1_base": 0.01042813677195016,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    1,
+    0
+   ],
+   "h1_metodologico": 0.006871758604431871,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.3383084577114428,
+   "h2_verdade": {
+    "margem_h2": 0.1691304347826087,
+    "h2_valor": 0.25833436226694656,
+    "h2_metodologica": 0.32863837807549284,
+    "vistorias_valor": 288,
+    "vistorias_metodologica": 35,
+    "formularios_valor": 4389.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.19182608695652173,
+    "h2_valor": 0.24609291977127326,
+    "h2_metodologica": 0.33229770317514007,
+    "vistorias_valor": 285.8
+   },
+   "h2_pior_caso": {
+    "vistorias": 13,
+    "formularios": 628.0,
+    "parou_sem_ganho": true,
+    "h2": 0.32366325369738336
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "concentrada",
+   "semente": 1006,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.387,
+     0.3034,
+     0.3096
+    ],
+    "ahp_gaussiano": [
+     0.3004,
+     0.3508,
+     0.3488
+    ]
+   },
+   "indecididos_completo": 0.38550420168067223,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 2321,
+    "qualquer_uma": 326,
+    "conjunta": 64
+   },
+   "h1_base": 0.004120879120879121,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.0,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.3495460503956887,
+   "h2_verdade": {
+    "margem_h2": 0.1580712788259958,
+    "h2_valor": 0.3000992063492064,
+    "h2_metodologica": 0.34599235298257136,
+    "vistorias_valor": 280,
+    "vistorias_metodologica": 50,
+    "formularios_valor": 4390.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.18280922431865826,
+    "h2_valor": 0.2795902908658428,
+    "h2_metodologica": 0.34555336683153925,
+    "vistorias_valor": 285.8
+   },
+   "h2_pior_caso": {
+    "vistorias": 23,
+    "formularios": 1340.0,
+    "parou_sem_ganho": true,
+    "h2": 0.348393601290496
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "concentrada",
+   "semente": 1007,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.384,
+     0.3059,
+     0.3101
+    ],
+    "ahp_gaussiano": [
+     0.3043,
+     0.3485,
+     0.3472
+    ]
+   },
+   "indecididos_completo": 0.3942446043165468,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 2172,
+    "qualquer_uma": 356,
+    "conjunta": 49
+   },
+   "h1_base": 0.0036214250035221636,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    1,
+    0
+   ],
+   "h1_metodologico": 0.0036214250035221636,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.3490455798841443,
+   "h2_verdade": {
+    "margem_h2": 0.1490319675821702,
+    "h2_valor": 0.21839450871708938,
+    "h2_metodologica": 0.26773875017632953,
+    "vistorias_valor": 268,
+    "vistorias_metodologica": 39,
+    "formularios_valor": 4387.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.17019360648356596,
+    "h2_valor": 0.22576358275850458,
+    "h2_metodologica": 0.28619675688021007,
+    "vistorias_valor": 274.2
+   },
+   "h2_pior_caso": {
+    "vistorias": 14,
+    "formularios": 1744.0,
+    "parou_sem_ganho": true,
+    "h2": 0.3490455798841443
+   },
+   "h3": 0.0006963788300835655
+  },
+  {
+   "cenario": "concentrada",
+   "semente": 1008,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3874,
+     0.3053,
+     0.3073
+    ],
+    "ahp_gaussiano": [
+     0.3038,
+     0.3494,
+     0.3468
+    ]
+   },
+   "indecididos_completo": 0.37445860468014835,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 2211,
+    "qualquer_uma": 304,
+    "conjunta": 72
+   },
+   "h1_base": 0.009006513337477366,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    2,
+    0
+   ],
+   "h1_metodologico": 0.007431478130379133,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.3501008209707619,
+   "h2_verdade": {
+    "margem_h2": 0.19448094612352168,
+    "h2_valor": 0.251414135866879,
+    "h2_metodologica": 0.34156704594555665,
+    "vistorias_valor": 280,
+    "vistorias_metodologica": 21,
+    "formularios_valor": 4390.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.23039859833552345,
+    "h2_valor": 0.23092308218960617,
+    "h2_metodologica": 0.34156704594555665,
+    "vistorias_valor": 281.4
+   },
+   "h2_pior_caso": {
+    "vistorias": 9,
+    "formularios": 211.0,
+    "parou_sem_ganho": true,
+    "h2": 0.3501008209707619
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "concentrada",
+   "semente": 1009,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3887,
+     0.3035,
+     0.3078
+    ],
+    "ahp_gaussiano": [
+     0.3024,
+     0.3481,
+     0.3495
+    ]
+   },
+   "indecididos_completo": 0.35085132890365445,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 2177,
+    "qualquer_uma": 349,
+    "conjunta": 57
+   },
+   "h1_base": 0.006342926381887682,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    1,
+    0
+   ],
+   "h1_metodologico": 0.004509932807478819,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.30527408637873754,
+   "h2_verdade": {
+    "margem_h2": 0.17457475380483437,
+    "h2_valor": 0.2519140803620631,
+    "h2_metodologica": 0.3037859911406423,
+    "vistorias_valor": 279,
+    "vistorias_metodologica": 37,
+    "formularios_valor": 4393.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.21154879140555058,
+    "h2_valor": 0.24268357917253391,
+    "h2_metodologica": 0.3037859911406423,
+    "vistorias_valor": 274.6
+   },
+   "h2_pior_caso": {
+    "vistorias": 30,
+    "formularios": 711.0,
+    "parou_sem_ganho": true,
+    "h2": 0.30527408637873754
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "espalhada",
+   "semente": 2000,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3049,
+     0.3487,
+     0.3464
+    ],
+    "ahp_gaussiano": [
+     0.3073,
+     0.346,
+     0.3466
+    ]
+   },
+   "indecididos_completo": 0.744158670931059,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 4711,
+    "qualquer_uma": 197,
+    "conjunta": 155
+   },
+   "h1_base": 0.020208233003203582,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.020208233003203582,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.7049324721080445,
+   "h2_verdade": {
+    "margem_h2": 0.06267981915330867,
+    "h2_valor": 0.6284188034188034,
+    "h2_metodologica": 0.6969001148105626,
+    "vistorias_valor": 312,
+    "vistorias_metodologica": 59,
+    "formularios_valor": 4392.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.0676531031648171,
+    "h2_valor": 0.6301198992462977,
+    "h2_metodologica": 0.6956563337160352,
+    "vistorias_valor": 316.4
+   },
+   "h2_pior_caso": {
+    "vistorias": 1,
+    "formularios": 9.0,
+    "parou_sem_ganho": true,
+    "h2": 0.7049324721080445
+   },
+   "h3": 0.0006963788300835655
+  },
+  {
+   "cenario": "espalhada",
+   "semente": 2001,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3162,
+     0.3427,
+     0.3411
+    ],
+    "ahp_gaussiano": [
+     0.3183,
+     0.3413,
+     0.3404
+    ]
+   },
+   "indecididos_completo": 0.7207789600481831,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 4849,
+    "qualquer_uma": 109,
+    "conjunta": 93
+   },
+   "h1_base": 0.01162843004948268,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.01162843004948268,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.7068359767115038,
+   "h2_verdade": {
+    "margem_h2": 0.0679886685552408,
+    "h2_valor": 0.63614634264414,
+    "h2_metodologica": 0.7025359204224487,
+    "vistorias_valor": 320,
+    "vistorias_metodologica": 40,
+    "formularios_valor": 4386.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.07126669364629704,
+    "h2_valor": 0.6328693528693529,
+    "h2_metodologica": 0.7027850388589674,
+    "vistorias_valor": 325.8
+   },
+   "h2_pior_caso": {
+    "vistorias": 2,
+    "formularios": 20.0,
+    "parou_sem_ganho": true,
+    "h2": 0.7067112857669164
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "espalhada",
+   "semente": 2002,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.309,
+     0.3443,
+     0.3467
+    ],
+    "ahp_gaussiano": [
+     0.3109,
+     0.3419,
+     0.3472
+    ]
+   },
+   "indecididos_completo": 0.7303921568627452,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 4791,
+    "qualquer_uma": 154,
+    "conjunta": 157
+   },
+   "h1_base": 0.022287351434529958,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.022287351434529958,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.7004551820728291,
+   "h2_verdade": {
+    "margem_h2": 0.07619240097008892,
+    "h2_valor": 0.6335867620751341,
+    "h2_metodologica": 0.7004551820728291,
+    "vistorias_valor": 322,
+    "vistorias_metodologica": 40,
+    "formularios_valor": 4393.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.0782538399353274,
+    "h2_valor": 0.6263525580445511,
+    "h2_metodologica": 0.7004551820728291,
+    "vistorias_valor": 324.0
+   },
+   "h2_pior_caso": {
+    "vistorias": 4,
+    "formularios": 77.0,
+    "parou_sem_ganho": true,
+    "h2": 0.698967086834734
+   },
+   "h3": 0.001392757660167131
+  },
+  {
+   "cenario": "espalhada",
+   "semente": 2003,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3113,
+     0.3431,
+     0.3457
+    ],
+    "ahp_gaussiano": [
+     0.3162,
+     0.3415,
+     0.3424
+    ]
+   },
+   "indecididos_completo": 0.7277257056668821,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 4805,
+    "qualquer_uma": 127,
+    "conjunta": 111
+   },
+   "h1_base": 0.014525622903436782,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.014525622903436782,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.7023001508295625,
+   "h2_verdade": {
+    "margem_h2": 0.06997558991049634,
+    "h2_valor": 0.644284128745838,
+    "h2_metodologica": 0.6954656862745098,
+    "vistorias_valor": 328,
+    "vistorias_metodologica": 55,
+    "formularios_valor": 4393.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.07489829129373474,
+    "h2_valor": 0.6430223698003702,
+    "h2_metodologica": 0.6936166774402068,
+    "vistorias_valor": 331.6
+   },
+   "h2_pior_caso": {
+    "vistorias": 7,
+    "formularios": 85.0,
+    "parou_sem_ganho": true,
+    "h2": 0.6996673669467788
+   },
+   "h3": 0.0020891364902506965
+  },
+  {
+   "cenario": "espalhada",
+   "semente": 2004,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.309,
+     0.3439,
+     0.3471
+    ],
+    "ahp_gaussiano": [
+     0.3127,
+     0.3403,
+     0.347
+    ]
+   },
+   "indecididos_completo": 0.7215858041329739,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 4774,
+    "qualquer_uma": 143,
+    "conjunta": 126
+   },
+   "h1_base": 0.017064846416382253,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.017064846416382253,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.6877491694352159,
+   "h2_verdade": {
+    "margem_h2": 0.07591836734693877,
+    "h2_valor": 0.6221711945996791,
+    "h2_metodologica": 0.6845375466003906,
+    "vistorias_valor": 328,
+    "vistorias_metodologica": 35,
+    "formularios_valor": 4393.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.07742857142857143,
+    "h2_valor": 0.6198538730492473,
+    "h2_metodologica": 0.6844171358406668,
+    "vistorias_valor": 329.0
+   },
+   "h2_pior_caso": {
+    "vistorias": 3,
+    "formularios": 31.0,
+    "parou_sem_ganho": true,
+    "h2": 0.6877491694352159
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "espalhada",
+   "semente": 2005,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3106,
+     0.3463,
+     0.3431
+    ],
+    "ahp_gaussiano": [
+     0.3109,
+     0.341,
+     0.3481
+    ]
+   },
+   "indecididos_completo": 0.7193543799772468,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 4779,
+    "qualquer_uma": 162,
+    "conjunta": 147
+   },
+   "h1_base": 0.019719938335046247,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.019719938335046247,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.7034622302158273,
+   "h2_verdade": {
+    "margem_h2": 0.07693869265123833,
+    "h2_valor": 0.6353042119171151,
+    "h2_metodologica": 0.6998651079136691,
+    "vistorias_valor": 329,
+    "vistorias_metodologica": 42,
+    "formularios_valor": 4391.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.07787251319529029,
+    "h2_valor": 0.6371633705191722,
+    "h2_metodologica": 0.6998651079136691,
+    "vistorias_valor": 327.6
+   },
+   "h2_pior_caso": {
+    "vistorias": 4,
+    "formularios": 135.0,
+    "parou_sem_ganho": true,
+    "h2": 0.7034622302158273
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "espalhada",
+   "semente": 2006,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.31,
+     0.3394,
+     0.3506
+    ],
+    "ahp_gaussiano": [
+     0.3113,
+     0.3406,
+     0.3481
+    ]
+   },
+   "indecididos_completo": 0.7295018946674721,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 4747,
+    "qualquer_uma": 145,
+    "conjunta": 125
+   },
+   "h1_base": 0.015546218487394958,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.015546218487394958,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.7030875299760192,
+   "h2_verdade": {
+    "margem_h2": 0.06773399014778325,
+    "h2_valor": 0.6373124029670519,
+    "h2_metodologica": 0.6971351490236382,
+    "vistorias_valor": 327,
+    "vistorias_metodologica": 54,
+    "formularios_valor": 4390.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.08485221674876847,
+    "h2_valor": 0.6151925145243504,
+    "h2_metodologica": 0.6971351490236382,
+    "vistorias_valor": 331.2
+   },
+   "h2_pior_caso": {
+    "vistorias": 2,
+    "formularios": 18.0,
+    "parou_sem_ganho": true,
+    "h2": 0.7030875299760192
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "espalhada",
+   "semente": 2007,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3092,
+     0.3456,
+     0.3452
+    ],
+    "ahp_gaussiano": [
+     0.31,
+     0.348,
+     0.342
+    ]
+   },
+   "indecididos_completo": 0.7234284001370332,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 4746,
+    "qualquer_uma": 155,
+    "conjunta": 117
+   },
+   "h1_base": 0.01552757793764988,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.01552757793764988,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.6947019265721556,
+   "h2_verdade": {
+    "margem_h2": 0.07464528069093153,
+    "h2_valor": 0.6508675412611088,
+    "h2_metodologica": 0.686484593837535,
+    "vistorias_valor": 330,
+    "vistorias_metodologica": 46,
+    "formularios_valor": 4393.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.07415175817396669,
+    "h2_valor": 0.6414234518807866,
+    "h2_metodologica": 0.6861022400739509,
+    "vistorias_valor": 329.6
+   },
+   "h2_pior_caso": {
+    "vistorias": 1,
+    "formularios": 80.0,
+    "parou_sem_ganho": true,
+    "h2": 0.6947019265721556
+   },
+   "h3": 0.0
+  },
+  {
+   "cenario": "espalhada",
+   "semente": 2008,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3105,
+     0.3449,
+     0.3445
+    ],
+    "ahp_gaussiano": [
+     0.313,
+     0.3421,
+     0.3449
+    ]
+   },
+   "indecididos_completo": 0.7198374911761614,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 4799,
+    "qualquer_uma": 139,
+    "conjunta": 138
+   },
+   "h1_base": 0.019736842105263157,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.019736842105263157,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.7118843386828999,
+   "h2_verdade": {
+    "margem_h2": 0.06988049422726351,
+    "h2_valor": 0.641894395926654,
+    "h2_metodologica": 0.7118843386828999,
+    "vistorias_valor": 324,
+    "vistorias_metodologica": 44,
+    "formularios_valor": 4386.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.07299979744784282,
+    "h2_valor": 0.6273106471157868,
+    "h2_metodologica": 0.7118843386828999,
+    "vistorias_valor": 329.4
+   },
+   "h2_pior_caso": {
+    "vistorias": 9,
+    "formularios": 339.0,
+    "parou_sem_ganho": true,
+    "h2": 0.7118843386828999
+   },
+   "h3": 0.0006963788300835655
+  },
+  {
+   "cenario": "espalhada",
+   "semente": 2009,
+   "n": 7113,
+   "verdade_no_intervalo": true,
+   "erros_seguros": 0,
+   "pesos": {
+    "iguais": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "critic": [
+     0.3094,
+     0.3454,
+     0.3452
+    ],
+    "ahp_gaussiano": [
+     0.3117,
+     0.3461,
+     0.3422
+    ]
+   },
+   "indecididos_completo": 0.6866077470916181,
+   "categorias": {
+    "normativa": 0,
+    "informacional": 4720,
+    "qualquer_uma": 145,
+    "conjunta": 123
+   },
+   "h1_base": 0.01476957591998255,
+   "h1_melhor_juizo": 0.0,
+   "h1_corte": [
+    0,
+    1
+   ],
+   "h1_metodologico": 0.01476957591998255,
+   "h1_um_por_vez": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "h2_base": 0.6673675442873395,
+   "h2_verdade": {
+    "margem_h2": 0.06793309931860417,
+    "h2_valor": 0.623516983585243,
+    "h2_metodologica": 0.6629032585730538,
+    "vistorias_valor": 306,
+    "vistorias_metodologica": 53,
+    "formularios_valor": 4390.0,
+    "parou_sem_ganho": false,
+    "erros_seguros": 0
+   },
+   "h2_sorteios_media": {
+    "margem_h2": 0.06954367127813339,
+    "h2_valor": 0.6209110765651831,
+    "h2_metodologica": 0.6643913538111491,
+    "vistorias_valor": 314.4
+   },
+   "h2_pior_caso": {
+    "vistorias": 3,
+    "formularios": 52.0,
+    "parou_sem_ganho": true,
+    "h2": 0.6673675442873395
+   },
+   "h3": 0.0
+  }
+ ]
+}

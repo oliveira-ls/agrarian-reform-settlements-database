@@ -1,0 +1,223 @@
+{
+ "triagem": {
+  "distribuidoras_avaliadas": 39,
+  "marcadas": [
+   7019
+  ],
+  "projetos_em_municipio_de_marcada": 93
+ },
+ "C1": {
+  "fatorial_combinacoes": 1152,
+  "fatorial_fracao_mantem": 0.9505,
+  "uma_de_cada_vez": {
+   "universo": {
+    "sem_urbanos": true,
+    "todos": true
+   },
+   "tamanho": {
+    "10": true,
+    "30": true
+   },
+   "idade": {
+    "0": true,
+    "1": true,
+    "2": true
+   },
+   "data_classe": {
+    "2022-08-01": true,
+    "2026-11-03": true
+   },
+   "corte": {
+    "0.3": true,
+    "0.5": true,
+    "0.7": true,
+    "existencia": true
+   },
+   "poco": {
+    "adequado": true,
+    "carencia": true
+   },
+   "pureza": {
+    "k0.72": true,
+    "k1.0": true,
+    "k1.48": true,
+    "k2.58": true,
+    "kinf": true,
+    "proporcional": true
+   }
+  }
+ },
+ "C2_energia": {
+  "fatorial_combinacoes": 1152,
+  "fatorial_fracao_mantem": 0.6667,
+  "uma_de_cada_vez": {
+   "universo": {
+    "sem_urbanos": true,
+    "todos": true
+   },
+   "tamanho": {
+    "10": true,
+    "30": true
+   },
+   "idade": {
+    "0": true,
+    "1": true,
+    "2": true
+   },
+   "data_classe": {
+    "2022-08-01": true,
+    "2026-11-03": true
+   },
+   "corte": {
+    "0.3": true,
+    "0.5": true,
+    "0.7": true,
+    "existencia": true
+   },
+   "bdgd": {
+    "todas": true,
+    "v2025": true
+   },
+   "margem": {
+    "0.1": true,
+    "0.204": false,
+    "0.57": false
+   },
+   "triagem": {
+    "False": true,
+    "True": true
+   }
+  }
+ },
+ "C2_acesso": {
+  "fatorial_combinacoes": 576,
+  "fatorial_fracao_mantem": 0.9965,
+  "uma_de_cada_vez": {
+   "universo": {
+    "sem_urbanos": true,
+    "todos": true
+   },
+   "tamanho": {
+    "10": true,
+    "30": true
+   },
+   "idade": {
+    "0": true,
+    "1": true,
+    "2": true
+   },
+   "data_classe": {
+    "2022-08-01": true,
+    "2026-11-03": true
+   },
+   "corte": {
+    "0.3": true,
+    "0.5": true,
+    "0.7": true,
+    "existencia": true
+   },
+   "snv": {
+    "implantada": true,
+    "pavimentada": true
+   },
+   "osm": {
+    "nao_permanente": true,
+    "permanente": true
+   },
+   "lacuna": {
+    "como_esta": true,
+    "nao_determinado": true
+   }
+  },
+  "nota": "SNV com a implantada junto com OpenStreetMap nao permanente nao foi calculado na medida; o fatorial cobre 3 das 4 celulas"
+ },
+ "C3": {
+  "fatorial_combinacoes": 36,
+  "fatorial_fracao_mantem": 0.7778,
+  "uma_de_cada_vez": {
+   "idade": {
+    "0": true,
+    "1": true,
+    "2": true
+   },
+   "data_classe": {
+    "2022-08-01": true,
+    "2026-11-03": true
+   },
+   "pureza": {
+    "proporcional": false,
+    "vacancia": true
+   },
+   "corte": {
+    "0.3": true,
+    "0.5": true,
+    "0.7": true
+   }
+  }
+ },
+ "C4": {
+  "por_limiar": [
+   {
+    "limiar": 0.8,
+    "projetos": 835,
+    "correlacoes": [
+     0.2427,
+     0.153,
+     0.1074
+    ],
+    "ic_inf": [
+     0.1375,
+     0.0626,
+     0.0085
+    ],
+    "ic_sup": [
+     0.3341,
+     0.2433,
+     0.1988
+    ],
+    "mantem": true
+   },
+   {
+    "limiar": 0.9,
+    "projetos": 506,
+    "correlacoes": [
+     0.2242,
+     0.1572,
+     0.0453
+    ],
+    "ic_inf": [
+     0.0863,
+     0.0358,
+     -0.0818
+    ],
+    "ic_sup": [
+     0.3355,
+     0.2679,
+     0.1673
+    ],
+    "mantem": true
+   },
+   {
+    "limiar": 0.95,
+    "projetos": 347,
+    "correlacoes": [
+     0.2276,
+     0.1456,
+     0.0438
+    ],
+    "ic_inf": [
+     0.0598,
+     0.0076,
+     -0.1042
+    ],
+    "ic_sup": [
+     0.3651,
+     0.2809,
+     0.183
+    ],
+    "mantem": true
+   }
+  ],
+  "fracao_mantem": 1.0
+ }
+}

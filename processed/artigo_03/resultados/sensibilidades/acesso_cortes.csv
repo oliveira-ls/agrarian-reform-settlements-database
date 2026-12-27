@@ -1,0 +1,7 @@
+corte_km,lacuna,decidido_antes_do_prazo,nao_atendidos_antes_do_prazo,atendidos_antes_do_prazo,decidido_vencido_ate_2017,nao_atendidos_vencido_ate_2017,atendidos_vencido_ate_2017,decidido_vencido_depois_2017,nao_atendidos_vencido_depois_2017,atendidos_vencido_depois_2017,mantem_C2
+2,como_esta,0.706,219,98,0.7153,1811,1071,0.7556,1387,620,True
+2,nao_determinado,0.3007,37,98,0.3894,498,1071,0.3242,241,620,False
+5,como_esta,0.8508,122,260,0.8488,955,2465,0.8505,827,1432,True
+5,nao_determinado,0.6214,19,260,0.6885,309,2465,0.6066,179,1432,True
+10,como_esta,0.971,73,363,0.9476,325,3493,0.9386,411,2082,True
+10,nao_determinado,0.8419,15,363,0.901,137,3493,0.8317,127,2082,True

@@ -1,0 +1,67 @@
+{
+ "projetos": 7134,
+ "semente": 20261118,
+ "replicas_h4": 1000,
+ "h4": {
+  "projetos_puros_exploratoria": 253,
+  "projetos_puros_universo": 759,
+  "0.0": {
+   "rejeicoes": 133,
+   "replicas": 1000,
+   "taxa": 0.133,
+   "wilson95": [
+    0.1134,
+    0.1555
+   ]
+  },
+  "0.2": {
+   "rejeicoes": 230,
+   "replicas": 1000,
+   "taxa": 0.23,
+   "wilson95": [
+    0.205,
+    0.2571
+   ]
+  },
+  "0.4": {
+   "rejeicoes": 918,
+   "replicas": 1000,
+   "taxa": 0.918,
+   "wilson95": [
+    0.8994,
+    0.9334
+   ]
+  },
+  "bonferroni": {
+   "0.0": {
+    "rejeicoes": 55,
+    "replicas": 1000,
+    "taxa": 0.055,
+    "wilson95": [
+     0.0425,
+     0.0709
+    ]
+   },
+   "0.2": {
+    "rejeicoes": 92,
+    "replicas": 1000,
+    "taxa": 0.092,
+    "wilson95": [
+     0.0756,
+     0.1115
+    ]
+   },
+   "0.4": {
+    "rejeicoes": 787,
+    "replicas": 1000,
+    "taxa": 0.787,
+    "wilson95": [
+     0.7606,
+     0.8113
+    ]
+   }
+  },
+  "parciais_max_diferenca": 3.0878077872387166e-15,
+  "segundos": 873.0
+ }
+}

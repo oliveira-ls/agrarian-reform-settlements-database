@@ -1,0 +1,80 @@
+{
+ "replicas": 1000,
+ "bootstrap": 300,
+ "por_beta": [
+  {
+   "beta": 0.0,
+   "ganho_medio": -0.00049,
+   "poder": 0.007,
+   "poder_wilson95": [
+    0.003,
+    0.014
+   ]
+  },
+  {
+   "beta": 0.25,
+   "ganho_medio": -0.00031,
+   "poder": 0.028,
+   "poder_wilson95": [
+    0.019,
+    0.04
+   ]
+  },
+  {
+   "beta": 0.5,
+   "ganho_medio": 6e-05,
+   "poder": 0.118,
+   "poder_wilson95": [
+    0.099,
+    0.139
+   ]
+  },
+  {
+   "beta": 0.75,
+   "ganho_medio": 0.0007,
+   "poder": 0.244,
+   "poder_wilson95": [
+    0.218,
+    0.272
+   ]
+  },
+  {
+   "beta": 1.0,
+   "ganho_medio": 0.00163,
+   "poder": 0.481,
+   "poder_wilson95": [
+    0.45,
+    0.512
+   ]
+  },
+  {
+   "beta": 1.5,
+   "ganho_medio": 0.00411,
+   "poder": 0.808,
+   "poder_wilson95": [
+    0.782,
+    0.831
+   ]
+  },
+  {
+   "beta": 1.75,
+   "ganho_medio": 0.00573,
+   "poder": 0.907,
+   "poder_wilson95": [
+    0.887,
+    0.923
+   ]
+  },
+  {
+   "beta": 2.0,
+   "ganho_medio": 0.00748,
+   "poder": 0.963,
+   "poder_wilson95": [
+    0.949,
+    0.973
+   ]
+  }
+ ],
+ "menor_ganho_com_poder_0_8": 0.00411,
+ "menor_ganho_com_poder_0_8_no_limite_inferior": 0.00573
+}

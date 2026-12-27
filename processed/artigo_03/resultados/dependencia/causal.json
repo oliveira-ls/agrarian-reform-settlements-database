@@ -1,0 +1,185 @@
+{
+ "projetos_puros": 759,
+ "analise": "exploratoria, nao registrada",
+ "energia_para_agua": {
+  "efeito": 0.2854998027605084,
+  "ic95": [
+   0.19005161635742324,
+   0.3809479891635938
+  ],
+  "conjunto_backdoor": [
+   "acesso",
+   "d_cidade_km",
+   "idade",
+   "log_dom",
+   "sr0",
+   "sr1",
+   "sr10",
+   "sr11",
+   "sr12",
+   "sr13",
+   "sr14",
+   "sr15",
+   "sr16",
+   "sr17",
+   "sr18",
+   "sr19",
+   "sr2",
+   "sr20",
+   "sr21",
+   "sr22",
+   "sr23",
+   "sr24",
+   "sr25",
+   "sr26",
+   "sr27",
+   "sr28",
+   "sr3",
+   "sr4",
+   "sr5",
+   "sr6",
+   "sr7",
+   "sr8",
+   "sr9"
+  ],
+  "refutacao": {
+   "placebo": {
+    "efeito": -0.0013770615916013384,
+    "p": 0.98,
+    "aprovado": true
+   },
+   "causa_comum_aleatoria": {
+    "efeito": 0.2855914612208727,
+    "variacao_relativa": 0.00032104561711793694,
+    "aprovado": true
+   },
+   "subconjunto": {
+    "efeito": 0.28189733513554605,
+    "aprovado": true
+   },
+   "causa_comum_nao_observada": {
+    "efeito": 0.21060086223120517
+   }
+  }
+ },
+ "acesso_para_energia": {
+  "efeito": 0.021608152261367586,
+  "ic95": [
+   -0.011782633768165972,
+   0.05499893829090109
+  ],
+  "conjunto_backdoor": [
+   "d_cidade_km",
+   "idade",
+   "log_dom",
+   "sr0",
+   "sr1",
+   "sr10",
+   "sr11",
+   "sr12",
+   "sr13",
+   "sr14",
+   "sr15",
+   "sr16",
+   "sr17",
+   "sr18",
+   "sr19",
+   "sr2",
+   "sr20",
+   "sr21",
+   "sr22",
+   "sr23",
+   "sr24",
+   "sr25",
+   "sr26",
+   "sr27",
+   "sr28",
+   "sr3",
+   "sr4",
+   "sr5",
+   "sr6",
+   "sr7",
+   "sr8",
+   "sr9"
+  ],
+  "refutacao": {
+   "placebo": {
+    "efeito": -0.002489234891443811,
+    "p": 0.96,
+    "aprovado": false
+   },
+   "causa_comum_aleatoria": {
+    "efeito": 0.02163561082513526,
+    "variacao_relativa": 0.0012707501981446428,
+    "aprovado": true
+   },
+   "subconjunto": {
+    "efeito": 0.02179257518731804,
+    "aprovado": true
+   },
+   "causa_comum_nao_observada": {
+    "efeito": 0.0031367370182504573
+   }
+  }
+ },
+ "acesso_para_agua_total": {
+  "efeito": 0.08474856137890738,
+  "ic95": [
+   0.04003976287193955,
+   0.12945735988587534
+  ],
+  "conjunto_backdoor": [
+   "d_cidade_km",
+   "idade",
+   "log_dom",
+   "sr0",
+   "sr1",
+   "sr10",
+   "sr11",
+   "sr12",
+   "sr13",
+   "sr14",
+   "sr15",
+   "sr16",
+   "sr17",
+   "sr18",
+   "sr19",
+   "sr2",
+   "sr20",
+   "sr21",
+   "sr22",
+   "sr23",
+   "sr24",
+   "sr25",
+   "sr26",
+   "sr27",
+   "sr28",
+   "sr3",
+   "sr4",
+   "sr5",
+   "sr6",
+   "sr7",
+   "sr8",
+   "sr9"
+  ],
+  "refutacao": {
+   "placebo": {
+    "efeito": -0.0019766358149540934,
+    "p": 0.92,
+    "aprovado": true
+   },
+   "causa_comum_aleatoria": {
+    "efeito": 0.0848607080086426,
+    "variacao_relativa": 0.0013232865303024178,
+    "aprovado": true
+   },
+   "subconjunto": {
+    "efeito": 0.08588315197352561,
+    "aprovado": true
+   },
+   "causa_comum_nao_observada": {
+    "efeito": 0.06897607888926144
+   }
+  }
+ }
+}

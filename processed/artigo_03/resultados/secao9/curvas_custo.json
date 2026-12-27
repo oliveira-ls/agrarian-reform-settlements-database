@@ -1,0 +1,115 @@
+{
+ "projetos_nao_determinados": 3813,
+ "entropia_total_bits": 3613.941221130697,
+ "risco_total": 1735.4257539871985,
+ "curvas": [
+  {
+   "custo_fixo": 0,
+   "teto": 500,
+   "eig_bits": 68.64025808398603,
+   "evsi": 38.26183261183261,
+   "projetos_visitados": 99,
+   "formularios": 500,
+   "decididos_esperados": 69.0
+  },
+  {
+   "custo_fixo": 0,
+   "teto": 1000,
+   "eig_bits": 130.94621983777895,
+   "evsi": 74.67608502608502,
+   "projetos_visitados": 199,
+   "formularios": 1000,
+   "decididos_esperados": 135.66666666666669
+  },
+  {
+   "custo_fixo": 0,
+   "teto": 2000,
+   "eig_bits": 249.0080396923496,
+   "evsi": 147.486327724563,
+   "projetos_visitados": 399,
+   "formularios": 2000,
+   "decididos_esperados": 269.0
+  },
+  {
+   "custo_fixo": 0,
+   "teto": 4393,
+   "eig_bits": 516.1436384533986,
+   "evsi": 318.33707431722644,
+   "projetos_visitados": 878,
+   "formularios": 4393,
+   "decididos_esperados": 588.0
+  },
+  {
+   "custo_fixo": 10,
+   "teto": 500,
+   "eig_bits": 28.858319497621007,
+   "evsi": 13.780952380952382,
+   "projetos_visitados": 29,
+   "formularios": 500,
+   "decididos_esperados": 29.0
+  },
+  {
+   "custo_fixo": 10,
+   "teto": 1000,
+   "eig_bits": 55.70956666650952,
+   "evsi": 26.346608946608946,
+   "projetos_visitados": 56,
+   "formularios": 1000,
+   "decididos_esperados": 56.0
+  },
+  {
+   "custo_fixo": 10,
+   "teto": 2000,
+   "eig_bits": 105.4200626657647,
+   "evsi": 49.154689754689755,
+   "projetos_visitados": 106,
+   "formularios": 2000,
+   "decididos_esperados": 106.0
+  },
+  {
+   "custo_fixo": 10,
+   "teto": 4393,
+   "eig_bits": 214.79751705843546,
+   "evsi": 103.17158952158954,
+   "projetos_visitados": 225,
+   "formularios": 4393,
+   "decididos_esperados": 217.33333333333331
+  },
+  {
+   "custo_fixo": 30,
+   "teto": 500,
+   "eig_bits": 13.0,
+   "evsi": 6.5,
+   "projetos_visitados": 13,
+   "formularios": 479,
+   "decididos_esperados": 13.0
+  },
+  {
+   "custo_fixo": 30,
+   "teto": 1000,
+   "eig_bits": 26.840471617297453,
+   "evsi": 12.66984126984127,
+   "projetos_visitados": 27,
+   "formularios": 1000,
+   "decididos_esperados": 27.0
+  },
+  {
+   "custo_fixo": 30,
+   "teto": 2000,
+   "eig_bits": 52.71553645503256,
+   "evsi": 24.892063492063492,
+   "projetos_visitados": 53,
+   "formularios": 2000,
+   "decididos_esperados": 53.0
+  },
+  {
+   "custo_fixo": 30,
+   "teto": 4393,
+   "eig_bits": 111.57226153047951,
+   "evsi": 53.3011544011544,
+   "projetos_visitados": 112,
+   "formularios": 4393,
+   "decididos_esperados": 112.0
+  }
+ ]
+}

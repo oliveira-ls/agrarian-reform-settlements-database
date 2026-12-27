@@ -1,0 +1,361 @@
+{
+ "projetos": 7134,
+ "itens": {
+  "agua": {
+   "estados": [
+    4812,
+    1867,
+    455
+   ],
+   "largura_quartis": [
+    0.022,
+    0.139,
+    0.504
+   ],
+   "posicao_corte_quartis_nd": [
+    0.5,
+    0.5,
+    0.596
+   ],
+   "por_classe": {
+    "antes_do_prazo": {
+     "estados": [
+      223,
+      191,
+      35
+     ],
+     "largura_quartis": [
+      0.072,
+      0.315,
+      1.0
+     ],
+     "posicao_corte_quartis_nd": [
+      0.5,
+      0.5,
+      0.555
+     ]
+    },
+    "vencido_ate_2017": {
+     "estados": [
+      3072,
+      824,
+      133
+     ],
+     "largura_quartis": [
+      0.014,
+      0.099,
+      0.352
+     ],
+     "posicao_corte_quartis_nd": [
+      0.5,
+      0.5,
+      0.628
+     ]
+    },
+    "vencido_depois_2017": {
+     "estados": [
+      1517,
+      852,
+      287
+     ],
+     "largura_quartis": [
+      0.041,
+      0.199,
+      0.699
+     ],
+     "posicao_corte_quartis_nd": [
+      0.5,
+      0.5,
+      0.555
+     ]
+    }
+   }
+  },
+  "agua_registrada": {
+   "estados": [
+    2967,
+    3813,
+    354
+   ],
+   "largura_quartis": [
+    0.12,
+    0.566,
+    1.0
+   ],
+   "posicao_corte_quartis_nd": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "por_classe": {
+    "antes_do_prazo": {
+     "estados": [
+      100,
+      333,
+      16
+     ],
+     "largura_quartis": [
+      0.458,
+      1.0,
+      1.0
+     ],
+     "posicao_corte_quartis_nd": [
+      0.5,
+      0.5,
+      0.5
+     ]
+    },
+    "vencido_ate_2017": {
+     "estados": [
+      2062,
+      1855,
+      112
+     ],
+     "largura_quartis": [
+      0.089,
+      0.378,
+      1.0
+     ],
+     "posicao_corte_quartis_nd": [
+      0.5,
+      0.5,
+      0.5
+     ]
+    },
+    "vencido_depois_2017": {
+     "estados": [
+      805,
+      1625,
+      226
+     ],
+     "largura_quartis": [
+      0.172,
+      1.0,
+      1.0
+     ],
+     "posicao_corte_quartis_nd": [
+      0.5,
+      0.5,
+      0.5
+     ]
+    }
+   }
+  },
+  "energia": {
+   "estados": [
+    5781,
+    853,
+    500
+   ],
+   "largura_quartis": [
+    0.0,
+    0.07,
+    0.173
+   ],
+   "posicao_corte_quartis_nd": [
+    0.517,
+    0.74,
+    0.893
+   ],
+   "por_classe": {
+    "antes_do_prazo": {
+     "estados": [
+      282,
+      92,
+      75
+     ],
+     "largura_quartis": [
+      0.0,
+      0.099,
+      0.286
+     ],
+     "posicao_corte_quartis_nd": [
+      0.455,
+      0.593,
+      0.775
+     ]
+    },
+    "vencido_ate_2017": {
+     "estados": [
+      3503,
+      423,
+      103
+     ],
+     "largura_quartis": [
+      0.003,
+      0.068,
+      0.16
+     ],
+     "posicao_corte_quartis_nd": [
+      0.546,
+      0.783,
+      0.91
+     ]
+    },
+    "vencido_depois_2017": {
+     "estados": [
+      1996,
+      338,
+      322
+     ],
+     "largura_quartis": [
+      0.0,
+      0.07,
+      0.184
+     ],
+     "posicao_corte_quartis_nd": [
+      0.53,
+      0.729,
+      0.885
+     ]
+    }
+   }
+  },
+  "acesso": {
+   "estados": [
+    4157,
+    1073,
+    1904
+   ],
+   "largura_quartis": [
+    0.0,
+    0.0,
+    0.161
+   ],
+   "posicao_corte_quartis_nd": [
+    0.362,
+    0.473,
+    0.707
+   ],
+   "por_classe": {
+    "antes_do_prazo": {
+     "estados": [
+      260,
+      67,
+      122
+     ],
+     "largura_quartis": [
+      0.0,
+      0.0,
+      0.132
+     ],
+     "posicao_corte_quartis_nd": [
+      0.38,
+      0.455,
+      0.676
+     ]
+    },
+    "vencido_ate_2017": {
+     "estados": [
+      2465,
+      609,
+      955
+     ],
+     "largura_quartis": [
+      0.0,
+      0.0,
+      0.167
+     ],
+     "posicao_corte_quartis_nd": [
+      0.342,
+      0.475,
+      0.725
+     ]
+    },
+    "vencido_depois_2017": {
+     "estados": [
+      1432,
+      397,
+      827
+     ],
+     "largura_quartis": [
+      0.0,
+      0.0,
+      0.155
+     ],
+     "posicao_corte_quartis_nd": [
+      0.376,
+      0.475,
+      0.686
+     ]
+    }
+   }
+  }
+ },
+ "agua_intervalo_unitario_nd": {
+  "agua": 1055,
+  "agua_registrada": 3165,
+  "energia": 20,
+  "acesso": 105
+ },
+ "m0_classe": [
+  {
+   "grupo": "antes_do_prazo",
+   "corte": 0.3,
+   "projetos": 449,
+   "m0_inferior": 0.2071,
+   "m0_superior": 0.5598
+  },
+  {
+   "grupo": "vencido_ate_2017",
+   "corte": 0.3,
+   "projetos": 4029,
+   "m0_inferior": 0.1378,
+   "m0_superior": 0.3928
+  },
+  {
+   "grupo": "vencido_depois_2017",
+   "corte": 0.3,
+   "projetos": 2656,
+   "m0_inferior": 0.215,
+   "m0_superior": 0.505
+  },
+  {
+   "grupo": "antes_do_prazo",
+   "corte": 0.5,
+   "projetos": 449,
+   "m0_inferior": 0.1722,
+   "m0_superior": 0.4321
+  },
+  {
+   "grupo": "vencido_ate_2017",
+   "corte": 0.5,
+   "projetos": 4029,
+   "m0_inferior": 0.0985,
+   "m0_superior": 0.2521
+  },
+  {
+   "grupo": "vencido_depois_2017",
+   "corte": 0.5,
+   "projetos": 2656,
+   "m0_inferior": 0.1802,
+   "m0_superior": 0.3794
+  },
+  {
+   "grupo": "antes_do_prazo",
+   "corte": 0.7,
+   "projetos": 449,
+   "m0_inferior": 0.1477,
+   "m0_superior": 0.3623
+  },
+  {
+   "grupo": "vencido_ate_2017",
+   "corte": 0.7,
+   "projetos": 4029,
+   "m0_inferior": 0.0764,
+   "m0_superior": 0.1876
+  },
+  {
+   "grupo": "vencido_depois_2017",
+   "corte": 0.7,
+   "projetos": 2656,
+   "m0_inferior": 0.152,
+   "m0_superior": 0.314
+  }
+ ],
+ "dominancia_classe": [],
+ "dominancia_superintendencia": {
+  "pares_comparados": 435,
+  "pares_com_dominancia": 107
+ }
+}

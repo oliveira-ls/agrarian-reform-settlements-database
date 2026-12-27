@@ -1,0 +1,187 @@
+{
+ "puros": 759,
+ "agua": {
+  "projetos_com_teto": 4785,
+  "projetos_sem_teto": 2349,
+  "premissa_A_puros": {
+   "n": 557,
+   "vale_com_certeza": 0.5723,
+   "falha_com_certeza": 0.1745,
+   "projetos_vale": 367,
+   "projetos_falha": 103
+  },
+  "premissa_A_todos": {
+   "n": 4785,
+   "vale_com_certeza": 0.4487,
+   "falha_com_certeza": 0.1254,
+   "projetos_vale": 1787,
+   "projetos_falha": 362
+  },
+  "premissa_B_municipios": {
+   "n": 960,
+   "vale_com_certeza": 0.3,
+   "falha_com_certeza": 0.1513,
+   "projetos_vale": 313,
+   "projetos_falha": 102
+  },
+  "teto_relaxado": {
+   "p95": {
+    "folga": 0.1572,
+    "puros_exploratoria": 156,
+    "puros_confirmatoria": 401,
+    "confirmatoria": {
+     "n": 401,
+     "vale_com_certeza": 0.9286,
+     "falha_com_certeza": 0.048,
+     "projetos_vale": 350,
+     "projetos_falha": 34
+    }
+   },
+   "p99": {
+    "folga": 0.8742,
+    "puros_exploratoria": 156,
+    "puros_confirmatoria": 401,
+    "confirmatoria": {
+     "n": 401,
+     "vale_com_certeza": 0.9983,
+     "falha_com_certeza": 0.0006,
+     "projetos_vale": 398,
+     "projetos_falha": 1
+    }
+   }
+  },
+  "efeito": {
+   "k_1.48": {
+    "largura_mediana": 0.1386,
+    "estados": [
+     4812,
+     1867,
+     455
+    ]
+   },
+   "premissa_A": {
+    "largura_mediana": 0.0631,
+    "estados": [
+     5712,
+     967,
+     455
+    ]
+   },
+   "premissa_B": {
+    "largura_mediana": 0.119,
+    "estados": [
+     4937,
+     1742,
+     455
+    ]
+   },
+   "teto_relaxado_p95": {
+    "largura_mediana": 0.1337,
+    "estados": [
+     5542,
+     1137,
+     455
+    ]
+   },
+   "teto_relaxado_p99": {
+    "largura_mediana": 0.1386,
+    "estados": [
+     4812,
+     1867,
+     455
+    ]
+   }
+  },
+  "efeito_puros_largura_mediana": {
+   "k_1.48": 0.015
+  }
+ },
+ "energia_sem_energia": {
+  "escolha_por_uf": {
+   "11": 0,
+   "12": 100,
+   "13": 500,
+   "14": 0,
+   "15": 500,
+   "16": 500,
+   "17": 500,
+   "21": 500,
+   "22": 500,
+   "23": 500,
+   "24": 500,
+   "25": 100,
+   "26": 500,
+   "27": 500,
+   "28": 100,
+   "29": 500,
+   "31": 500,
+   "32": 500,
+   "33": 100,
+   "35": 500,
+   "41": 500,
+   "42": 500,
+   "43": 500,
+   "50": 500,
+   "51": 500,
+   "52": 500,
+   "53": 500
+  },
+  "municipios_exploratoria": 483,
+  "municipios_confirmatoria": 838,
+  "erro_medio_confirmatoria": {
+   "100m_fixo": 0.127,
+   "calibrado_por_uf": 0.0929,
+   "0m_fixo": 0.1644,
+   "500m_fixo": 0.0878
+  },
+  "vies_confirmatoria_bdgd_menos_cadunico": {
+   "0m": 0.1451,
+   "100m": 0.0996,
+   "500m": 0.0484
+  }
+ },
+ "energia_sem_energia_ou_sem_medidor": {
+  "escolha_por_uf": {
+   "11": 0,
+   "12": 100,
+   "13": 500,
+   "14": 0,
+   "15": 0,
+   "16": 500,
+   "17": 500,
+   "21": 0,
+   "22": 0,
+   "23": 500,
+   "24": 500,
+   "25": 0,
+   "26": 500,
+   "27": 100,
+   "28": 0,
+   "29": 500,
+   "31": 500,
+   "32": 500,
+   "33": 0,
+   "35": 500,
+   "41": 500,
+   "42": 500,
+   "43": 500,
+   "50": 500,
+   "51": 500,
+   "52": 500,
+   "53": 500
+  },
+  "municipios_exploratoria": 483,
+  "municipios_confirmatoria": 838,
+  "erro_medio_confirmatoria": {
+   "100m_fixo": 0.109,
+   "calibrado_por_uf": 0.0982,
+   "0m_fixo": 0.1246,
+   "500m_fixo": 0.1093
+  },
+  "vies_confirmatoria_bdgd_menos_cadunico": {
+   "0m": 0.051,
+   "100m": 0.0055,
+   "500m": -0.0457
+  }
+ }
+}

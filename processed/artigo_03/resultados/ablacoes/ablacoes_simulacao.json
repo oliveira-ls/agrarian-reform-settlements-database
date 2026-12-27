@@ -1,0 +1,127 @@
+{
+ "replicas": 30,
+ "k": 1.48,
+ "erro_dominios": 0.1,
+ "pureza_propria": {
+  "principal": {
+   "media": 0.0002,
+   "minimo": 0.0,
+   "maximo": 0.0006
+  },
+  "ablacao": {
+   "media": 0.0164,
+   "minimo": 0.0133,
+   "maximo": 0.0203
+  }
+ },
+ "faixa_pureza": {
+  "principal": {
+   "media": 0.9821,
+   "minimo": 0.9797,
+   "maximo": 0.9846
+  },
+  "ablacao": {
+   "media": 0.977,
+   "minimo": 0.9748,
+   "maximo": 0.98
+  }
+ },
+ "intervalo": {
+  "principal": {
+   "media": 0.0002,
+   "minimo": 0.0,
+   "maximo": 0.0006
+  },
+  "ablacao": {
+   "media": 0.2344,
+   "minimo": 0.2243,
+   "maximo": 0.2442
+  },
+  "indeterminados_principal": {
+   "media": 0.7178,
+   "minimo": 0.7111,
+   "maximo": 0.7223
+  }
+ },
+ "chuva": {
+  "principal": {
+   "determinada": {
+    "media": 0.2437,
+    "minimo": 0.2386,
+    "maximo": 0.2506
+   },
+   "errados_leitura_adequada": {
+    "media": 0.0001,
+    "minimo": 0.0,
+    "maximo": 0.0004
+   },
+   "errados_leitura_carencia": {
+    "media": 0.0001,
+    "minimo": 0.0,
+    "maximo": 0.0006
+   }
+  },
+  "chuva_carencia": {
+   "determinada": {
+    "media": 0.2645,
+    "minimo": 0.2596,
+    "maximo": 0.2705
+   },
+   "errados_leitura_adequada": {
+    "media": 0.0046,
+    "minimo": 0.0028,
+    "maximo": 0.0064
+   },
+   "errados_leitura_carencia": {
+    "media": 0.0002,
+    "minimo": 0.0,
+    "maximo": 0.0007
+   }
+  },
+  "chuva_adequada": {
+   "determinada": {
+    "media": 0.2822,
+    "minimo": 0.2777,
+    "maximo": 0.2889
+   },
+   "errados_leitura_adequada": {
+    "media": 0.0002,
+    "minimo": 0.0,
+    "maximo": 0.0006
+   },
+   "errados_leitura_carencia": {
+    "media": 0.0054,
+    "minimo": 0.0038,
+    "maximo": 0.0081
+   }
+  }
+ },
+ "mochila": [
+  {
+   "teto": 1000,
+   "projetos": [
+    5396,
+    5408,
+    5407
+   ],
+   "perda_relativa": [
+    -0.0,
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "teto": 4393,
+   "projetos": [
+    5396,
+    5408,
+    5407
+   ],
+   "perda_relativa": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

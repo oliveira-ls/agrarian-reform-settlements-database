@@ -1,0 +1,125 @@
+{
+ "conferencia_4_5_6_km": {
+  "acesso_lo": 0.0,
+  "acesso": 0.0,
+  "acesso_hi": 0.0,
+  "lacuna_mapa": 0.0
+ },
+ "projetos": 7134,
+ "projetos_sem_domicilio": 0,
+ "por_corte": {
+  "2": {
+   "largura_mediana": 0.0678,
+   "lacuna_mapa": 2769,
+   "estados_0_1_2": [
+    1789,
+    1928,
+    3417
+   ]
+  },
+  "5": {
+   "largura_mediana": 0.0,
+   "lacuna_mapa": 1452,
+   "estados_0_1_2": [
+    4157,
+    1073,
+    1904
+   ]
+  },
+  "10": {
+   "largura_mediana": 0.0,
+   "lacuna_mapa": 545,
+   "estados_0_1_2": [
+    5938,
+    387,
+    809
+   ]
+  }
+ },
+ "tabela": [
+  {
+   "corte_km": 2,
+   "lacuna": "como_esta",
+   "decidido_antes_do_prazo": 0.706,
+   "nao_atendidos_antes_do_prazo": 219,
+   "atendidos_antes_do_prazo": 98,
+   "decidido_vencido_ate_2017": 0.7153,
+   "nao_atendidos_vencido_ate_2017": 1811,
+   "atendidos_vencido_ate_2017": 1071,
+   "decidido_vencido_depois_2017": 0.7556,
+   "nao_atendidos_vencido_depois_2017": 1387,
+   "atendidos_vencido_depois_2017": 620,
+   "mantem_C2": true
+  },
+  {
+   "corte_km": 2,
+   "lacuna": "nao_determinado",
+   "decidido_antes_do_prazo": 0.3007,
+   "nao_atendidos_antes_do_prazo": 37,
+   "atendidos_antes_do_prazo": 98,
+   "decidido_vencido_ate_2017": 0.3894,
+   "nao_atendidos_vencido_ate_2017": 498,
+   "atendidos_vencido_ate_2017": 1071,
+   "decidido_vencido_depois_2017": 0.3242,
+   "nao_atendidos_vencido_depois_2017": 241,
+   "atendidos_vencido_depois_2017": 620,
+   "mantem_C2": false
+  },
+  {
+   "corte_km": 5,
+   "lacuna": "como_esta",
+   "decidido_antes_do_prazo": 0.8508,
+   "nao_atendidos_antes_do_prazo": 122,
+   "atendidos_antes_do_prazo": 260,
+   "decidido_vencido_ate_2017": 0.8488,
+   "nao_atendidos_vencido_ate_2017": 955,
+   "atendidos_vencido_ate_2017": 2465,
+   "decidido_vencido_depois_2017": 0.8505,
+   "nao_atendidos_vencido_depois_2017": 827,
+   "atendidos_vencido_depois_2017": 1432,
+   "mantem_C2": true
+  },
+  {
+   "corte_km": 5,
+   "lacuna": "nao_determinado",
+   "decidido_antes_do_prazo": 0.6214,
+   "nao_atendidos_antes_do_prazo": 19,
+   "atendidos_antes_do_prazo": 260,
+   "decidido_vencido_ate_2017": 0.6885,
+   "nao_atendidos_vencido_ate_2017": 309,
+   "atendidos_vencido_ate_2017": 2465,
+   "decidido_vencido_depois_2017": 0.6066,
+   "nao_atendidos_vencido_depois_2017": 179,
+   "atendidos_vencido_depois_2017": 1432,
+   "mantem_C2": true
+  },
+  {
+   "corte_km": 10,
+   "lacuna": "como_esta",
+   "decidido_antes_do_prazo": 0.971,
+   "nao_atendidos_antes_do_prazo": 73,
+   "atendidos_antes_do_prazo": 363,
+   "decidido_vencido_ate_2017": 0.9476,
+   "nao_atendidos_vencido_ate_2017": 325,
+   "atendidos_vencido_ate_2017": 3493,
+   "decidido_vencido_depois_2017": 0.9386,
+   "nao_atendidos_vencido_depois_2017": 411,
+   "atendidos_vencido_depois_2017": 2082,
+   "mantem_C2": true
+  },
+  {
+   "corte_km": 10,
+   "lacuna": "nao_determinado",
+   "decidido_antes_do_prazo": 0.8419,
+   "nao_atendidos_antes_do_prazo": 15,
+   "atendidos_antes_do_prazo": 363,
+   "decidido_vencido_ate_2017": 0.901,
+   "nao_atendidos_vencido_ate_2017": 137,
+   "atendidos_vencido_ate_2017": 3493,
+   "decidido_vencido_depois_2017": 0.8317,
+   "nao_atendidos_vencido_depois_2017": 127,
+   "atendidos_vencido_depois_2017": 2082,
+   "mantem_C2": true
+  }
+ ]
+}

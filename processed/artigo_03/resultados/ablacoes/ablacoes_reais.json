@@ -1,0 +1,309 @@
+{
+ "regra_principal": "vacancia limitada k = 1.48",
+ "reproducao_da_tabela_max_dif": 0.0,
+ "bootstrap": 2000,
+ "agua": {
+  "intervalo_ponto_central": {
+   "projetos_que_mudam": 1645,
+   "ic95": [
+    1522.975,
+    1764.0
+   ],
+   "estados_principal": [
+    4812,
+    1867,
+    455
+   ],
+   "estados_ablacao": [
+    6043,
+    222,
+    869
+   ],
+   "transicoes": {
+    "1->0": 1231,
+    "1->2": 414
+   }
+  },
+  "chuva_carencia": {
+   "projetos_que_mudam": 174,
+   "ic95": [
+    136.975,
+    215.0
+   ],
+   "estados_principal": [
+    4812,
+    1867,
+    455
+   ],
+   "estados_ablacao": [
+    4812,
+    1693,
+    629
+   ],
+   "transicoes": {
+    "1->2": 174
+   },
+   "fracao_determinada": 0.7627
+  },
+  "chuva_adequada": {
+   "projetos_que_mudam": 193,
+   "ic95": [
+    161.0,
+    224.0
+   ],
+   "estados_principal": [
+    4812,
+    1867,
+    455
+   ],
+   "estados_ablacao": [
+    5005,
+    1674,
+    455
+   ],
+   "transicoes": {
+    "1->0": 193
+   },
+   "fracao_determinada": 0.7653
+  },
+  "fracao_determinada_principal": 0.7383,
+  "sigilo_1_2": {
+   "largura_media_principal": 0.3089,
+   "largura_media_ablacao": 0.3209,
+   "aumento_medio": 0.012,
+   "ic95_aumento_medio": [
+    0.0111,
+    0.0129
+   ],
+   "projetos_com_largura_maior": 2614,
+   "projetos_que_mudam": 48,
+   "transicoes": {
+    "0->1": 48
+   }
+  }
+ },
+ "energia_sem_margem": {
+  "projetos_que_mudam": 429,
+  "ic95": [
+   368.0,
+   497.0
+  ],
+  "estados_principal": [
+   5781,
+   853,
+   500
+  ],
+  "estados_ablacao": [
+   6210,
+   424,
+   500
+  ],
+  "transicoes": {
+   "1->0": 429
+  }
+ },
+ "acesso_sem_margem": {
+  "projetos_que_mudam": 180,
+  "ic95": [
+   150.0,
+   210.0
+  ],
+  "estados_principal": [
+   4157,
+   1073,
+   1904
+  ],
+  "estados_ablacao": [
+   4337,
+   893,
+   1904
+  ],
+  "transicoes": {
+   "1->0": 180
+  }
+ },
+ "mochila": [
+  {
+   "custo_fixo": 0,
+   "teto": 500,
+   "otimo": 101.434,
+   "guloso": 101.35,
+   "perda_relativa": 0.00083
+  },
+  {
+   "custo_fixo": 0,
+   "teto": 1000,
+   "otimo": 196.382,
+   "guloso": 196.329,
+   "perda_relativa": 0.00027
+  },
+  {
+   "custo_fixo": 0,
+   "teto": 2000,
+   "otimo": 378.894,
+   "guloso": 378.864,
+   "perda_relativa": 8e-05
+  },
+  {
+   "custo_fixo": 0,
+   "teto": 4393,
+   "otimo": 800.321,
+   "guloso": 800.321,
+   "perda_relativa": 0.0
+  },
+  {
+   "custo_fixo": 10,
+   "teto": 500,
+   "otimo": 39.935,
+   "guloso": 39.25,
+   "perda_relativa": 0.01713
+  },
+  {
+   "custo_fixo": 10,
+   "teto": 1000,
+   "otimo": 76.149,
+   "guloso": 75.465,
+   "perda_relativa": 0.00899
+  },
+  {
+   "custo_fixo": 10,
+   "teto": 2000,
+   "otimo": 144.162,
+   "guloso": 144.065,
+   "perda_relativa": 0.00068
+  },
+  {
+   "custo_fixo": 10,
+   "teto": 4393,
+   "otimo": 295.738,
+   "guloso": 295.724,
+   "perda_relativa": 5e-05
+  },
+  {
+   "custo_fixo": 30,
+   "teto": 500,
+   "otimo": 19.449,
+   "guloso": 19.285,
+   "perda_relativa": 0.00842
+  },
+  {
+   "custo_fixo": 30,
+   "teto": 1000,
+   "otimo": 38.269,
+   "guloso": 38.205,
+   "perda_relativa": 0.00168
+  },
+  {
+   "custo_fixo": 30,
+   "teto": 2000,
+   "otimo": 74.625,
+   "guloso": 74.582,
+   "perda_relativa": 0.00057
+  },
+  {
+   "custo_fixo": 30,
+   "teto": 4393,
+   "otimo": 158.858,
+   "guloso": 158.695,
+   "perda_relativa": 0.00103
+  }
+ ],
+ "custo_fixo": [
+  {
+   "custo_fixo": 0,
+   "teto": 500,
+   "projetos_visitados": 100,
+   "eig_bits": 64.43228599004192,
+   "evsi": 37.00169275169276,
+   "decididos_esperados": 67.41666666666667
+  },
+  {
+   "custo_fixo": 0,
+   "teto": 1000,
+   "projetos_visitados": 200,
+   "eig_bits": 123.28224266790677,
+   "evsi": 73.10018301272171,
+   "decididos_esperados": 134.08333333333334
+  },
+  {
+   "custo_fixo": 0,
+   "teto": 2000,
+   "projetos_visitados": 399,
+   "eig_bits": 234.76411063061926,
+   "evsi": 144.12986405002786,
+   "decididos_esperados": 267.52738927738926
+  },
+  {
+   "custo_fixo": 0,
+   "teto": 4393,
+   "projetos_visitados": 878,
+   "eig_bits": 489.40066093959933,
+   "evsi": 310.92022534760997,
+   "decididos_esperados": 568.0015731987535
+  },
+  {
+   "custo_fixo": 10,
+   "teto": 500,
+   "projetos_visitados": 28,
+   "eig_bits": 27.233047214547717,
+   "evsi": 12.701659451659452,
+   "decididos_esperados": 27.666666666666664
+  },
+  {
+   "custo_fixo": 10,
+   "teto": 1000,
+   "projetos_visitados": 53,
+   "eig_bits": 52.083802501471624,
+   "evsi": 24.065295815295816,
+   "decididos_esperados": 52.666666666666664
+  },
+  {
+   "custo_fixo": 10,
+   "teto": 2000,
+   "projetos_visitados": 103,
+   "eig_bits": 97.55185256503405,
+   "evsi": 46.61058386058386,
+   "decididos_esperados": 99.0
+  },
+  {
+   "custo_fixo": 10,
+   "teto": 4393,
+   "projetos_visitados": 245,
+   "eig_bits": 193.025294712879,
+   "evsi": 102.71237082490953,
+   "decididos_esperados": 205.0
+  },
+  {
+   "custo_fixo": 30,
+   "teto": 500,
+   "projetos_visitados": 13,
+   "eig_bits": 12.994030211476957,
+   "evsi": 6.454545454545455,
+   "decididos_esperados": 13.0
+  },
+  {
+   "custo_fixo": 30,
+   "teto": 1000,
+   "projetos_visitados": 26,
+   "eig_bits": 25.895988734416473,
+   "evsi": 12.373015873015873,
+   "decididos_esperados": 26.0
+  },
+  {
+   "custo_fixo": 30,
+   "teto": 2000,
+   "projetos_visitados": 51,
+   "eig_bits": 50.76169923527078,
+   "evsi": 23.862914862914863,
+   "decididos_esperados": 51.0
+  },
+  {
+   "custo_fixo": 30,
+   "teto": 4393,
+   "projetos_visitados": 108,
+   "eig_bits": 107.62427631366018,
+   "evsi": 51.23354423354424,
+   "decididos_esperados": 108.0
+  }
+ ]
+}

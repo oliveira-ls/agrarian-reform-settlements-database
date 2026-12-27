@@ -1,0 +1,134 @@
+{
+ "projetos": 7134,
+ "semente": 20261118,
+ "replicas_h4": 200,
+ "limites": {
+  "projetos_conferidos": 400,
+  "max_diferenca": 0.0,
+  "passa": true,
+  "pecas_com_censo": 19696,
+  "pecas": 19916,
+  "largura_mediana_f_min": 1.0,
+  "segundos": 0.0
+ },
+ "cobertura": {
+  "0.0": {
+   "media": 0.9881,
+   "minima": 0.9867
+  },
+  "0.05": {
+   "media": 0.9916,
+   "minima": 0.9898
+  },
+  "0.1": {
+   "media": 0.9901,
+   "minima": 0.987
+  },
+  "0.2": {
+   "media": 0.9865,
+   "minima": 0.9836
+  },
+  "passa": true,
+  "segundos": 0.3
+ },
+ "secao9": {
+  "binomial_max_diferenca": 6.0443533557040756e-15,
+  "hipergeometrica_max_diferenca": 9.014735947752805e-15,
+  "mochila": [
+   {
+    "projetos": 300,
+    "teto": 500,
+    "custo_fixo": 10,
+    "dp": 21.0812650705198,
+    "milp": 21.081265070519795,
+    "diferenca": 7.105427357601002e-15,
+    "custo_usado": 500,
+    "segundos_dp": 0.0
+   },
+   {
+    "projetos": 1500,
+    "teto": 2000,
+    "custo_fixo": 0,
+    "dp": 171.54691355782543,
+    "milp": 171.54691355782543,
+    "diferenca": 0.0,
+    "custo_usado": 2000,
+    "segundos_dp": 0.04
+   },
+   {
+    "projetos": 3442,
+    "teto": 4393,
+    "custo_fixo": 30,
+    "dp": 110.0576710056901,
+    "milp": 110.05767100569011,
+    "diferenca": 1.4210854715202004e-14,
+    "custo_usado": 4390,
+    "segundos_dp": 0.12
+   }
+  ],
+  "passa": true,
+  "segundos": 14.5
+ },
+ "h4": {
+  "projetos_puros_exploratoria": 253,
+  "projetos_puros_universo": 759,
+  "0.0": {
+   "rejeicoes": 24,
+   "replicas": 200,
+   "taxa": 0.12,
+   "wilson95": [
+    0.082,
+    0.1723
+   ]
+  },
+  "0.2": {
+   "rejeicoes": 46,
+   "replicas": 200,
+   "taxa": 0.23,
+   "wilson95": [
+    0.1771,
+    0.2931
+   ]
+  },
+  "0.4": {
+   "rejeicoes": 186,
+   "replicas": 200,
+   "taxa": 0.93,
+   "wilson95": [
+    0.8859,
+    0.9578
+   ]
+  },
+  "bonferroni": {
+   "0.0": {
+    "rejeicoes": 2,
+    "replicas": 200,
+    "taxa": 0.01,
+    "wilson95": [
+     0.0027,
+     0.0357
+    ]
+   },
+   "0.2": {
+    "rejeicoes": 25,
+    "replicas": 200,
+    "taxa": 0.125,
+    "wilson95": [
+     0.0861,
+     0.178
+    ]
+   },
+   "0.4": {
+    "rejeicoes": 165,
+    "replicas": 200,
+    "taxa": 0.825,
+    "wilson95": [
+     0.7664,
+     0.8714
+    ]
+   }
+  },
+  "parciais_max_diferenca": 1.4502288259166107e-15,
+  "segundos": 175.7
+ }
+}

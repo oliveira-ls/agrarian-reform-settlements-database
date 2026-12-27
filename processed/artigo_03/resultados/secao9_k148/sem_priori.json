@@ -1,0 +1,47 @@
+{
+ "projetos_nao_determinados": 1867,
+ "n_sem_priori": {
+  "0.1": {
+   "quartis_n": [
+    20.0,
+    29.0,
+    46.0
+   ],
+   "projetos_ate_40": 1290,
+   "projetos_sem_n": 0
+  },
+  "0.2": {
+   "quartis_n": [
+    16.0,
+    20.0,
+    27.0
+   ],
+   "projetos_ate_40": 1760,
+   "projetos_sem_n": 0
+  },
+  "0.3": {
+   "quartis_n": [
+    11.0,
+    14.0,
+    17.0
+   ],
+   "projetos_ate_40": 1867,
+   "projetos_sem_n": 0
+  }
+ },
+ "visitados": 878,
+ "decididos_por_priori": {
+  "uniforme": 568.0,
+  "jeffreys": 660.6,
+  "centrada": 310.0,
+  "baixa": 519.2,
+  "alta": 510.9
+ },
+ "capacidade": {
+  "projetos": 7134,
+  "acima_da_capacidade": 4802,
+  "fracao_acima": 0.6731,
+  "razao_mediana": 1.17,
+  "razao_p90": 2.143
+ }
+}

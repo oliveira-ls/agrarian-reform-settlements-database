@@ -1,0 +1,91 @@
+{
+ "vies_setor_puro": {
+  "amostra_projetos": 1385,
+  "amostra_componentes": 756,
+  "puros_na_amostra": 157,
+  "puros_no_universo": 814,
+  "superintendencias_com_puro_na_amostra": 25,
+  "ano_criacao": {
+   "puros": 1998.0,
+   "demais": 2001.0
+  },
+  "dom": {
+   "puros": 111.0,
+   "demais": 62.0
+  },
+  "capacidade": {
+   "puros": 85.0,
+   "demais": 53.0
+  },
+  "d_cidade_km": {
+   "puros": 7.207342469509925,
+   "demais": 7.6411645397387495
+  },
+  "menos_de_15_anos_puros": 12
+ },
+ "deteccao_dependencia": {
+  "0.0": {
+   "poder_mi": 0.0,
+   "poder_fator": 0.2,
+   "fracao_fator_mediana": 0.37354307546003696
+  },
+  "0.4": {
+   "poder_mi": 0.2,
+   "poder_fator": 0.85,
+   "fracao_fator_mediana": 0.4237649880943024
+  },
+  "0.8": {
+   "poder_mi": 1.0,
+   "poder_fator": 1.0,
+   "fracao_fator_mediana": 0.7385620366227453
+  }
+ },
+ "camada_bayesiana": {
+  "0.0": {
+   "nao_determinados_amostra": 683,
+   "uniforme": {
+    "entropia_media": 0.9084394629649752,
+    "kl_media_bits": 0.0,
+    "decididos_a_90pct": 0.06588579795021962,
+    "erro_entre_decididos": 0.0,
+    "brier": 0.18763380510818284
+   },
+   "modelo": {
+    "entropia_media": 0.8872246154105813,
+    "kl_media_bits": 0.11476376616261592,
+    "decididos_a_90pct": 0.04978038067349927,
+    "erro_entre_decididos": 0.0,
+    "brier": 0.19967561351665056
+   }
+  },
+  "0.8": {
+   "nao_determinados_amostra": 666,
+   "uniforme": {
+    "entropia_media": 0.8981787071202495,
+    "kl_media_bits": 0.0,
+    "decididos_a_90pct": 0.07057057057057058,
+    "erro_entre_decididos": 0.0,
+    "brier": 0.1808596096096096
+   },
+   "modelo": {
+    "entropia_media": 0.7116749188031294,
+    "kl_media_bits": 0.33142233543261,
+    "decididos_a_90pct": 0.2012012012012012,
+    "erro_entre_decididos": 0.04477611940298507,
+    "brier": 0.15022702154281636
+   }
+  }
+ },
+ "otimizacao_vistorias": {
+  "nao_determinados_universo": 3442,
+  "entropia_total_bits": 3101.8982139384834,
+  "reducao_por_teto": {
+   "500": 48.593736834315195,
+   "1000": 97.18747366863082,
+   "2000": 194.37494733726058,
+   "4393": 426.6530094052935
+  },
+  "segundos_mochila": 0.8
+ },
+ "segundos_total": 2.7
+}

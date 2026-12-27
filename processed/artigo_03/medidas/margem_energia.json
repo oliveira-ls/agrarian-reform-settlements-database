@@ -1,0 +1,31 @@
+{
+ "projetos_exploratoria": 2085,
+ "sem_municipio": 0,
+ "cadunico": {
+  "municipios": 483,
+  "diferencas_positivas": 120,
+  "margem_medida": 0.0913,
+  "margem_aplicada": 0.1,
+  "mediana_dif": -0.0714,
+  "frac_ref_ponderada": 0.0449,
+  "frac_bdgd_ponderada": 0.1906
+ },
+ "cadunico_com_sem_medidor": {
+  "municipios": 483,
+  "diferencas_positivas": 189,
+  "margem_medida": 0.2038,
+  "margem_aplicada": 0.2038,
+  "mediana_dif": -0.0349,
+  "frac_ref_ponderada": 0.121,
+  "frac_bdgd_ponderada": 0.1906
+ },
+ "censo_agro_2017": {
+  "municipios": 591,
+  "diferencas_positivas": 305,
+  "margem_medida": 0.5697,
+  "margem_aplicada": 0.5697,
+  "mediana_dif": 0.0043,
+  "frac_ref_ponderada": 0.1809,
+  "frac_bdgd_ponderada": 0.1869
+ }
+}

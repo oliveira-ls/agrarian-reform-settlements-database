@@ -1,0 +1,19 @@
+{
+ "linhas": 158214,
+ "projetos": 7134,
+ "linhas_por_tipo": {
+  "mesmo_setor": 20160,
+  "fronteira": 9258,
+  "anel_2km": 13960,
+  "anel_5km": 33167,
+  "anel_10km": 81669
+ },
+ "projetos_por_tipo": {
+  "mesmo_setor": 7134,
+  "fronteira": 4360,
+  "anel_2km": 5087,
+  "anel_5km": 6195,
+  "anel_10km": 6808
+ },
+ "fronteira_regra_minima": 5493
+}

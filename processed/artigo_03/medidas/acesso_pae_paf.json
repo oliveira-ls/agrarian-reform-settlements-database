@@ -1,0 +1,19 @@
+{
+  "regra": "modalidade pelo prefixo do nome do projeto no SIPRA (PAE ou PAF), regiao pela UF geografica",
+  "universo": 7134,
+  "pae_paf": 370,
+  "pae_paf_norte": 359,
+  "nao_atendidos": 1904,
+  "nao_atendidos_lacuna_mapa": 1397,
+  "pae_paf_nao_atendidos": 278,
+  "pae_paf_nao_atendidos_lacuna_mapa": 241,
+  "por_modalidade_nao_atendidos": {
+    "PA": 1578,
+    "PAE": 273,
+    "PDS": 42,
+    "PAF": 5,
+    "PAQ": 4,
+    "sem nome": 1,
+    "PAC": 1
+  }
+}

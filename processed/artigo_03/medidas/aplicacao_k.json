@@ -1,0 +1,131 @@
+{
+ "pior_caso_vacancia": {
+  "projetos": 7134,
+  "pureza_minima_zero": 2848
+ },
+ "1.48": {
+  "largura_mediana": 0.1386,
+  "estados": [
+   4812,
+   1867,
+   455
+  ],
+  "por_classe": {
+   "antes_do_prazo": [
+    223,
+    191,
+    35
+   ],
+   "vencido_ate_2017": [
+    3072,
+    824,
+    133
+   ],
+   "vencido_depois_2017": [
+    1517,
+    852,
+    287
+   ]
+  }
+ },
+ "1.0": {
+  "largura_mediana": 0.1161,
+  "estados": [
+   4980,
+   1681,
+   473
+  ],
+  "por_classe": {
+   "antes_do_prazo": [
+    244,
+    169,
+    36
+   ],
+   "vencido_ate_2017": [
+    3152,
+    738,
+    139
+   ],
+   "vencido_depois_2017": [
+    1584,
+    774,
+    298
+   ]
+  }
+ },
+ "0.72": {
+  "largura_mediana": 0.1054,
+  "estados": [
+   5038,
+   1612,
+   484
+  ],
+  "por_classe": {
+   "antes_do_prazo": [
+    251,
+    161,
+    37
+   ],
+   "vencido_ate_2017": [
+    3183,
+    703,
+    143
+   ],
+   "vencido_depois_2017": [
+    1604,
+    748,
+    304
+   ]
+  }
+ },
+ "2.58": {
+  "largura_mediana": 0.2007,
+  "estados": [
+   4356,
+   2356,
+   422
+  ],
+  "por_classe": {
+   "antes_do_prazo": [
+    183,
+    233,
+    33
+   ],
+   "vencido_ate_2017": [
+    2852,
+    1056,
+    121
+   ],
+   "vencido_depois_2017": [
+    1321,
+    1067,
+    268
+   ]
+  }
+ },
+ "inf": {
+  "largura_mediana": 0.5655,
+  "estados": [
+   2967,
+   3813,
+   354
+  ],
+  "por_classe": {
+   "antes_do_prazo": [
+    100,
+    333,
+    16
+   ],
+   "vencido_ate_2017": [
+    2062,
+    1855,
+    112
+   ],
+   "vencido_depois_2017": [
+    805,
+    1625,
+    226
+   ]
+  }
+ }
+}
