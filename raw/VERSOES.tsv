@@ -1,0 +1,5 @@
+versao	pastas	conteudo
+v0.1-dados	incra_perimetros incra_sipra ibge_censo2022_setores ibge_malha_setores_2022 ibge_cnefe2022 ibge_censo_agro2017 dnit_snv osm mds_cadunico	Base pública inicial: perímetros e relação do SIPRA (INCRA), Censo 2022 por setor, malha de setores e CNEFE (IBGE), Censo Agropecuário 2017 (SIDRA), Sistema Nacional de Viação (DNIT), OpenStreetMap e Cadastro Único por unidade da federação (MDS)
+v0.2-dados	ibge_malha_municipal_2024 aneel_bdgd	Acrescenta a malha municipal 2024 (IBGE) e a Base de Dados Geográfica da Distribuidora (ANEEL)
+v0.3-dados	mds_cadunico_municipio	Acrescenta o Cadastro Único por município (MDS), nos 2.680 municípios com assentamento, na referência de agosto de 2026
+v0.4-dados	stj_espelhos	Acrescenta os espelhos de acórdãos do STJ (Primeira Turma, Segunda Turma e Primeira Seção), base da análise de judicialização do Artigo 3
